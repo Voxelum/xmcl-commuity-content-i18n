@@ -53,194 +53,362 @@ name,modrinth,curseforge,description
 ,5aFJgbak,1091924,为 Minecraft 添加动态模糊
 ,HpOC6pyc,665460,专注于美感的光影。
 ,SvynK6FG,1109406,让世界化为冬天
-,TH4ZChbH,,
-,Ex07lTtc,,
-,4NqVZgit,,
+,TH4ZChbH,,柔和的阳光，清澈的海水，温暖的夜晚。适合您喜爱的世界的 Iris 着色器包。
+,Ex07lTtc,,一款轻量级、性能友好的着色器包，具有逼真的水、充满活力的神光和手持发射闪电，经过精心优化，可在低端设备和 IGPU 上提供 60 FPS。
+,4NqVZgit,,通过增强的灯光和氛围为 Minecraft 带来全新的外观，同时保留其经典的香草风格！
 ,Q1ICdkzj,,
 ,l6di6hYz,,
-,8g4QdJbB,,
-,bXCmt4WM,,
-,Ida6ckCG,,
-,M0BPI7hI,,
-,yFimxtNu,,
+,8g4QdJbB,,该项目的灵感来自 Eclipse 着色器、IterationRP 和 HSPE 着色器。 Shader在手机上运行良好。
+,bXCmt4WM,,🇬🇧 用沉浸式灯光和大气视觉效果改变您的 Minecraft 世界。 🇷🇺 Minecraft 的 свой мир с помощью реалистичного освещения 和 атмосферной графики。
+,Ida6ckCG,,一个轻量级、半真实的着色器包，具有电影雾、平滑的天空渐变、圆形的太阳和月亮以及可选的运动模糊。包括游戏内设置菜单。
+,M0BPI7hI,,Mojang 的促销艺术灵感着色器。平滑的细节、阴影、边缘高光、泡泡糖叶子块等等！
+,yFimxtNu,,适合低端电脑上的雨爱好者的着色器
 ,kNFcEjhS,,
-,i4HaUoDk,,
-,v0ls167y,,
+,i4HaUoDk,,SimplifyShaderPack — 这是一个着色器。感谢您下载XD
+,v0ls167y,,受动漫启发的虹膜着色器包，带有插图天空、柔和的色彩、轮廓和阳光阴影。
 ,vG5QtNwT,,
-,VUMmIDj7,,
-,b6eOhxbm,,
-,ufTCN3P7,,
-,T9AnY83f,,
-,UuwCHIS3,,
-,r0nZtcNz,,
-,E3OFlt83,,
-,EJ1dyMxD,,
-,GWRThy8E,,
-,wrmFZVdg,,
-,iK4iV8VO,,
-,itGx8EqQ,,
-,pcMKaDsV,,
-,XeTLx0Ts,,
-,Y2J6yRI1,,
-,99fE9cOJ,,
-,aE6ouBYi,,
+,VUMmIDj7,,这个 Minecraft 着色器为每个生物添加了自定义轮廓！
+,b6eOhxbm,,专为弱设备设计的简单轻量级着色器
+,ufTCN3P7,,您唯一需要的着色器！
+,T9AnY83f,,轻而不仅仅是轻，让您享受无延迟的高级渲染。
+,UuwCHIS3,,轻如光，美如画。让您同时拥有高FPS和良好的图像质量。
+,r0nZtcNz,,一个正在开发的着色器，具有全局光线追踪和一些有趣的功能。
+,E3OFlt83,,一款轻量级的 Minecraft 着色器，适合那些想要更好的视觉效果而不需要高端硬件的玩家。
+,EJ1dyMxD,,Mello 是一款具有高性能和出色视觉效果的着色器。
+,GWRThy8E,,具有轻微风格化边缘的高品质、逼真着色器包。
+,wrmFZVdg,,用反光的水、柔和的阴影、大气的天空和摇曳的树叶来改变你的 Minecraft 世界。通过可定制的质量配置文件选择您的外观。
+,iK4iV8VO,,专为低端硬件构建的轻量级着色器，甚至是 NVIDIA GeForce GT 系列等较旧的 GPU。 .SuperMeltedMatter.Lightweight.LowEnd.SaveTF2
+,itGx8EqQ,,Brisa Lite 是一款轻量级 Minecraft 着色器，专注于流畅的性能、充满活力的灯光、柔和的阴影和美丽的视觉效果，而不牺牲 FPS。
+,pcMKaDsV,,高级光线追踪（PT+SSRT、GI）着色器，具有动态天气和后处理效果。 高级着色器，支持光线追踪(PT路径追踪+SSGI)、动态天气、楼梯云和众多高级高级处理效果
+,XeTLx0Ts,,一款注重性能的 Minecraft 着色器，具有改进的光照、大气雾、光晕、水视觉效果和阴影，在设计时考虑了低端硬件。
+,Y2J6yRI1,,纯粹为了乐趣和爱好而创建的着色器
+,99fE9cOJ,,实验性着色器，用噪声扭曲世界，创造超现实和大气的视觉效果。与 Iris 和 OptiFine 兼容。
+,aE6ouBYi,,轻量级时间抗锯齿着色器包。
 ,HIReN4tM,,
-,WWnqhWeH,,
-,ZMDDXGl0,,
-,g8XFxSeP,,
-,cOY8vlyQ,,
-,JMcDg496,,
-,WwzQD0SU,,
-,2cw8yKvY,,
-,pWeVnXDz,,
-,1I3dfiuC,,
-,W5bzJMwc,,
-,pH4riL7j,,
-,fIae0ZD5,,
-,9rdRg62O,,
-,JrocOsNB,,
-,uKUzCNsg,,
+,WWnqhWeH,,温暖、微弱的阳光映衬着安静的树荫、柔软的云朵和倒映着海岸的深色海水。 Iris 的延迟着色器包，具有平静的电影外观。
+,ZMDDXGl0,,Mateus A. Kreuch 的《minecraft-miniature-shader》分支，具有大型视觉扩展层。
+,g8XFxSeP,,它色彩缤纷、怀旧，融合了复古美学和永恒的复古感觉
+,cOY8vlyQ,,带有一些阴影的着色器！颜色！
+,JMcDg496,,这个项目会让你呕吐！
+,WwzQD0SU,,平滑着色器，可以在任何系统上运行
+,2cw8yKvY,,该着色器适用于低性能电脑，或者仅适用于您想要一个简单的着色器。
+,pWeVnXDz,,Light and Shadow 通过改进的方块和天空照明、基于阴影贴图的阴影、GI 遮挡、LabPBR 材质支持和大气视觉效果增强了 Minecraft。
+,1I3dfiuC,,Doruk 的 Shader Plus 是一款基于 Mellow 的高级着色器。
+,W5bzJMwc,,它是一个轻量级的着色器包，使 Minecraft 看起来令人惊叹，并确保与移动设备的兼容性。
+,pH4riL7j,,我自己的小着色器，这很奇怪，哈哈
+,fIae0ZD5,,PlusM1 是一个着色器包，专为寻求现代图形体验而不牺牲 Minecraft 的本质和视觉形象的玩家而设计。它结合了动态阴影、沉浸式大气照明和流体天气效果。
+,9rdRg62O,,Intel HD 上 60-100 FPS - 无需 GPU！具有上帝光芒和黑暗洞穴的精简版着色器
+,JrocOsNB,,Shaderpack for Minecraft Java 添加了明亮的光线和阴影
+,uKUzCNsg,,普通或虹膜的抗锯齿 (SMAA) 和锐化
 ,WTBaGxsU,,
 ,cdZAl3l6,,
-,HSeYKX4p,,
-,crTs8oka,,
-,oAeXD5jG,,
-,HkMe13oU,,
-,UqY4RQhr,,
-,JH3s1XBW,,
-,4j2IMXWX,,
-,R9p5LgWC,,
-,FASazh1z,,
+,HSeYKX4p,,该着色器仅添加一些特定于块的颜色和阴影。它可以在最少的设置下工作。
+,crTs8oka,,添加精简着色器，同时保持性能。
+,oAeXD5jG,,好吧，我无聊得发疯，所以我超快地编辑了化妆，所以它看起来像凯恩和林奇或wtv
+,HkMe13oU,,Ultimate Fusion Shaders 是 Minecraft Java 版着色器包，旨在通过美丽的天空、逼真的灯光、动态云、反射水和身临其境的大气效果来改变游戏。以发光的日出和日落为特色，细节
+,UqY4RQhr,,WINDOWS 一个简单、轻量级的着色器，适合那些想要出色的视觉效果，同时仍保持 fps 的人。
+,JH3s1XBW,,MACOS 一个简单、轻量级的着色器，适合那些想要出色的视觉效果，同时仍保持 fps 的人。
+,4j2IMXWX,,在我看来，用优化且更漂亮的一个替换香草发光着色器
+,R9p5LgWC,,添加一个可用的 2008 客户端平视显示器
+,FASazh1z,,Nivora Shaders 具有平衡的色彩、更柔和的阳光、柔和的绽放以及美丽的香草风格氛围，而没有过多的视觉效果。
 ,GXne9Rh0,,
-,9Rg9KKDK,,
-,yFRLQ6nx,,
-,8d8lkScD,,
-,dti7mEIx,,
+,9Rg9KKDK,,温暖、风格化的灯光，专为在集成显卡上运行而设计
+,yFRLQ6nx,,这是 Minecraft Java 版 26.2 版着色器。该着色器与 Iris 版本 1.11.1 兼容。该着色器为 Minecraft 添加了逼真的灯光和阴影以及绽放效果。
+,8d8lkScD,,将所有颜色反转为相反颜色。
+,dti7mEIx,,允许帕尼尼投影而不是我的世界默认的直线投影，性能成本非常低
 ,pC9mvjo2,,
-,z9uzFtZT,,
-,SkEg5Q6H,,
-,4X4NFRB3,,
-,whtMJjFZ,,
-,rigq3TbB,,
-,tDNoLyAo,,
-,o3z6MbSg,,
-,yHwtds5X,,
-,a7BJsHow,,
-,nXx7itrW,,
-,Xng19eSP,,
-,SQvhCttl,,
-,bWgFkY1H,,
+,z9uzFtZT,,使屏幕呈橙色，就像手机和电脑上的设置
+,SkEg5Q6H,,在闪烁着魔力的光芒下，在不断筛选的迪斯科球下嬉戏。
+,4X4NFRB3,,一款受动漫启发的 Minecraft 着色器包，具有清晰的卡通着色块轮廓、蓬松的云彩和发光的矿石。它为游戏带来了充满活力、舒适的美感，以及时尚且令人满意的块选择轮廓
+,whtMJjFZ,,温暖的浅色、阳光阴影、摇曳的植物以及具有真实表面的水和熔岩。比 Lite 重，在普通 PC 上仍然可以使用。
+,rigq3TbB,,着色器包让一切都变得令人眼花缭乱。
+,tDNoLyAo,,轻量级着色器可在旧电脑和新电脑上运行，但看起来超级逼真：清澈的水、真实的夜空、梦幻般的结局、柔和的阴影。从 Potato 到 Ultra 的 5 种预设。虹膜和 OptiFine，1.21+。
+,o3z6MbSg,,专为低端设备上的最大 FPS 打造的超轻着色器。添加柔和的灯光和柔和的水波，同时保持香草水不受影响。适用于 Iris 和 OptiFine，1.19 至 26.3。
+,yHwtds5X,,一个自己的、很酷的 Minecraft 着色器来升级你的世界
+,a7BJsHow,,电影般的...活泼、生动、明亮、多彩...
+,nXx7itrW,,超越《我的世界》。走进现实
+,Xng19eSP,,适用于低端设备的简单 Minecraft 着色器
+,SQvhCttl,,真实的灯光和大气的视觉效果，经过精心优化以实现流畅的性能。
+,bWgFkY1H,,充满活力的 Minecraft 着色器，具有动画自然、动态灯笼和链条、发光门户、大气照明、水效果和广泛的自定义。
 ,b8176M1z,,
-,y4W832kH,,
-,quyQHxX7,,
-,cp1mknH2,,
-,HgWVd3hC,,
-,DoODk4HD,,
-,dJEvIEin,,
-,8Pp5Mitp,,
-,dECMsfLq,,
-,j4zLgsSj,,
-,F02G3fXw,,
-,GboFX9a3,,
-,ioPkf1jI,,
-,iSAqbF7x,,
-,L5dehyse,,
-,qpA3SxtS,,
-,F03D4KFh,,
-,V2DYYxvS,,
-,1L9qsAbm,,
-,ZZVgotgI,,
-,frac8sks,,
-,Rn5nNhVt,,
+,y4W832kH,,Iris 着色器包，具有物理天空、柔和的阴影、体积云和清澈的水，在洞穴和夜间具有普通亮度。
+,quyQHxX7,,逼真、专业、优质的 Minecraft 着色器
+,cp1mknH2,,用于 Crystal PvP 的轻量级增亮着色器。
+,HgWVd3hC,,该着色器包可以超越低端 PC 的限制，因为它提供高 FPS，但也显示令人惊叹的视觉效果。视觉效果可以在着色器包设置中完全配置。享受！
+,DoODk4HD,,一个改进我的世界风格而不是取代它的着色器
+,dJEvIEin,,轻量级着色器包，具有美丽的灯光、柔和的阴影、充满活力的天空和逼真的水，针对中低端 PC 进行了优化。
+,8Pp5Mitp,,EarthShade EarthShade 是一个用于 iris/optifine 的现代现实着色器包，具有非常好的世界观，下界和末地仍在进行中，（仍然有视觉错误，请支持我的项目）
+,dECMsfLq,,用于实现火箭联盟风格照明的着色器包！
+,j4zLgsSj,,适用于低端 PC 和集成显卡的轻量级梦幻着色器包。柔和的光线、朦胧的天空、柔和的氛围和高 FPS——没有光线追踪，没有膨胀，只有流畅、梦幻的香草+视觉效果。
+,F02G3fXw,,尝试重新创建 TikTok 编辑中看到的“深度风格”效果的着色器。
+,GboFX9a3,,适用于低端 PC 的超轻量级着色器包，具有波浪状的树叶、优化的性能和零延迟。
+,ioPkf1jI,,神光、柔和的彩色阴影、波动的水和植物、动态的天空和电影般的花朵——一个让 Minecraft 看起来不可思议的着色器包。
+,iSAqbF7x,,一个幻想的 Minecraft 着色器，具有良好的视觉效果，并且运行良好。
+,L5dehyse,,着色器太好了，你的电脑无法处理它。或者真的加载它
+,qpA3SxtS,,从 Mellow 分叉出的更高性能着色器。支持低端和高端构建。甚至可以在集成显卡上运行！
+,F03D4KFh,,具有逼真照明的近乎普通的着色器：太阳和月亮阴影、带有柔和阴影的温暖手电筒光、背光（边缘照明）和角阴影。 OptiFine 和 Iris；我的世界 1.16.5–26.3。
+,V2DYYxvS,,性能良好、高度可定制、受假光线追踪/RTX Bedrock 启发的着色器。
+,1L9qsAbm,,一款轻量级的 Minecraft 着色器包，可实时模拟红色盲、绿色盲、蓝色盲和全色盲。
+,ZZVgotgI,,所以香草 - 香草我的世界的一个小着色器
+,frac8sks,,具有雾状和温暖外观的着色器。它利用 Iris 添加的新功能来实现以前无法实现的效果。
+,Rn5nNhVt,,高性能电影着色器包，具有逼真的程序云、平滑的水波和鲜艳的色彩，针对流畅的游戏进行了优化。
 ,ZQ2ILXE5,,
-,69WtIL3W,,
-,j5OKSjVO,,
+,69WtIL3W,,一个温暖、怀旧的着色器包，让每个 Minecraft 下午都感觉像一段回忆。金光、柔和的霞光、飘逸的神光、彩绘的云彩、清澈的活水。
+,j5OKSjVO,,将 Minecraft 变成印刷漫画：半色调墨点、柔和的颜色、墨迹轮廓和 Ben-Day 天空。
 ,YBxHE85X,,
-,1x0tnMFF,,
-,fjTCryQj,,
-,8riXSAMP,,
-,y5vfr9HA,,
-,QtsvJBsT,,
-,94NeFeu4,,
-,CNDxwBeO,,
+,1x0tnMFF,,一个电影般的轻量级着色器，专注于美丽的灯光、大气的天空和沉浸式的世界。
+,fjTCryQj,,轻量级风格化着色器包，具有柔和的灯光、丰富的阴影和大气的天空，专为性能而打造。
+,8riXSAMP,,这个光影为游戏增加了灯光，为低性能电脑玩家提供良好的游戏光影体验此着色器为游戏增加了照明，为低性能电脑的玩家提供了良好的照明体验。
+,y5vfr9HA,,Iris 的真实着色器包：基于物理的天空、体积云、详细的水、带有水坑和水滴的雨、柔和的阴影、彩色块光和北极光。
+,QtsvJBsT,,充满活力的着色器，带有发光的云、彩色的灯光和改进的氛围。
+,94NeFeu4,,SalicylicShaders 的优化版本，具有更好的云和阴影。
+,CNDxwBeO,,一个不错的 Minecraft iris 着色器
 ,vU3ltJcl,,
-,grDZyCea,,
-,xRdgoveU,,
+,grDZyCea,,WarmToon：适用于 OptiFine 和 Iris 的温暖卡通风格着色器。预告片中的《我的世界》：柔和的金色光芒、柔和的阴影和舒适的暖色调。
+,xRdgoveU,,着色器绘制两个条形，顶部和底部，就像电影一样。
 ,Bw9ayJxa,,
-,wzS9q73B,,
-,nshTeIRo,,
-,YyPJLm6m,,
-,cOGguazG,,
-,y2DJU4H3,,
-,S3qxPklg,,
-,wZuaoPKt,,
-,tc4vX1kU,,
-,PPtMEiLU,,
+,wzS9q73B,,"黑暗回声视觉：不断扩大的光环扫过黑色世界并显露出方块轮廓。 37 种颜色、7 个配置文件、100 级滑块，一张便宜的通行证。 Тёмное эхо-зрение: расходящиеся волны света подсвечивают контуры блоков в темноте. 37 цветов, 7 профиле"
+,nshTeIRo,,微型着色器叉。添加 Bloom、彩色照明、自发光、Sunrays 和 Voxy 支持。
+,YyPJLm6m,,一个逼真的香草+着色器包，专注于平静、温暖的灯光、自然的天空、柔和的阴影和身临其境的水。
+,cOGguazG,,一个简单的着色器，可以增加活力，添加简单的阴影并且高性能
+,y2DJU4H3,,每个效果都针对深度和真实感进行了调整。
+,S3qxPklg,,构建为清理、更明亮、外观更自然的执法记录仪着色器分支。
+,wZuaoPKt,,一个轻量级、单通道 Minecraft 着色器包，专注于 PBR 风格的反射和材质响应
+,tc4vX1kU,,一个以性能为中心的可定制着色器包，目前锁定为“真实”预设样式。
+,PPtMEiLU,,一个温暖的、卡通风格的 Iris 着色器包：活水、色彩缤纷的天空、每个生物群落着色的下界，以及变成外太空、有地球、银河系、航天飞机和宇航员的末路。
 ,FXpJpBF6,,
-,uh5zMOHB,,
-,PccXNiQo,,
-,woNcvB9X,,
-,T3DBNJDQ,,
-,UfByrKDb,,
-,prStxnfl,,
-,Sg9Xk4th,,
-,sp1FliB0,,
-,wlMXrWqB,,
-,wbbGdolS,,
-,JS0DDk1D,,
-,elg5yc8k,,
-,OLiD3cNr,,
-,jbA7c5LN,,
-,eyZ7qEt5,,
-,MDCHjtuJ,,
+,uh5zMOHB,,极简着色器，旨在保留原始的《我的世界》氛围
+,PccXNiQo,,添加复古静态噪音和安全摄像头故障效果，灵感来自《玩具熊的五夜后宫》(FNAF)。
+,woNcvB9X,,一个濒临崩溃的世界：怪异的阈限空间融化成霓虹灯故障、扭曲的方块和闪光。一个被抹去的现实。
+,T3DBNJDQ,,适用于每个版本的超轻量级着色器，但目前还没有。纯 GPU 数学可在低端笔记本电脑上实现稳定的 30 FPS。 0% 显存浪费。
+,UfByrKDb,,通过动画风格的充满活力的灯光、动态天气、逼真的水、大气雾和身临其境的环境效果，让您的 Minecraft 世界变得栩栩如生。
+,prStxnfl,,Eptune 的 Dappled Shaders 是互补着色器的重新着色、秋季主题分支。
+,Sg9Xk4th,,这个着色器包添加了半现实的云彩、非常好的神光、雪地生物群落中的极光。最重要的是。一个土豆就能跑这个！
+,sp1FliB0,,一款轻量级的 Minecraft 着色器，具有柔和的灯光、逼真的水、美丽的天空和流畅的性能。
+,wlMXrWqB,,Yt 的 AI 编码基础着色器：@AmiChoiGame
+,wbbGdolS,,带有黑洞和太空恒星的着色器
+,JS0DDk1D,,这个项目包括很多抗锯齿功能。
+,elg5yc8k,,一个极轻量级的着色器，可添加超浓雾以及使用光源清除所述雾的方法
+,OLiD3cNr,,通过琥珀化石进行《我的世界》。
+,jbA7c5LN,,适合您的黑暗大气着色器
+,eyZ7qEt5,,Sunlit Shaders 是一款较暗的电影级 Minecraft 着色器包，具有柔和的阴影、温暖的阳光、发光的日落、反光的水、动画树叶、云、花朵和改进的照明。
+,MDCHjtuJ,,使月球在太阳前面渲染，以便通过数据包可以实现日食。支持沃克西。可选的帕尼尼投影开关默认处于关闭状态。
 ,4c91isIL,,
-,b3S7fxCy,,
-,meyJP1eJ,,
-,kmwfVOoi,,
-,W3QK7DQz,,
-,l6Uqs2fS,,
-,Q6RQF9Oa,,
-,BrRak9pu,,
-,rinvvngy,,
-,DiGQENDV,,
-,yY9oI7oz,,
-,6NnvPzWJ,,
-,Gdq9dXUk,,
-,z8EjLYqN,,
-,chKtnjkM,,
-,McUqXQ0J,,
-,yhXP52S3,,
-,VP9picRm,,
-,PgdT4v4a,,
-,xJNabPID,,
-,s8ZCVd1a,,
-,LypdYQ63,,
-,OT1P0oHO,,
-,bvDpxd8c,,
-,EQs4Ewl7,,
-,hNGQT69K,,
-,68DAChCV,,
-,a8nz2nHG,,
-,2euhaJq5,,
-,2jvH1Rcl,,
-,5FTpbyBl,,
-,gGrRQIse,,
-,MVFwE4xD,,
-,XuGx9Ezb,,
-,IsJZJfNT,,
-,kih5VmNo,,
-,jiOSfcba,,
+,b3S7fxCy,,该着色器增加了游戏亮度。
+,meyJP1eJ,,《我的世界》中最真实的黑洞。
+,kmwfVOoi,,[WIP] 一个基于互补重新构想的游戏着色器包，具有带有锐利阴影的彩色块光
+,W3QK7DQz,,普通渲染，但带有 TAA
+,l6Uqs2fS,,尝试为 Iris 重新打造新的“充满活力的视觉效果”。
+,Q6RQF9Oa,,着色器旨在实现最大速度，同时保持良好的视觉效果。可从低端计算机扩展到高端计算机。
+,BrRak9pu,,适用于现代硬件的干净、高性能着色器
+,rinvvngy,,FullBright2 现在被命名为 Clarity，它可以消除所有阴影和雾气，让您看清任何地方，可用于夜间采矿或旅行。
+,DiGQENDV,,Lux 是一个高保真 Minecraft：Java 版着色器包，基于 Capt Tatsu 的 BSL 着色器。
+,yY9oI7oz,,尝试使用最真实的着色器来保持良好的性能；适用于《我的世界》Java。
+,6NnvPzWJ,,一个轻量级的着色器包，旨在增强原版美感。
+,Gdq9dXUk,,没有 mods 或 FPS 损失的着色器。与 26.1-1.20.5 Vanilla、Sodium 和其他 mods 兼容！
+,z8EjLYqN,,MC 的非常优化的着色器包：Java 版本，大约自 2012 年开始！可在任何硬件上运行，并支持自 1.7.10 以来的所有 MC 版本。
+,chKtnjkM,,非常简单且最适合您的着色器！
+,McUqXQ0J,,只需将彩色照明和动态灯光添加到用于 Potato 计算机的非常快速的着色器中，并具有可选的阴影、纹理升级和出色的 PBR 支持。还支持 Voxy 和 Distant Horizo​​ns。
+,yhXP52S3,,一个相对简单的《我的世界》着色器，用于模拟旧 VHS 录音的外观。
+,VP9picRm,,一个高性能且充满活力的 Minecraft 着色器。
+,PgdT4v4a,,Glimmer 是一个 Minecraft 着色器包，设计简单且高性能，同时保持基于物理的自然外观。
+,xJNabPID,,虹膜着色器为您提供手电筒！
+,s8ZCVd1a,,与玩家 Ben 合作的 EclipseLite 改进版本
+,LypdYQ63,,[WIP] 半真实的 Minecraft Shaderpack，具有生动的视觉风格。  基于补充重新想象。
+,OT1P0oHO,,阴影、波涛汹涌的水流和熔岩
+,bvDpxd8c,,高品质逼真的 Minecraft 着色器包。
+,EQs4Ewl7,,Allium，一种互补的无界编辑。将创造力推向极限。
+,hNGQT69K,,一个干净、充满活力的着色器，具有良好的性能！
+,68DAChCV,,以春天为主题的清新清晰的着色器包。
+,a8nz2nHG,,Minecraft 中的复古计算
+,2euhaJq5,,适用于低端硬件的轻量级着色器 - 香草风格
+,2jvH1Rcl,,通过阴影、反射等改进了原版 MC 的外观。适用于任何土豆！
+,5FTpbyBl,,简单的着色器，目标是模仿 PSX 游戏的外观。
+,gGrRQIse,,让您的游戏看起来像 Minecraft 预告片，但具有更高的 FPS。
+,MVFwE4xD,,适用于 Minecraft Java 的高性能原生着色器
+,XuGx9Ezb,,一个着色器包，旨在在保持游戏美感的同时为各处提供亮度。
+,IsJZJfNT,,复古和 Lo-Fi 模拟着色器。
+,kih5VmNo,,一个简单的着色器包，旨在重现 Lethal Company 的视觉风格。
+,jiOSfcba,,BTB 是一个模拟老式 PS1 3D 游戏外观的着色器。
 ,2vBMeaEW,,
-,ZuJPfLHp,,
-,xM96NJmk,,
-,9gxVXUDr,,
-,m9mH4vjB,,
-,gxUihgVw,,
-,zf7q9mVY,,
-,7FjF4us6,,
-,3cdrsl5X,,
-,dzx2zisP,,
-,iZBu2k8u,,
-,RC7Z2EaZ,,
-,iCrp3Ew5,,
-,ZUcNZHzL,,
+,ZuJPfLHp,,将 Minecraft 转变成一个神奇的奇幻世界，其中包括发光的夜间萤火虫、闪闪发光的极光、充满活力的电影灯光和动态天气。
+,xM96NJmk,,YoFPS 是 Chocapic13 的着色器编辑，专注于质量和性能。
+,9gxVXUDr,,适用于 Minecraft Java 的电影着色器，具有末地黑洞和白洞、大气照明、体积云、水反射和电影自动对焦。
+,m9mH4vjB,,[WIP] 一个 Minecraft 着色器，致力于捕捉现实生活中的一些美感，与我们都喜爱的 Minecraft 的独特氛围和块状美感混合
+,gxUihgVw,,使盔甲装饰在黑暗中发光。无需模组！
+,zf7q9mVY,,vulkanite mod 的路径追踪着色器包，比演示包更好
+,7FjF4us6,,带有彩色灯光的香草风格着色器，许多生活质量功能和旨在实现最高性能的视觉改进。
+,3cdrsl5X,,PixelCraft Shaders 是一个互补着色器编辑，旨在复制像素艺术。每一张截图都是一件栩栩如生的新艺术品！
+,dzx2zisP,,Vanilla+ Shader，支持 Optifine 和 Iris 几乎不影响性能
+,iZBu2k8u,,风格化、明亮的奇幻氛围
+,RC7Z2EaZ,,该着色器将您的游戏变成美丽的冬季仙境。
+,iCrp3Ew5,,风格化的幻想着色器旨在振兴您的MC世界（非常工作正在进行中）
+,ZUcNZHzL,,添加一个简单的滑块，允许您更改饱和度
+,Xjk5GVRr,,香草味，点燃得恰到好处——一路推下去。每天晚上都有日食和极光，日食，发光的矿石。 1.19.x-26.4.x！
+,WsoFVMgc,,风格化与性能的结合
+,28H2irfC,,适用于 Minecraft 的轻量级着色器，具有逼真的光照和柔和的阴影。
+,ex3sx5Wn,,为《我的世界》提供电影般且高度可定制的视觉体验。无需高端 GPU 即可探索新的天空、动态光照、体积云和行星大气层。
+,SAiL7h1f,,具有体积云、光线和柔和的电影灯光的轻量级着色器包。专为在低端设备上流畅运行而设计，并且高度可定制。 Alternatif yang lebih pendek：具有体积云和光线的柔和电影着色器。制作为
+,o8xggQ8S,,Minecraft 的复古风格着色器！
+,H0NzCzIx,,痕迹的编辑 - 光芒四射！着色器。添加了香草风格的云选项、新的像素水、更多的样式和大量额外的滑块。
+,W2roaN8R,,米克的调整的光辉版本。痕迹的编辑 - 光芒四射！着色器。添加了香草风格的云选项、新的像素水、更多的样式和大量额外的滑块。
+,vRmou5uM,,视觉着色器遵循一个简单的理念：美丽的视觉效果、流畅的性能以及为每个人提供身临其境的 Minecraft 体验。
+,t6fe7kkn,,轻量级 Vanilla+ 着色器，具有清晰的块反射、充满活力的天空和大气维度
+,2cKvwlEZ,,试图让我的世界天气看起来漂亮。
+,fVElstMy,,基于原有风格的着色器，可以为游戏物体添加轮廓，使图形更加卡通
+,ckTKAs2b,,一个试图营造神秘气氛的着色器，仍在开发中。
+,oUtFVqSY,,个人对Sundial Lite的简单修改。
+,GQzMXmzH,,一个轻量级、忠实原版的着色器包，具有柔和的云、干净的水、温暖的块照明和高 FPS。
+,IKa4ktHZ,,一个为所有东西添加轮廓的包！
+,EGLiNMH2,,Rift Shaders 是一个超轻量级着色器包，添加了基本的着色器内容。一些效果，一些阴影，你知道吗？
+,AZUZhdiB,,使云变白而其他一切变黑的着色器
+,CGMMa4Ji,,带有轻微雨味的着色器。
+,PFPUNiJp,,白雪皑皑的冬季主题资源包！
+,qTyRpMMN,,Parhelion 是一个具有全局照明的半现实奇幻着色器。
+,ZqKbFLAg,,一个奇幻风格的着色器包，将 Minecraft 变成一个神奇的世界：发光的极光、星云天空、流星、迷人的水和温暖、生动的光线。支持 Iris、Oculus 和 OptiFine。
+,TxpEaMDk,,视觉和性能升级至 ComplementaryUnbound。
+,NRNJNS9V,,视觉和性能升级为“Complementary Reimagined”。
+,CEkE0ksb,,Minecraft 的大气着色器包，具有电影灯光、深阴影、反光水、柔和的雾和黑暗的喜怒无常的夜晚。
+,BG3xXXpg,,专为低端 PC 打造的简单轻量级着色器，可提供更好的光照、阴影和视觉效果，同时保持流畅的性能。
+,Ke5GgIX9,,高端 Minecraft 着色器，具有逼真的光照、阴影、反射、体积云和电影视觉效果。
+,82h7iXMB,,高品质 Minecraft 着色器专注于令人惊叹的视觉效果、逼真的光照、细致的阴影、美丽的水反射和身临其境的氛围。
+,lQS5G5xC,,扁平、具体的资源包
+,8qpb0TzT,,Vanilla+ 着色器在土豆上运行并一直到路径追踪照明。生动的天空、季节、海岸线波浪和末地的黑洞。
+,N1BIOvQX,,旧时最爱回归！轻量且快速！重新设计并从增强默认值移植。
+,OzlXkXyM,,为实体添加透明度！
+,1KNMo6Id,,TrueLightFX 是一个自定义 Minecraft 着色器，提供广泛的可自定义设置。
+,rbegsPUw,,具有多种设置的注重现实主义的着色器。
+,ERzpKqiQ,,一个更酷的土豆着色器！
+,IncNSyyi,,一个非常轻量级的 Minecraft 着色器包，设计用于在低端硬件上运行。
+,4vvEmj8p,,一个简单的 Minecraft 着色器，专注于逼真的水渲染和微妙的香草视觉增强。
+,OCmyF3Cs,,用于舒适的电影世界的雾气、迷雾着色器：柔和的高度雾、带有罕见血月的月相、一天中不同时间的水、雨水和水坑，以及充满风暴的结局。
+,IRyEg0Sb,,专为恐怖模组包制作的着色器包
+,wWS77kEk,,适用于低端规格设备的简单 Minecraft 着色器
+,dxoTuov8,,适用于 Minecraft Java 26.3 和 26.4 的着色器（不带 mods）：摇曳的树叶和草、金色的日落、蓝色的月光、温暖的火炬光、辉光和柔和的阴影。一个资源包加上一个小数据包。没有 Iris，没有 OptiFine，没有装载机。
+,gwFCxJ4E,,所有纹理都可以动画移动的包！
+,JKmV3P8J,,将 Minecraft 设为黑白
+,2gKiWP6Y,,持续的帧回声和显示伪影。
+,VXl7q2GF,,类似 RTX 的光照，具有体积水和云。
+,iQ7o7wlG,,电影级黑白着色器。
+,oTF1LJqm,,鱼眼镜头通过径向扭曲 UV 坐标来扭曲纹理。
+,LvtQEwjR,,舒适的着色器包、柔和的光线、喜怒无常的天空、活水。
+,ijajuutw,,具有动画倾斜和微妙相机抖动的屏幕扭曲着色器。
+,JDDPVSQl,,温暖舒适的氛围和温馨的阴影。
+,hYmXv4lM,,创建波浪形、像素化 CRT 风格的失真效果。
+,U0N3AeVX,,VOYA 着色器是提供逼真且温暖的视觉风格的着色器；它们基于 Voyager 着色器，该着色器已经很长时间没有收到更新了。
+,2cbOUuF5,,质量、性能和兼容性的平衡
+,xxW7JsXp,,轻松增强原版视觉效果。
+,oVImi9BV,,轻量级着色器，可实现逼真的照明和更好的视觉效果。
+,qCur2p1Q,,动态大气 Minecraft 着色器，具有电影天空、体积云、沉浸式照明和反应天气。
+,RI6Zer4m,,动态陶醉视觉效果着色器。
+,aKaN9eOI,,实验深度反演和感知焦点研究。
+,XJCVtujM,,轻量级全息后处理视觉着色器。
+,nQxAiEqd,,颗粒状、扭曲的模拟氛围与专为内容创作者打造的轻量级着色器相结合。
+,41qDSipJ,,迷人的外观和流畅简单的路径追踪。
+,ceBS0tXc,,动画恶魔扭曲和屏幕损坏着色器。
+,zoe0DSv0,,MPEG 风格的 datamosh 压缩工件。
+,3isTNWVr,,诅咒你的观点！诅咒自己。
+,2BCViFO0,,视觉损坏和显示退化着色器。
+,WLkdXnId,,多模式色盲模拟着色器。
+,Cvgers35,,时变颜色感知重新映射着色器。
+,eiZKiQ2v,,一种使 3D 看起来像喝了咖啡因的老式卡通片的着色器。
+,7D3l5SH1,,通过噪声、脉冲和光失真效果模拟失明。
+,85I8M36s,,模拟不稳定的互联网流媒体工件。
+,K6uGl6ZR,,具有卡通效果的轻量级渲染。
+,ZPlXpCUX,,该死的醉酒般的扭曲着色器。
+,xhSIVWgz,,大气照明、天空和自然景观。
+,6FPiJZxx,,360 度相机启发的航空相机模拟着色器。
+,hykOznvB,,将亮度设置乘以 10 倍，以实现全亮。使用新的 1.21.2 光照贴图核心着色器，这意味着它可以与 Sodium 配合使用。喜欢夜视
+,RRCbhkMA,,Minecraft 的附加功能，可实现彩色魔法闪烁。  适用于普通和改装客户。
+,1j3V3kVa,,着色器包名称完全空白/什么都没有。
+,fHNNOQ6a,,一款轻量级、美观的 Minecraft Java 版着色器包，专为 Iris + Sodium（Fabric / Quilt / NeoForge with Iris）而构建。委内瑞拉制造。
+,TvcJANtv,,去除水和熔岩雾：在水下和熔岩中清晰可见。陆地雾保持原样。
+,zacn1giV,,洞穴和无月的夜晚变得非常黑暗：没有光线到达的地方，屏幕就会变黑。
+,cNblwJZb,,风格化的 Minecraft 着色器
+,89GpJL7z,,《我的世界》的相机运动模糊：平滑转弯和冲刺，香草看起来不然。
+,M7kILdHK,,着色器为美丽的天空增添舒适的冬季氛围
+,OIp6Zoxz,,适用于黑夜和洞穴的手电筒：从您的视野中发出锥形光，香草外观。
+,V4f1kKvr,,一个黑暗的、原始的恐怖着色器，带有蠕动的黑暗、闪烁的火炬光、手持灯和血红色的末地天空。
+,Ohjuf7He,,具有光线追踪、路径追踪等功能的 Shaderpack
+,1ax2oxa6,,具有审美氛围和幻想、半现实主题的大气着色器。
+,xahkWQyz,,macOs Shaders 是一个围绕 Apple Silicon 设计的可定制着色器包，通过 Iris 添加风格化的灯光、云、水、阴影和雨效果。
+,IQy44w7p,,Shaderpack 模仿旧版《我的世界》控制台版本的外观
+,azn8A7p2,,一个轻量级、逼真的着色器包，具有生动的天空以及主世界、下界和末地的独特外观。专为在中端 PC 上保持快速运行而设计。
+,ljy94DaY,,NightOwlShader 是一款轻量级着色器，具有柔和的色彩、柔和的阴影和清晰的像素边缘。夜晚被故意照亮，因此对于那些在天黑后度过大部分时间的玩家来说，这是一个舒适的选择。
+,zurYLfeu,,自定义、温和/轻量级着色器，像香草一样，同时保持世界看起来干净，为 IGPU 用户构建{查看描述以获取更多信息}
+,ZJch1z6v,,VeluneShaders 以令人惊叹的电影视觉效果、逼真的灯光和身临其境的氛围改变了 Minecraft。探索令人惊叹的环境、反射的水域和全新的宇宙。
+,HDdyztjP,,基于导数的 Synthwave 着色器
+,obkLxTNx,,专为低端笔记本电脑打造的轻量、彩色 Iris 着色器包：柔和的阴影、逼真的云彩、金色的日落、太阳光线、摇曳的植物和闪亮的水，在英特尔显卡上以 20+ FPS 的速度呈现。
+,4b7H7lg6,,一个专注的 PvP 着色器包，具有可配置的播放器、生物和箭头高亮、运动模糊和全亮度。
+,yffmEt61,,梦幻般的太空主题着色器，带有紫色星云天空、发光的锁链、末地的银河龙和炽热的下界漩涡。通过彩色玻璃、逼真的水和雨提供真实的彩色照明。与 Iris 和 Distant Horizo​​ns 一起使用。
+,5eFgGFGB,,适用于马铃薯电脑的着色器，可在任何着色器加载器上运行，并可在任何环境下运行。
+,e2bX3jmj,,我为我的模组包创建了这些着色器，并想与您分享我的项目。
+,GSgyYvx1,,Spring v1，我的 Spring 着色器系列的早期作品。
+,fsVVaXGR,,具有发光矿石、电影神光和反射的着色器。
+,qzmERWqF,,适用于 Iris/Oculus 的逼真、轻量级着色器包，包含日出和日落天空、3D 云、极光和平静的水面，以及从 Potato 到 High 的性能配置文件。
+,FRaUO87s,,这是一个 PT 着色器，有波纹、沙子和雪迹，以及其他很酷的东西。希望您喜欢<3
+,JfjxXS4P,,超高 FPS 让 Minecraft 看起来令人惊叹！享受逼真的水面倒影、柔和的云彩和史诗般的宇宙末日天空。专为在低端笔记本电脑和高端游戏 GPU 上快速、流畅地运行而设计。立即下载并升级您的游戏！
+,muic7zPf,,该着色器呈现出丰富、复古的经典中国电影风格，具有温暖的黄色灯笼光芒和金色琥珀色高光。深邃的玉色阴影、柔和的光晕扩散和真实的胶片颗粒再现了令人回味的绘画风格的时代外观。
+,GJdZGlVs,,REM Shader 为 Minecraft 赋予了柔和、梦幻般的光芒——温暖的花朵、柔和的阴影和朦胧的秋光，让每个世界都感觉记忆犹新，就像从梦中醒来一样。舒适、轻盈、平静。作者：Autumn_Minecraft_2
+,UfknXpUm,,一个雾蒙蒙的恐怖着色器，带有类似旧电脑的设计
+,3WegBpKN,,BSS Shader 是一种轻量级着色器，保留了原始外观。
+,t7odDsj8,,该着色器也适用于 Potato PC
+,vp12PjXh,,想让你的 MC 世界看起来像一篇文章吗？下载！
+,8gnNI4jG,,TerraFirmaGreg 的着色器设置
+,ljopZJld,,最后，一个对原版友好的着色器！
+,TeC8YwYl,,将《我的世界》转变为一个阴森的奇幻世界，笼罩在浓雾和电影般的灯光之中。逼真的阴影、体积光线和潮湿的表面营造出独特的黑暗奇幻氛围。
+,ZgjTb2cR,,虹膜着色器包，具有逼真的水、生物群系天空和每盏灯的彩色光，专为 Elementar mod 制作。
+,GL8wUyMM,,电影 Iris 着色器包，包含暴风雨的天空、反射的水、自定义的下界和末地氛围以及 Low–Ultra 预设
+,AUwcd6Cg,,Aetheris 是一个 Minecraft 着色器包，它可以在保持性能的同时增强世界。
+,idQeTxXM,,添加全局照明、彩色光和阴影的 vanilla+ 着色器
+,lPC6zYYx,,受 Frutiger Aero 启发的 Minecraft Java 版着色器包。
+,iUfMj1OS,,我的第一个“不错”的 Iris 着色器包，包含上帝光线、绽放、彩色光等等！
+,pC34KLGt,,Tree Shader 通过美丽的灯光、鲜艳的色彩、逼真的水、令人惊叹的水下效果、动态的风和令人惊叹的天空来改造 Minecraft，同时保留 Minecraft 的独特魅力。
+,Rf2Zd5IW,,基本上是一个专门为老一代设备调整的轻量级着色器，提供精彩的图形。
+,5vNgmyWr,,宇宙着色器包：巨大的黑洞、磁星太阳、破碎的月亮、星座、炽热的下界和紫色的末地。
+,kf9xj80Y,,Iris 的真实奇幻路径追踪着色器
+,kGan5aTw,,Iris 1.21.1 的电影着色器：山峰上的朝霞、体积云、神光、生动的天气、详细的水和罕见事件的夜空。 4 个配置文件，160 多个选项。由 EasyCrashX 从头开始​​编写。
+,jFGVTzz5,,一个有吸引力的照明系统，不会导致 FPS 显着下降
+,ucaN18k9,,Iris 的自然世界空间照明、体积轴和水晶般清澈的水。
+,KW8pMora,,独特的动态着色器涵盖所有四个季节，氛围会根据天气和一天中的时间而变化 - 从美丽、宁静的早晨到黑暗、怪异的雷暴。
+,roTdzSEW,,你可以在玩《我的世界》时随时让“坏苹果”在游戏中玩
+,sWwGGmjh,,使 Minecraft 的视觉效果看起来更像预告片中的视觉效果。原始着色器是 ukrech 的 Miniature Shader。
+,LuMJ38N8,,BoundNight Shaders 用令人惊叹的灯光、美丽的天空、逼真的水和柔和的阴影改变了 Minecraft。体验全新的氛围，同时保持原始的 Minecraft 感觉。
+,IRNlXd55,,功能丰富的 Iris 着色器包，具有两种不同的云、雾、水和颜色分级外观，以及基于高度的雾、体积云、水焦散、脏镜头和复古滤镜。由 Chosentechies 制造。
+,Glln9lMc,,适用于狂野西部边境模组的电影 Iris 着色器包
+,xt4sT0Xr,,逼真的 Iris 着色器包，具有体积云、彩色块照明、远距离阴影、海洋风格的水和完整的遥远地平线支持。
+,SbtjUZEK,,具有像素块美感的风格化着色器包。     像素块的风格化光影
+,mKLLfec6,,适用于低端电脑的着色器，看起来仍然很酷
+,g6FMljBY,,一个非常轻量级的着色器包，适合那些想要更真实的 Minecraft 体验的人
+,492RpZxW,,一个简约的高性能天空盒着色器，纯粹专注于大气美感，性能成本几乎为零。
+,HkIu7lnR,,阿尔法。逼真的着色器，包括生动的天空、投射阴影的云、在雨中被打湿的墙壁以及滚滚而来的风暴。默认设置下效果最佳。仅在 1.21.11 上验证，预计会出现错误。
+,IxwfjfCf,,Minecraft Java 着色器包，具有动态阴影、动画水和树叶、大气效果以及可定制的质量配置文件。目前正在开发中。
+,7WYUzIn8,,Iris 的柔和“香草+”着色器：电影照明、带有泡沫和反射的基于深度的水、自定义云、SSAO 和适用于低端到高端 PC 的质量配置文件。
+,uRCTldl9,,LD Shaders 是一款美丽的奇幻着色器，可为 Minecraft 添加云、水和风格化环境！可与虹膜着色器一起使用。  目前仅提供1.21.1，未来会有更多版本！
+,3l9zwXHY,,一款超轻量级着色器包，专门针对没有专用显卡的弱 PC 和笔记本电脑进行了优化。它提供流畅的 60+ FPS，同时提供美丽的柔和灯光、逼真的阴影、动画树叶和清澈的水视觉效果。
+,UPMiWd7E,,一个只修改水、云和阴​​影的着色器包
+,oLwRfs8C,,基于充满活力的视觉效果、mojang 渲染和独特的基于像素的艺术的像素化着色器
+,BGBMtNZj,,1.20.1 上 Iris 和 Oculus 拥有水晶般清澈的海水、温暖的自然光、柔和的体积云和生动的天空。
+,9vuE2Fwf,,🕳️ 黑洞着色器 将黑洞的力量带入 Minecraft！使用这款独特的着色器体验神秘的宇宙现象，具有令人惊叹的黑洞视觉效果。将您的 Minecraft 世界变得非凡并探索
+,9FLCO4C2,,重现旧版《我的世界》XBOX 360 或 PS3 美学的着色器包
+,2DnD1DkE,,专为 NexyMC Crafty Realms 服务器制作的轻型 Shaderpack
+,JuRmCa1G,,通过逼真的水、动态雾和先进的电影效果为 Minecraft 注入新的活力。
+,evjZYbR7,,Lueur Shaders 是 mc 1.16.5-26.x 的着色器包
+,f5nKqzbX,,Elumination Shader 是一款全方位、电影般且逼真的着色器包，具有标志性外观、ACES 色调映射以及从 Potato 到 Ultra 的图形预设。它还添加了体积云、SSR 水反射、遥远地平线支持等。需要虹膜。
+,Ik0gPrFU,,对于那些喜欢漂亮且微型着色器并具有良好优化的人来说，这是一个不错的选择（即使对于移动设备）
+,lYTD4myG,,AV Shader (Advanced Vanilla) 是一款轻量级 Iris 着色器包，旨在通过现代照明、动态天空视觉效果和柔和的水反射来提升 Minecraft 的默认美感。针对高性能进行了优化。
+,dZZDfQks,,复合 (CRT-NTSC) 着色器移植到我的世界
+,z4yLL3LD,,Minecraft 的电影虹膜着色器，具有体积云、带反射的逼真动画水、神光、花朵、圆形太阳和月亮以及绿色日食结束维度。
+,sCiq6Zj1,,在手机上制作的低端着色器。香草风格适合弱 GPU 和良好的照明。目前它有 6 种兼容语言。高度可配置。
+,4Ol4xRWO,,该着色器兼容低端设备，例如低端电脑或手机
+,INFUFNDB,,正在制作中的舒缓《我的世界》着色器包
+,aUiuigOk,,# W-Shader **W-Shader** 是适用于 Minecraft 的轻量级但视觉效果丰富的着色器包，旨在带来平滑的光照、逼真的水反射和电影运动，而不牺牲不同硬件设置的可玩性。 --- ## ✨ 关键功能
+,M1yUUE51,,逼真的视觉效果和高度优化的功能，旨在保持轻便并提供流畅的性能。
+,2oWFAOw9,,Iris 的现代高性能着色器包，具有电影照明、基于物理的水、动态阴影和沉浸式体积雾。
+,dD5oq1V5,,体素光线追踪着色器包，具有 GI、ReSTIR 光照、真实反射、模拟云、Bedrock RTX 外观和动画模式。
+,ZW1Ym8aw,,Samarium Shaders 是一款定制的高性能逼真着色器包，专为 Minecraft Java 版构建（支持使用 Fabric、Sodium 和 Iris 的 1.21.11 和 26.2）。它弥合了高端视觉沉浸感和优化性能之间的差距。
+,gaF5E2Er,,Umbra 是一款具有现实主义元素的着色器，同时为《我的世界》实现了新的视觉感受，吸引了那些喜欢空灵和超凡脱俗的风景的人。
+,bm7DEweK,,无需使用太多 FPS，即可让您的 Minecraft 变得真实
+,nEIVEFEF,,消除主世界、下界和末地的距离迷雾，以获得清晰的视野。无需模组。
+,5taDo0oi,,是一款适用于 Minecraft 的 Iris 着色器包，灵感来自中国传统水墨画艺术。利用后处理着色技术，将游戏视觉效果转化为实时水墨画风格——具有自然的墨色调层次、变化的布鲁
+,4A1AZFli,,一个性能良好、梦幻、风格化的着色器包，具有彩色灯光和精美的视觉效果。

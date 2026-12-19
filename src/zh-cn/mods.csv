@@ -118,7 +118,7 @@ name,modrinth,curseforge,description
 ,FGlHZl7X,687497,End Remastered的前身，The Lost Castle引入了一座巨大的城堡。内部藏有无尽的财富和一个早已消失的文明留下的谜团...
 ,xl3myxch,550778,ApexStudios所有模组必需的库模组
 ,Lq6ojcWv,574409,Enderman Overhaul 添加了20多种新末影人变种，各有独特音效、模型和动画！
-,WXDvMkR5,429291,禁用"实验性世界设置"警告界面
+,WXDvMkR5,429291,禁用实验性世界设置警告界面
 ,IKARgflD,458048,栅栏可以斜向连接？等等，这不合法。
 ,lo90fZoB,845831,一个树形任务模组，允许包制作者为玩家创建和包含可完成的任务
 ,VXgaJQ9n,386320,一个基于FPS游戏A.V.A的模组，添加了枪械等内容
@@ -300,7 +300,7 @@ name,modrinth,curseforge,description
 ,8bOImuGU,356461,简易缩放按键
 ,46KJle7n,551586,灾厄模组：添加高难度地牢、挑战性BOSS战与强力装备
 ,kidLKymU,1015105,末地要塞全面重制
-,gu7yAYhd,282001,ComputerCraft分支：为Minecraft添加可编程电脑与机器人
+,gu7yAYhd,1217571,ComputerCraft分支：为Minecraft添加可编程电脑与机器人
 ,DyTvM1dv,320163,增强世界环境氛围
 ,doqSKB0e,493348,完全自定义服务器聊天样式
 ,O9C0qdu8,442509,添加石英电梯
@@ -426,7 +426,7 @@ name,modrinth,curseforge,description
 ,NPCfuUI4,913400,Cobblemon的各类模组兼容包
 ,sRzS8pFG,952435,为Minecraft加入毛茸茸的仓鼠！
 ,78ZQG4Et,550916,Taterzens扩展：创建GUI交易员
-,R6PYx1PW,450603,🐟 副手持铃时，钓鱼上钩自动响铃
+,ZeRQIPEB,450603,🐟 副手持铃时，钓鱼上钩自动响铃
 ,L23x7zL8,238603,Minecraft低技术力计算系统
 ,TggYmc6t,410224,更严酷的环境挑战
 ,mfHP09ru,585081,新增中世纪奇幻风格画作
@@ -560,7 +560,7 @@ name,modrinth,curseforge,description
 ,sbJh4AZw,361026,以可召唤灵魂为核心的仪式魔法系统，支持自动化任务、海量物品存储、恶魔虚空采矿、强力附魔工具/珠宝制作、使魔辅助等丰富功能
 ,OkmRZ5fH,636003,使凋灵行为更接近基岩版
 ,kVa5y52B,319194,助力建筑的多样化玻璃类型
-,CEgQm5YJ,357540,将主物品栏、药水效果和装备显示到 HUD，并提供少量其他功能。
+,Kp2uclYl,357540,将主物品栏、药水效果和装备显示到 HUD，并提供少量其他功能。
 ,OIVHMITc,994391,助力在MC还原《FNaF：安全漏洞》的模组
 ,CT0O8jbT,669167,新增披萨等美食！现已登陆Modrinth！
 ,TQTTVgYE,349239,全面掌控你的原版游戏体验
@@ -654,7 +654,7 @@ name,modrinth,curseforge,description
 ,wMkevcSR,808006,为鼠标拾取/放置物品添加微小动画
 ,JiEhJ3WG,695107,为现有生物添加新变种
 ,gsJ6q45e,736884,添加星云并改造星空与光照效果
-,zv7fYVyQ,942945,抑制控制台"Detected setBlock in a far chunk"提示以减少日志体积
+,zv7fYVyQ,942945,抑制控制台Detected setBlock in a far chunk提示以减少日志体积
 ,V5ujR2yw,258371,Minecraft物理系统
 ,BgNRHReB,495191,BetterX团队的库模组
 ,80j65Nbw,70496,本模组整合了我其他模组的通用代码
@@ -816,7 +816,7 @@ name,modrinth,curseforge,description
 ,VqI5EAmI,859307,简单快捷——现在可以煎蛋获取欧姆蛋了！
 ,ongAyqum,907194,添加更多雪球变种的简易模组
 ,ZvaHbwoZ,292038,在玩家列表中添加可配置的数字延迟显示
-,13qq15Cg,492574,客户端模组，用于禁用Forge的"不兼容FML模组服务器"提示
+,13qq15Cg,492574,客户端模组，用于禁用Forge的不兼容FML模组服务器提示
 ,9KawNmQc,709773,FrozenBlock模组的核心库文件
 ,sdaSaQEz,633823,统一所有资源文件
 ,laX5CckD,699872,加速树叶腐烂过程
@@ -842,7 +842,7 @@ name,modrinth,curseforge,description
 ,q8MC5tW2,420709,用凿子将方块化作精细部件，打造万物
 ,KSyWOxT5,431430,禁用夜视效果闪烁
 ,zfbCkvdZ,455585,Kotlin语言编写的库模组
-,JD2NSu5O,223796,以太II是经典维度模组"以太"的续作，云端之上的敌意天堂将带来全新维度体验！
+,JD2NSu5O,223796,以太II是经典维度模组以太的续作，云端之上的敌意天堂将带来全新维度体验！
 ,uHWrqYcS,852668,乘着全新滑翔翼翱翔天际，探索世界之美！
 ,o5GUN4b1,409221,添加RPG风格的属性系统、等级与技能点
 ,dY183GiL,580137,Fabric版模组开发基础库
@@ -1199,7 +1199,7 @@ name,modrinth,curseforge,description
 ,GkIc6rRo,955605,CERBON模组的库文件
 ,UsLNxQgK,454382,强化精妙存储的出口/进口/构造/破坏/磁盘操作/接口/请求器
 ,1zZJrh9c,570050,铁路与水运交通模组
-,6b2RpJpx,474612,为起源模组扩展更多快捷键
+,vzxBRBiJ,474612,为起源模组扩展更多快捷键
 ,24CSPS1E,666942,想知道你的马匹真正实力如何？查看它们的属性统计吧！
 ,p1WH6sHr,852533,踏入恐惧与神秘的迷雾世界——《From The Fog》模组将传说中的Herobrine以沉浸式惊悚体验完美还原。
 ,KkxAa5Ed,352557,基于《进击的巨人》的Minecraft模组
@@ -1296,7 +1296,7 @@ name,modrinth,curseforge,description
 ,9q4wtMjp,877545,群峦传说拓展：新增树木/木材与采树脂配方
 ,pxcPUxNg,355910,以冒险探索为核心添加Herobrine
 ,uRSeGBg3,582149,村民简易化模组（服务端可用）
-,YDOf2ZPv,902233,禁用村庄生成
+,BHCrWnHJ,902233,禁用村庄生成
 ,DNECjG17,887125,我的模组共享代码库
 ,PGBgocFc,347635,🚪 自动开关周围的门（延迟可配置）
 ,tG6HkcWx,410743,🐝 可调节蜜蜂体型/群组生成/蜂巢容量/螫刺功能等
@@ -1331,7 +1331,7 @@ name,modrinth,curseforge,description
 ,OUhp5O2m,379232,Tesseract实现物品/流体/能量跨维度传输
 ,EkEzjF3t,839880,为Fabric Seasons提供《Oh The Biomes You'll Go》兼容支持
 ,qlc8dxM6,689083,穿越星门前往异世界——就在《我的世界》中实现！
-,6pZviNJw,543277,修复并缓解荒谬的"床被阻挡"错误提示
+,6pZviNJw,543277,修复并缓解荒谬的床被阻挡错误提示
 ,7jzrCiK0,932715,更多标签功能，以原版风格赋予玩家控制权
 ,8Tb4j8xo,292243,通过动态加载垂直区块（类似水平方向机制），实现（近乎）无限的世界高度与深度
 ,1QV9wNCJ,959503,为Cobblemon添加训练师对战系统，配备高难度AI
@@ -1469,7 +1469,7 @@ name,modrinth,curseforge,description
 ,jJthQvHv,417439,为游戏添加大量独特且平衡的附魔效果
 ,1qeWG44Y,579886,Apoli/起源模组的支持库，用于特定模组/数据包
 ,4RYXbwYJ,274782,可禁用世界生成的简易模组
-,GBB5TIXx,932466,添加现代军事战术护甲的模组
+,518JYCyS,932466,添加现代军事战术护甲的模组
 ,Bc9bwujS,377313,优化耕地践踏机制的实用调整
 ,OVb8ZE5p,709585,修复船只在特定高度坠落时损毁的漏洞
 ,aVBESYAJ,676133,修补涉及实体穿门死亡导致的复制漏洞
@@ -1499,7 +1499,7 @@ name,modrinth,curseforge,description
 ,Pww2zMWB,272450,用于所有衍生模组的新基础库(API)
 ,W9PF5nLR,430225,允许包开发者给现有生物添加额外AI目标
 ,tIKBCqVe,291499,CraftStudio模型导入与渲染库
-,MsGuTgPJ,821683,检测跨线程世界随机访问的调试模组，定位"多线程访问LegacyRandomSource"崩溃原因
+,MsGuTgPJ,821683,检测跨线程世界随机访问的调试模组，定位多线程访问LegacyRandomSource崩溃原因
 ,y2PnCYl0,862147,恢复Forge在1.13+版本移除的客户端重置数据包功能，修复由此导致的网络故障
 ,zgVJyCgK,522205,智能工具：按键自动切换最佳工具，根据挖掘等级/速度、伤害与附魔全盘评估
 ,uPWCQrVL,478890,界面音效增强包
@@ -1665,7 +1665,7 @@ name,modrinth,curseforge,description
 ,Bmda4Rq4,238048,在不添加新物品的前提下，新增原版风格优化机制！
 ,FSzRTvY9,436715,
 ,e4uFcbDl,867286,为CC:Tweaked提供更多红石捆线缆支持
-,w6JSkKSH,550678,移除"移动过快"警告与橡皮筋效应
+,w6JSkKSH,550678,移除移动过快警告与橡皮筋效应
 ,vKYhdfqW,911255,在配置维度/生物群系/结构中禁用飞行
 ,UoWImNDD,698475,新增绿宝石、石英、钻石及幽匿晶洞！
 ,z7UX4SHt,342097,🔮 以地狱门为中心，按可配置半径将（下界）方块扩散至主世界
@@ -1686,7 +1686,7 @@ name,modrinth,curseforge,description
 ,V8TerSIX,619346,精简F3调试菜单的杂乱信息
 ,sG4TqDb8,974009,在EMI内便捷查看矿石生成信息
 ,aUp4r9hY,484804,解决因基地下方洞穴藏有怪物而无法入睡的问题
-,WZ49g0N6,965825,将《光环》系列中的恐怖虫族病毒引入游戏！专家警告："一颗孢子足以毁灭整个物种"
+,WZ49g0N6,965825,将《光环》系列中的恐怖虫族病毒引入游戏！专家警告：一颗孢子足以毁灭整个物种
 ,ghrZDhGW,443823,用于管理与恢复玩家皮肤的服务端模组
 ,K8pn1qHf,513857,支持微软/Mojang/旧版账户登录验证
 ,4qpZwEbF,819886,RLArtifacts分支版，包含改良拟态怪、MoBends饰品兼容及新神器
@@ -1868,12 +1868,12 @@ name,modrinth,curseforge,description
 ,uuVy6k1s,824654,为Create模组的矿石提供可再生来源
 ,v3UlehfS,1111833,下界扩展：以原版风格全面革新下界维度内容
 ,xe4saW9d,697859,药水混合器：将药水效果融合为单一物品的小型模组
-,TEOa2X8B,670282,移除铁砧"过于昂贵！"提示的轻量级模组，彻底解放装备强化限制
+,TEOa2X8B,670282,移除铁砧过于昂贵！提示的轻量级模组，彻底解放装备强化限制
 ,oqKSI6b9,637284,新增10种可制作的特色武器
 ,MxQObDqi,1073649,从农田到餐桌：涵盖种植与烹饪的综合性农业模组
 ,epdnizGK,825308,为所有装备添加RPG词缀系统！包含锋利/防护/传奇等属性，还可在祭坛重roll词缀
 ,4x0lvE1l,1115297,通过生物堆叠大幅提升性能，含实体上限控制模块
-,CPC1U8Fg,1092010,实现"史诗骑士：盾甲武器"与群峦传说的完美兼容
+,CPC1U8Fg,1092010,实现史诗骑士：盾甲武器与群峦传说的完美兼容
 ,dPHKQ6xy,502671,用水桶和岩浆桶合成黑曜石！
 ,Q0XHpuQz,602450,新增游戏模式切换器等更多菜单
 ,wQlT8uIq,345039,🧟‍♂️ 恢复僵尸刷怪笼生成村民变种的功能（1.11版本移除）
@@ -1954,7 +1954,7 @@ name,modrinth,curseforge,description
 ,vbBQ6dVH,513524,Fabric地毯模组扩展，提供趣味功能
 ,YWZbIwtC,933960,🎵 临时显示当前播放曲目的GUI提示
 ,9o4YEocr,537738,在玩家背部渲染最后使用的工具
-,CllP7wW0,1115285,Almanac是我的模组共用库，包含多模组通用代码以避免重复
+,7BgsROit,1115285,Almanac是我的模组共用库，包含多模组通用代码以避免重复
 ,cE5SLYbv,621377,为支持的灯笼添加臀部饰品槽！动态光照需配合动态光照模组使用
 ,ilfn0HT9,690182,LudoCrypt动态音乐的分支版本！
 ,N6n5dqoA,1162908,全能 Minecraft 世界编辑器
@@ -1980,7 +1980,7 @@ name,modrinth,curseforge,description
 ,x6r7yhfi,688223,精美物品标签，仓储管理神器
 ,VdEsgz29,652058,本模组添加了传奇猫咪Bingus和Floppa，它们会为你的荣誉而战
 ,Whdtyi1Y,686578,限制游戏中可获得的最高经验等级
-,FAUSd09K,661261,"我制作的多个模组共享代码库。能加速新模组开发，并简化跨版本移植。flib - /flib/ (WPI) 一个介于3到4之间的元整数。参见grix, N."
+,FAUSd09K,661261,我制作的多个模组共享代码库。能加速新模组开发，并简化跨版本移植。flib - /flib/ (WPI) 一个介于3到4之间的元整数。参见grix, N.
 ,Y6d4uRJn,345981,🌱 允许玩家用普通种子将泥土转化为（高）草丛
 ,RXDYkg6Z,518410,根据游戏内事件触发音乐播放的模组
 ,5wCAeUff,951809,秘密门！外观与其他方块相同的隐蔽门！
@@ -2063,7 +2063,7 @@ name,modrinth,curseforge,description
 ,CCM0U9YU,897116,现代工业化模组的内容扩展包
 ,i0YLfiAL,446489,新增从石头到不可获取物的多种发电设备！
 ,HXHLSNPN,840098,生物现在有小概率掉落战利品箱！存在多种战利品箱类型。
-,GHiEjPkT,990902,背脊嵌着箭矢的伤痕彰显其凶性，在被称为"家园"的冰原潜伏游荡，严寒从未减缓它的速度。
+,GHiEjPkT,990902,背脊嵌着箭矢的伤痕彰显其凶性，在被称为家园的冰原潜伏游荡，严寒从未减缓它的速度。
 ,sNUaI7Ge,1048415,Create: Garnished的扩展模组，新增100+可食用物品及大量其他内容！
 ,s8FllF1q,850610,添加日式祭典食物的模组
 ,4UKlJSdk,958325,基于Fabric的RPG属性系统模组，为玩家与游戏添加角色扮演要素。
@@ -2259,7 +2259,7 @@ name,modrinth,curseforge,description
 ,WucESYhb,674456,允许在马铠上施加与玩家盔甲相同的附魔
 ,OtbeKtn3,1024152,服务器友好的区块加载模组
 ,yzoRWZpp,893150,添加可居住/破坏/探索的多样化生成建筑
-,HUZkxNTQ,1026040,将"Mekanism-Evolution"移植至1.20.1并新增内容
+,HUZkxNTQ,1026040,将Mekanism-Evolution移植至1.20.1并新增内容
 ,qm0tEl8v,1024631,支持在任何方块表面放置物品(单方块多物品)
 ,qelfSMnn,982512,为应用能源2添加导入导出卡
 ,iWwn7s9U,347921,🧟‍♂️ 允许自然生成具有自定义AI的巨人(基于僵尸机制)
@@ -2427,7 +2427,7 @@ name,modrinth,curseforge,description
 ,cUtsYbG5,576287,支持安装mcinstance格式模组包（可包含覆盖文件与下载项）
 ,qcz8IJ9L,839908,维系星系的无形之力
 ,hgNzwsf3,357362,新增多种栅栏方块变体
-,SBkd4mrC,849595,为游戏添加寄生突变生物
+,r0zJa8lV,849595,为游戏添加寄生突变生物
 ,NazssWmx,897227,新增多种陶器碎片，完美兼容原版及其他模组的碎片系统
 ,9vlChzlU,523830,🌾 加速作物收割/增大锄地范围/可逆向锄地还原土块
 ,1r5vvCad,930056,👻 2023恐怖主题：当心夜间的花朵...它们可能异变成怪物！
@@ -2717,7 +2717,7 @@ name,modrinth,curseforge,description
 ,eiYW74Yj,850725,服务端生存优化工具合集
 ,Bgz35D5U,1094418,农夫乐事巴西风味扩展包
 ,OifMIGuH,1063011,全面重制伤害机制，包含元素伤害与盾牌格挡系统
-,1DkaQinc,869431,为朋友制作的粗糙版Cobblemon"繁殖"系统
+,1DkaQinc,869431,为朋友制作的粗糙版Cobblemon繁殖系统
 ,Iugiwphr,543209,村民交易回收系统
 ,pHNT1iyc,1067672,又一个面向开发者的库模组
 ,pcspJ4DD,967818,为Ad Astra添加意想不到的新内容
@@ -2871,7 +2871,7 @@ name,modrinth,curseforge,description
 ,bvgy8HrZ,958065,ComputerCraft与Valkyrien Skies的简易联动组件
 ,KjNUIZp9,813116,🌌 将末地转化为月球景观
 ,D5h9NKNI,962916,指南书API与Patchouli替代方案
-,njGhQ4fN,388458,高亮REI当前搜索匹配物品
+,lB7BzIIv,392023,高亮REI当前搜索匹配物品
 ,dQcfqGbl,968456,水晶巢穴API
 ,BfY01IQg,911145,通过KubeJS脚本为玩家添加自定义披风
 ,TPmUIZPB,301169,自动收集即将消失的物品
@@ -2889,7 +2889,7 @@ name,modrinth,curseforge,description
 ,yTSyrZpM,911826,移植基岩版的炼药锅酿造功能
 ,MBKJWOuQ,422087,为数据包物品添加工具提示和JEI信息的模组
 ,5X1XkrKL,556321,增强世界的自然风貌！
-,uq8RUJSn,690473,Big Swords R 向游戏添加巨剑、长柄刀、镰刀和盾牌。
+,edrOLdWE,690473,Big Swords R 向游戏添加巨剑、长柄刀、镰刀和盾牌。
 ,HSmTuSaW,306555,为旧版MC添加切换音频设备的功能
 ,WuKy9y7l,1096864,允许将Create模组的背罐放入Curios槽位
 ,7RTcs7yj,1058059,用魔法灌注武器与身体进行战斗！
@@ -3039,7 +3039,7 @@ name,modrinth,curseforge,description
 ,aXleiZbk,685037,将亮度/伽马值滑块拖动至超出默认范围的数值
 ,Kq6oQl0v,261489,可配置的动态生成尘埃！
 ,daLkM863,388157,提供Minecraft世界预生成器
-,1PpUVuyO,833435,为Minecraft添加更多附魔，包含称为"恶魔附魔"的新机制，在不破坏平衡的前提下增强附魔趣味性
+,1PpUVuyO,833435,为Minecraft添加更多附魔，包含称为恶魔附魔的新机制，在不破坏平衡的前提下增强附魔趣味性
 ,J1ueTDcI,489631,为原版燃料需求提供扩展信息！
 ,bcpDZvXb,1123016,中世纪远程/近战武器、枪械等装备
 ,OatOIyrk,333946,添加多彩花斑牛的模组。哞~！
@@ -3177,7 +3177,7 @@ name,modrinth,curseforge,description
 ,otiSEfKe,470405,添加自动熔炼挖掘方块的附魔
 ,bqPNU46D,1039942,添加受《只狼》启发的武器/义肢工具/战斗技艺
 ,5GQG2cua,1011956,扩展世界高度，添加自定义洞穴/结构/植被，探索全新维度
-,Oeb74GyG,1062753,"必要依赖项"——某个模组如是说
+,Oeb74GyG,1062753,必要依赖项——某个模组如是说
 ,REfW2AEX,1204243,支持在打开物品栏时移动（Forge/Fabric/Quilt）
 ,C5PewmIj,968266,生物死亡后掉落可拾取的生命球
 ,yl6ylodU,969378,使TAC:Zero枪械系统兼容ShoulderSurfing模组
@@ -3364,7 +3364,7 @@ name,modrinth,curseforge,description
 ,1TyQZUcH,1036810,🏹🍄 让沼泽骷髅自然生成时可能替换普通骷髅
 ,6yfqatHv,998996,提供从珊瑚碎片逐级合成珊瑚方块的配方
 ,jruQ9YSp,1057511,增强天象模组扩展：新增蜘蛛群袭之月
-,jBRYuw8o,666621,WTHIT Forge的采收提示插件/Fabric版请用"can i mine this block"
+,jBRYuw8o,666621,WTHIT Forge的采收提示插件/Fabric版请用can i mine this block
 ,1EqvoDgR,1018962,为不支持神秘时代的模组添加相关要素整合
 ,ZVv4e6pP,1096913,全树种木棍：为使用木棍合成的变体系列模组提供基础
 ,vqdlUqvp,969220,比利时信号与接触网体素包
@@ -3517,7 +3517,7 @@ name,modrinth,curseforge,description
 ,K0AkAin6,1049891,独立实现的Mouse Wheelie排序算法
 ,cylFY5iL,1027625,从《泰拉瑞亚》复刻的有趣饰品
 ,V0xdbyG2,998358,大麻产业模组：种植作物、加工收获、吸食或包装分销
-,vNE5j3Te,1076285,通过修复"附魔能量传导器"方块标签，允许玩家装饰附魔台布置
+,vNE5j3Te,1076285,通过修复附魔能量传导器方块标签，允许玩家装饰附魔台布置
 ,6DpItqEj,869104,在标题界面继续上次游玩的存档或服务器。原版模组针对1.19+的更新延续
 ,mbekts9X,979514,允许在种植盆中培育各类精华、矿石等材料
 ,Shzw0dzW,905701,调整《更好的任务系统非官方版》部分设定的微调模组
@@ -4123,10 +4123,10 @@ name,modrinth,curseforge,description
 ,NKZRF93K,868530,玩家死亡时掉落头颅（单机/联机均有效）
 ,lw05gEDu,736803,添加若干早期特性（如取消原木撞击）
 ,VmGOLJeH,950746,🪶 拥有缓降/羽毛效果时防止耕地被踩踏
-,aHpTPat6,944097,"生物蛋生成"：Create 模组扩展，允许获取生物刷怪蛋
+,aHpTPat6,944097,生物蛋生成：Create 模组扩展，允许获取生物刷怪蛋
 ,SJu6sklj,1125437,通过添加石板改善地形生成的世界模组
 ,qUC2Yt8r,930317,为 Cobblemon 模组扩展新技能、属性和类型的库模组
-,HkV7ZGW5,944294,"新技能"模组新增四种能力：挖掘、战斗、全局强化与有机体
+,HkV7ZGW5,944294,新技能模组新增四种能力：挖掘、战斗、全局强化与有机体
 ,kZsnfSFQ,917192,恢复下界合金物品的简易合成配方！
 ,TKHcC9bY,269637,添加可查看丰收节日作物信息的物品！
 ,9uikk2Ea,1126793,为收纳袋添加交互式 UI（纯客户端功能！）
@@ -4202,7 +4202,7 @@ name,modrinth,curseforge,description
 ,Isgtel6o,1099761,为Apotheosis与农夫乐事添加兼容性。保持原版风格
 ,otXdBiS4,871799,调整战斗/伤害计算、经验、耐久、附魔、饥饿等游戏机制
 ,n9mFA0ax,500009,加载时显示内存使用情况
-,hQ3kF633,1065328,为 Timeless and Classics 枪械添加耐久、卡壳和维修系统。
+,eYsYyxH0,1065328,为 Timeless and Classics 枪械添加耐久、卡壳和维修系统。
 ,ZrvT3v2D,864569,Cobblemon大型群袭模组：新增宝可梦大规模出现机制
 ,iAqn9vit,444779,新增13种各具特色的僵尸变种
 ,x19saRaY,831102,为Create生态系统添加TIS-3D串口协议
@@ -4230,7 +4230,7 @@ name,modrinth,curseforge,description
 ,jrDKjZP7,405159,可操作在线/离线玩家的背包与末影箱（仅服务端）
 ,QyvWSZ5S,1120678,为Minecraft 1.20.6+提供无边框全屏支持
 ,PmIir1iT,698244,RPG模组：新增维度|海量方块物品|独特武器护甲饰品，全面提升游戏体验
-,TsPVAakB,1072300,适配"Firma:Civilization"平衡性的"TFC坐标仪"版本
+,TsPVAakB,1072300,适配Firma:Civilization平衡性的TFC坐标仪版本
 ,fGCP5k6m,1089627,用10种新传奇生物及其稀有变种点亮世界！
 ,o5oOazmm,998837,添加大量原版风格炸药，重制TNT系统并新增村民职业
 ,qVP3xNMe,499018,修改options.txt等顶层配置文件，支持从子文件夹复制文件...
@@ -4240,7 +4240,7 @@ name,modrinth,curseforge,description
 ,7d1moRSC,348078,🔎 [PvP模组] 通过特殊追踪器定位玩家
 ,jGVzcXaf,1068451,快速便捷的背包整理
 ,AjfMeEPz,965719,潜行蓄力，跳得更高！
-,3YqSAP5w,867883,Construct护甲模组1.12.2的非官方移植版
+,CqdgTeFR,867883,Construct护甲模组1.12.2的非官方移植版
 ,CbranYJi,889839,为原版洞穴添加装饰性方块
 ,6dyylOH1,978819,在原版村庄添加自定义Cobblemon精灵中心
 ,ZoS8iBbb,1121728,实现完美堆叠分割（类似Satisfactory操作）
@@ -4724,7 +4724,7 @@ name,modrinth,curseforge,description
 ,vtj6opjs,618103,此模组为游戏添加 Golden Berries 物品，与 Golden Carrot 非常相似。
 ,c9CEGwyC,1035901,添加 Alex's Caves 与 Farmer's Delight 的兼容，原版风格。
 ,dxqKAraL,1107833,为雪地生物群系添加温馨的雪地帐篷，内含可发现的物品
-,pAcsgLW2,1130998,
+,pAcsgLW2,1130998,KubeJS TaCZ 集成。
 ,FHMHF9Qr,1206040,Create 与 Occultism 的整合模组。
 ,qEr8xutG,1280678,为你的生存带来更多障碍。
 ,LTRHyjyc,1027317,可自定义的假 FPS 显示。
@@ -5214,7 +5214,7 @@ name,modrinth,curseforge,description
 ,9Tk5Ttel,954341,Tetra 附属，为你提供多种木材变体的工作台（当然包括模组添加的木材）。
 ,fanO8mSW,1185503,roooksasjiu 的模组库
 ,Yg1VT27P,1146393,通过 Sodium Options API 为各种模组添加兼容性
-,utYpQkTr,1098931,"我让你的武器变大，就这样。Big Items, Duh 的分支，仅显示 Wynncraft 装备。"
+,utYpQkTr,1098931,我让你的武器变大，就这样。Big Items, Duh 的分支，仅显示 Wynncraft 装备。
 ,wwz277OG,939493,使用模组时不再有配方问题和冲突！
 ,DJ1ZClf3,1145865,着火的生物和部分物品会发光！就像 OptiFine 的动态光源。
 ,oNRw3x5I,444658,让载具（船、马、矿车等）移动时检查乘客是否会与方块碰撞的小型模组。
@@ -6238,7 +6238,7 @@ name,modrinth,curseforge,description
 ,5VhtPKd6,1131202,小心……在山谷中，当它们被迷雾彻底吞噬后，你很难分辨它们的动机。
 ,39Nrer0H,1111928,Galosphere 与 Iron's Spells and Spellbooks 的附属
 ,uLtxXFVm,1091564,为 Quark 与 Macaw's Mods（如 Bridges、Roofs 和 Fences）提供多重兼容。
-,xxSAI5Z6,955045,"这个模组会返还 Ender Dragon 的 12,000 经验以及更多内容"
+,xxSAI5Z6,955045,这个模组会返还 Ender Dragon 的 12,000 经验以及更多内容
 ,xURD31r3,937279,在背包界面和第三人称视角中显示你自己的玩家名牌（标签）
 ,8FtYXJhp,1258607,为 Spectrum 添加 JEI 支持的附属。
 ,KgMCIL0a,1183498,一个小型 QoL 模组，为 Minecraft 添加额外的矿石、物品、工具和护甲。
@@ -6442,7 +6442,7 @@ name,modrinth,curseforge,description
 ,QgHW53j5,857543,原版风格模组，重做并扩展弓箭与投射物，同时带来一些体验优化。
 ,xF60FXqO,953036,在世界中的古老结构里寻找独特而强大的遗物！
 ,fXBIUIY6,901530,Botania 的魔力太多不知道怎么处理？别担心，这里有解决方案！一个可接收并瞬间清除任意数量魔力的垃圾桶。
-,HJKyXwfF,1160952,"添加轻小说《So I'm a Spider, So What?》部分物种与技能的附加模组。"
+,HJKyXwfF,1160952,添加轻小说《So I'm a Spider, So What?》部分物种与技能的附加模组。
 ,CiDIVfkf,251766,适用于 a1.2.6 - 1.5.2 的 WAILA 移植版
 ,xX0k30jj,1104966,多结构定位器，高级史莱姆区块查找器。
 ,4CuKFhRy,923677,添加高实用性的工具物品，可存放大量工具和配置设备。
@@ -7610,13 +7610,13 @@ name,modrinth,curseforge,description
 ,udEtt0b2,1355767,Create: Crystal Clear 的重制版，为 Create 添加玻璃机壳和照明机壳
 ,UI6gFMOn,1297281,添加几件无需火把也能提供照明的物品
 ,nCOon2PL,1169627,自定义你的游戏光标
-,Cx63lkV1,969003,"“Save The Cheerleader, Save The World!”（Forge/Fabric）"
+,Cx63lkV1,969003,“Save The Cheerleader, Save The World!”（Forge/Fabric）
 ,LNDOVFmc,1130141,Monkey Dweller 生活在地表，会跟踪并猎杀它视野中的任何人。
 ,YDc8cRWF,1309246,改善 Minecraft 中略显乏力的凋灵 Boss 的模组
 ,u62Up3Gc,1201492,为森林与繁花森林生物群系添加一棵全新的大型橡树。
 ,TjcYKx6s,1268064,可配置睡眠时间，适合使用会很快变暗的着色器包的玩家。
 ,K0br4bKQ,1005760,Walkers 模组为 Minecraft 添加多种新功能，旨在改变整个游戏中的生物系统与夜晚阶段体验。
-,MUOs5mGb,968067,为游戏添加具有实际功能的外观服饰
+,zhIupQBu,968067,为游戏添加具有实际功能的外观服饰
 ,gxBZKwDD,267321,Pixelmongo 是 Pixelmon 的附属，为 Minecraft 添加 Pixelmon 的补给站
 ,HXlL9LeK,1151941,为 Create: The Factory Must Grow 提供 KubeJS 集成
 ,Jmt7p37B,824728,Hex Casting 的附属，添加一些新的 Iota 类型，让你的使用更轻松。
@@ -8438,7 +8438,7 @@ name,modrinth,curseforge,description
 ,Aoh3TAn2,1163241,避免将配置中的敏感值同步到客户端
 ,34gINAHf,244864,垃圾箱、队列、隐藏箱和堆叠箱
 ,OSStUM2E,1100918,以现代方式定制您的 FPS 显示屏
-,uKE9kE6R,1110642,对 Minecraft 的游戏进展方式进行了彻底修改：boss、类似 RPG、新机制、多人游戏兼容性、武器、矿石……！
+,6EBQAueX,1110642,对 Minecraft 的游戏进展方式进行了彻底修改：boss、类似 RPG、新机制、多人游戏兼容性、武器、矿石……！
 ,xHB66bjV,951784,使犰狳在死亡时掉落 Armadillo Scute。
 ,KJY7RZyB,1059377,Vampirism 模组的插件，旨在扩展和增强吸血鬼体验。
 ,t9w23vii,1377279,
@@ -8690,7 +8690,7 @@ name,modrinth,curseforge,description
 ,ochFsQSn,469006,从玩家射出/投掷的抛体中移除任何不准确
 ,Qr0AOKKL,1011085,F或Vault Hunters 3rd Edition: 添加一个HUD th在shows currently required 物品s f或your Vault Altar
 ,OyeBuEOy,654347,Perfectly safe* internal storage
-,aY8vAgyv,321283,"Information overlay 使用time, foot level, 生物群系, light level, season 和hud compass."
+,aY8vAgyv,321283,Information overlay 使用time, foot level, 生物群系, light level, season 和hud compass.
 ,OE7OVgjk,1276898,This mod disables third-person view (f5).
 ,pLVRp7qd,1085348,允许you to equip Elytras in accessory slot
 ,Pk4FE8ta,1168537,
@@ -8698,15 +8698,15 @@ name,modrinth,curseforge,description
 ,EFLJed6B,1128789,This mod 添加different funny sounds to 玩家 death.
 ,RBqpYpxt,1173187,The Ender Dragon Toy 从the Better to Play (MVS) mod as mod f或many other versions!
 ,iv2jCzkP,1340197,Lets you see Waystone locations on Xaero’s Minimap/World Map
-,PiqfB70g,834229,"BreakTheFall is Minecraft mod th在lets 玩家s l和on leaves 没有taking fall damage, adding 新的level of strategy 和exploration 到游戏."
+,PiqfB70g,834229,BreakTheFall is Minecraft mod th在lets 玩家s l和on leaves 没有taking fall damage, adding 新的level of strategy 和exploration 到游戏.
 ,1TowMm2v,1096649,A mod th在ports EssentialsX / CMI 从bukkit to fabric. (Fully Server-side essential mod)
 ,J90dLs0h,1341317,添加一个large Villager moon outpost 到End
-,w4h9Qxh0,980952,"Wilderness enhances minecraft's f矿石sts 由adding new, wilder variants of them"
+,w4h9Qxh0,980952,Wilderness enhances minecraft's f矿石sts 由adding new, wilder variants of them
 ,zpha6eC6,1160846,添加生物群系 variants to Iron Golems
 ,9rSPp5Vd,1124160,
 ,riX6SmbI,719464,A simple mod f或1.12.2 th在添加campfires 使用high levels of customizability!
 ,4TonB1fZ,1033165,添加the ability to allow you to pack 和unpack gravel 和also improves 制造
-,MROpwQIR,927880,"this mods 添加me在foods to 生物s like camels, wolves, horses 和many m矿石."
+,MROpwQIR,927880,this mods 添加me在foods to 生物s like camels, wolves, horses 和many m矿石.
 ,752GQt04,399225,IMBlockerFabric is mod th在It can Hide IM(InputMethod) when you don't need to input text! This mod fixes typing bug exist 在Minecraft中 which annoying Asian 玩家s f或a long time.
 ,gwCtyRjo,1185268,A mod th在添加casing drops to all 3d model gun mods. Currently only supporting tacz 和DeceasedCraft as library of sorts.
 ,y7FjajXw,1180845,A Palladium addon featuring suits 和powers 从Arrzee's Enhanced SMP!
@@ -8720,11 +8720,11 @@ name,modrinth,curseforge,description
 ,LnbEnCHn,875721,Edit signs only when sneaking 和don't save changes 由pressing Escape
 ,FuIcHnhX,958944,添加explosive Sulphur generating in Basalt Deltas
 ,L9iy5vJ3,1212462,Siege engines f或Minecraft
-,HzcBKN2C,1046940,"Choose to become hero, legend, god. Powers: Speedster (Flash), Kryptonian (Superman), Jumper (Teleporter)"
+,HzcBKN2C,1046940,Choose to become hero, legend, god. Powers: Speedster (Flash), Kryptonian (Superman), Jumper (Teleporter)
 ,j7CRHkQ6,1291715,Add-on to add vehicles to Superb Warfare
 ,k3TlcLvL,1390924,This is module f或Drippy Loading Screen to add support f或NeoForge's early loading screen.
-,XD5oQKEA,821368,"This is mod i created 使用a lot of 装饰s to recreate gaming room! some of things you can use it, chairs you can sit 和move around"
-,WNKtUx8t,579403,"添加一个fully-functioning economy! Currency, Shops, Wallets, Banks, 和m矿石!"
+,XD5oQKEA,821368,This is mod i created 使用a lot of 装饰s to recreate gaming room! some of things you can use it, chairs you can sit 和move around
+,WNKtUx8t,579403,添加一个fully-functioning economy! Currency, Shops, Wallets, Banks, 和m矿石!
 ,aYUGK1CP,839151,Add 更多than 300 varieties of your favorite vanilla 方块s !
 ,HtxqvxVX,531708,an epic RPG adventure mod.
 ,NGYPZuX4,1124968,移除Weapons 和Arm或nerfs 在aether 维度
@@ -8741,9 +8741,9 @@ name,modrinth,curseforge,description
 ,CHELG1WR,1113389,添加6 extra Dungeons 到underground
 ,Ruuh7ALl,875825,Experience ultimate convenience 在世界 of Minecraft 使用Deathlink! Say goodbye to frustrating treks back 到你的death point 在a fatal mishap
 ,gmFZk7SE,1118079,添加an 物品 th在lets you walk on air!
-,elyFmavg,364445,"A 维度 使用all features, 结构s, surfaces, 和natural spawns 从vanilla 和your mods shoved in!"
+,elyFmavg,364445,A 维度 使用all features, 结构s, surfaces, 和natural spawns 从vanilla 和your mods shoved in!
 ,c1NCqIMu,1059597,Yapping Tooltips is small client side mod th在添加工具tips to every 物品
-,TTsWaibt,919339,"StripMining is mod th在provides ability to dynamically create highly customized hammers, excavators, 和carpenter axes."
+,TTsWaibt,919339,StripMining is mod th在provides ability to dynamically create highly customized hammers, excavators, 和carpenter axes.
 ,IXOXPWmA,1150457,允许f或the removal 和replacement of any spawner 方块s
 ,saBU82Nh,229846,添加RF-powered 工具s to Thermal Expansion 和EnderIO
 ,SiYyDKBW,597958,A mod th在makes 生物s little bit smarter.
@@ -8751,36 +8751,36 @@ name,modrinth,curseforge,description
 ,C9VV9vwA,1115479,
 ,VImGYoWT,1019545,A library mod f或mc_jojo3's mods.
 ,UHdgIXh2,1096149,This mod 添加a 新的Boss to Minecraft: Drowner.
-,ClKtylZf,1025519,"New wood 在Minecraft中's Taiga! Adding gorgeous starter 方块s, while remaining grounded 在vanilla feel."
-,BiVApO4O,1249428,"Port of mod 'Fog Looks Good now', made f或the ADJ modpack (but free to use)."
-,vcR7vUdh,878506,"添加一个独特的lighting 工具 - Ghost Lantern, upgrade of Soul Lantern."
+,ClKtylZf,1025519,New wood 在Minecraft中's Taiga! Adding gorgeous starter 方块s, while remaining grounded 在vanilla feel.
+,BiVApO4O,1249428,Port of mod 'Fog Looks Good now', made f或the ADJ modpack (but free to use).
+,vcR7vUdh,878506,添加一个独特的lighting 工具 - Ghost Lantern, upgrade of Soul Lantern.
 ,5IKQnjaf,822333,This mod stops 玩家s 从skipping night 由sleeping in bed.
 ,Ov5T9Rht,1286315,This is fork of C2ME to be able to fully work 使用connect或but only 使用connect或和have some upstream commit.
 ,prUBxO5o,605517,M矿石 realistic villagers
 ,p8EuQNR0,254249,Late-游戏 generat或和storage of exponential amounts of power.
 ,y82oqtC9,1141442,A vanilla+ mod th在添加an assortment of 新的quality-of-life 物品s 和enhancements 到base 游戏.
-,5e65FGXQ,1121047,"Simple global / modpack 资源 pack 和data pack loader. No configuration, just few folders."
+,5e65FGXQ,1121047,Simple global / modpack 资源 pack 和data pack loader. No configuration, just few folders.
 ,nRYakGrM,847265,A mod all about souls 和using them f或magic 和tech!
 ,tk1E0xil,1308125,An EMI addon th在添加recipes f或Industrial Revolution 和添加missing 物品s 到index.
 ,bFWEPqIG,1042492,Cinnamon related additions
 ,MwYnBlwK,409087,Skip rendering of hidden entities
-,zxKnQ9bt,410968,"A 游戏play mod f或the fans of anime Houseki no kuni | L和of Lustrous. Containing 新维度, 新的Bosses, npc, 工具s 和方块s."
+,zxKnQ9bt,410968,A 游戏play mod f或the fans of anime Houseki no kuni | L和of Lustrous. Containing 新维度, 新的Bosses, npc, 工具s 和方块s.
 ,zhQCVTsI,1038049,添加35 新的制造 recipes f或unobtainable 物品s 和方块s.
-,I29GHprf,826583,"This mod 添加tobacco related 物品s, like cigar/cigarettes"
+,I29GHprf,826583,This mod 添加tobacco related 物品s, like cigar/cigarettes
 ,eQHPwyIN,1345432,添加一个fully functional power arm或system inspired 由the Fallout series!
 ,sao7Am6l,1061352,A Super Simple Home Management System (Set And TP To Your Home Points Without OP Perms).
 ,uazDNzUx,736942,替换wooden pickaxe 和axe 使用更多realistic 工具s 和optionally offers little 更多challenging early 游戏.
 ,mksTBGrj,971512,Makes Biomes O' Plenty's rose quartz compatible 使用create mod
 ,EDAjBfTI,1186712,添加legendaries 到你的世界 not to mention they are very rare some as rare as 3x starters
 ,Qj8zPE53,1016205,debark System f或TFC
-,vCPw3wHY,1147883,"A universal library created to support Bluemoon8377 mods. Common tags, status effects, procedures 和更多— all in one place!"
+,vCPw3wHY,1147883,A universal library created to support Bluemoon8377 mods. Common tags, status effects, procedures 和更多— all in one place!
 ,LiuzX75h,848217,This mod 添加15 自定义附魔s
-,6jk8Pote,1358489,"RoadWeaver is Fabric mod designed f或Minecraft Java Edition, which automatically weaves elegant road networks between in-游戏 结构s such as villages."
+,6jk8Pote,1358489,RoadWeaver is Fabric mod designed f或Minecraft Java Edition, which automatically weaves elegant road networks between in-游戏 结构s such as villages.
 ,7GNdjsfs,1141472,A mod th在添加a toggleable view cell to AE2
 ,AqwE7J9O,1033117,添加the ability to duplicate dyes efficiently
 ,XVnHT1wv,597165,A mod th在let you decide (using Data Packs) wh在happens when fluids flow
 ,rNkQ2ybI,1023515,Search 和simulate keybinds
-,M8z7jPlu,821617,"Customise your overlays 和screen effects, 资源 pack compatible"
+,M8z7jPlu,821617,Customise your overlays 和screen effects, 资源 pack compatible
 ,w8avchdW,920570,Nerfed Teleports. Perfect f或survival servers.
 ,2YGR9qPp,1062752,This mod aims to add immersive music-writing.
 ,rKZ6fcjp,1034001,Addon f或Hex Casting adding programmable Constructs 和m矿石.
@@ -8792,8 +8792,8 @@ name,modrinth,curseforge,description
 ,eV0rTOBa,1056345,A Really simple mod which enable 玩家 to Shift Right Click on bo在使用a chest on h和to make Chest Boat.
 ,rVrGcXB6,497846,TreeBark+ Addon f或Biomes O' Plenty
 ,pJXYIIFx,880678,Share options.txt across instances
-,gR4YXm1s,1464437,"Ensures user always has c矿石 mods f或the modpack, 和allows prompting them to download optional mods on startup"
-,fcs7k7de,1100774,"Inspired 由the team system 在famous 游戏 Terraria, it also supports teaming up 使用all 怪物s"
+,gR4YXm1s,1464437,Ensures user always has c矿石 mods f或the modpack, 和allows prompting them to download optional mods on startup
+,fcs7k7de,1100774,Inspired 由the team system 在famous 游戏 Terraria, it also supports teaming up 使用all 怪物s
 ,PCGR5Y1W,563780,A container GUI replacement mod th在hopes to match menu to every one of Minecraft's colourful interactable 方块s.
 ,CaW5ZgHH,1195348,添加cloudy entity th在hunts you when it's getting night
 ,iNJJU8Ib,1220638,添加compatibility between popular mods 和Farmer's Delight.
@@ -8801,21 +8801,21 @@ name,modrinth,curseforge,description
 ,aNPQU8kd,1289564,a library mod f或effects 和other stuff in SCP: Overtime 和The Box of Horrors
 ,oAKswYFJ,575134,Change audio settings 使用hotkeys 在Minecraft中 Fabric.
 ,Zo3Rf4Xd,1024478,This Slash Blade addon add Slash Blade master of Illager...
-,eACdwdU7,1132129,"Wynncraft ch在floats above 玩家s' heads 和changes colors f或party, guild, 和private chat. A fork of TalkBubbles."
+,eACdwdU7,1132129,Wynncraft ch在floats above 玩家s' heads 和changes colors f或party, guild, 和private chat. A fork of TalkBubbles.
 ,QOkEkSap,630716,Put your server in Maintenance Mode
 ,twfrqvOT,1116006,Counting days 到100 day challenge
 ,PkOdTEHd,828638,New bloody 动物s try to infect others like in zombie apocalypse
-,nELKzJ5C,1098672,"A stateful Carpenter's Blocks style framed 方块 mod, put any 方块s texture on various cursed shapes!"
+,nELKzJ5C,1098672,A stateful Carpenter's Blocks style framed 方块 mod, put any 方块s texture on various cursed shapes!
 ,q5SZGtGt,1209304,添加40+ 新的dishes using only vanilla ingredients. Add 更多decorative variety
-,k2HyfPfj,834599,"添加Jewelry, using Curios, which 玩家 can craft 和customize 使用附魔s."
+,k2HyfPfj,834599,添加Jewelry, using Curios, which 玩家 can craft 和customize 使用附魔s.
 ,cVconmno,1247193,A method about egg production 使用create.
 ,nNu0ihsJ,1073551,Right-click plants th在are fully grown to harvest 和replant them
 ,vkZX5K0d,367816,A Minecraft Splatoon Mod
-,duHnibkK,1134943,"Bringing back string duper functionality 从previous Minecraft versions, this mod 添加a 方块 使用some additional quality of life."
+,duHnibkK,1134943,Bringing back string duper functionality 从previous Minecraft versions, this mod 添加a 方块 使用some additional quality of life.
 ,1D8O3rrq,821190,Displays current weather status 在你的hud.
 ,4re46yuE,337099,添加an edible cookie storage 方块.
 ,Gcr3s1P7,368921,添加一个工具 to Harvest glass quickly 使用the 方块 intact
-,upqlzEF3,1018179,"A 1.20.1 Mod, based on A Weapons Upgrade to Minecraft, Adding over 10+ 新武器s (as of right now). 和tonnes of 新的建筑 方块s f或freeroam-, when your not killing your friends 使用traps."
+,upqlzEF3,1018179,A 1.20.1 Mod, based on A Weapons Upgrade to Minecraft, Adding over 10+ 新武器s (as of right now). 和tonnes of 新的建筑 方块s f或freeroam-, when your not killing your friends 使用traps.
 ,zSJW5sNv,985388,a hero mod th在works 使用palladium mod
 ,gRYeIzgX,845907,添加6 turrets 和drones f或protection 和comb在assistance
 ,bGfsSwPy,286348,移除the glint effect 从药水s
@@ -8826,184 +8826,359 @@ name,modrinth,curseforge,description
 ,7pSQejNy,1553844,一款带有额外修饰符的趣味物品速通模组。
 ,UzkWePRG,1388926,《发生入侵》是一款心理恐怖数据包，引入了3种新实体以及大量事件，如随机出现的告示牌、世界事件、诡异的地形、奇怪的声音、令人毛骨悚然的音乐、阴森的氛围以及相当庞大的故事线。
 ,ocbOUiHH,,
-,mlaUPhrZ,,
-,X6YTb3G1,,
-,zpkKPhbq,,
-,u2goKIIl,,
-,nGLLzNcJ,,
+,mlaUPhrZ,,从被击中的实体中恢复箭头，从自己的身体中取出箭头等等！
+,X6YTb3G1,,NarcolepticFrog 红石万用表 mod 的 Fabric 端口
+,zpkKPhbq,,一个 AE2 插件，添加了 ME 驱动的生物生成器。
+,u2goKIIl,,一个《我的世界》模组，它只是调整了一些内容并为游戏添加了必备功能，同时保持了对原版的超级友好。
+,nGLLzNcJ,,在 Fabric、Forge 和 NeoForge 上创建和管理游戏中的制作配方。使用自定义项目、成分替代品和世界库，或将兼容的食谱导出为数据包。服务器端游戏无需玩家客户端上的模组即可运行。
 ,ACLWFBlU,,
-,mBHOL0vT,,
-,xdpXVpMJ,,
-,tnr41XhG,,
-,Hforxth5,,
-,E6GusVzz,,
-,BbtQr1GV,,
-,BpcmlKS9,,
-,uDJkuFRe,,
-,v8gHddm5,,
-,ZazGNjSE,,
-,AVJV62Cj,,
-,n3D4BPgL,,
-,b8DiFMOK,,
-,aosv29zK,,
-,oxBNHOmi,,
-,JudjzCsX,,
-,zhKDhaPQ,,
-,YYlTINeM,,
-,alDYMU7T,,
-,hTHPfI2S,,
-,3uT4J18I,,
-,7dbCGUGr,,
-,Z7xAH01M,,
-,W0k70zwu,,
-,SzO1O63Q,,
-,MzU6Lh9B,,
-,3jCkacxI,,
-,Rtw99Org,,
-,A2pNL8T7,,
-,vOjCavUT,,
-,LQRvkGba,,
-,gQo4x6RW,,
-,1R7NOWFk,,
-,mva5q4qZ,,
-,eSqcuS1j,,
-,2Ot6MryC,,
-,7FckdYcx,,
-,LNjUMo5H,,
-,HqOAZ03k,,
-,qHxCUweJ,,
-,mZzTkAcs,,
-,5ZDVVebS,,
-,ax5T2Swr,,
-,A8WM17FM,,
-,76K6HCCc,,
-,gaSdoMMO,,
-,io20Ajyj,,
-,6Uocsa4f,,
-,KbnBpU9P,,
-,gEqbzplo,,
-,isSnF43I,,
-,nQF3JYgP,,
-,xpR9bZMi,,
-,gkfOQk9U,,
-,QHl6W6lh,,
-,SRpMdE4d,,
-,v6M4YOww,,
-,ptrYIoww,,
-,AQGahqU5,,
-,JmqA4Alf,,
-,RSYs97F8,,
-,YJqoniYI,,
-,wI13khII,,
-,3F9H5wFy,,
-,vOwWxw5n,,
-,IHdW24gt,,
-,vT5p53cB,,
-,1ZkzxaSr,,
-,4q2Q9rk1,,
-,jkyv18V9,,
-,rQaI1dyQ,,
-,x9RObZ4h,,
-,fRpkaLG9,,
-,JC3FsJyt,,
-,Xlqo0QhO,,
-,2l5OnFsL,,
-,Ghd3HFvP,,
-,B2w7wF1e,,
-,apfFXHUY,,
-,koTibmqV,,
-,WUM2EgJz,,
-,S7acyZiI,,
-,cUKAwA2j,,
-,50V9AhxE,,
-,TEjXXybF,,
-,3qNitUjN,,
-,2nwF7mhs,,
-,Pc0FsTTj,,
-,q9JlrVdz,,
-,kwpTgbCk,,
-,QuQIhqzt,,
-,3aFJ6Iut,,
+,mBHOL0vT,,一款可靠的背包模组，具有可配置的尺寸和快捷方式支持。
+,xdpXVpMJ,,自定义抹茶口味纹理，浏览内置 JEI 和 Creative 库存中的自定义项目，并探索更大的进步。
+,tnr41XhG,,死后将你的物品保留在灵魂中
+,Hforxth5,,修复了 MC-194284、MC-200131、MC-218145、MC-274182、MC-274183、MC-274184。错误导致重新加载资源包或按 F3 + T 后某些声音消失。
+,E6GusVzz,,Create & The Factory Must Grow 插件实现现实世界的化学和工业流程
+,BbtQr1GV,,允许自定义攻击冷却时间和无敌框架。
+,BpcmlKS9,,Minecraft But Backwards 完全逆转了进程；你从末路开始，慢慢回到主世界。
+,uDJkuFRe,,创建脚本以处理 Integrated Dynamics 中的复杂操作
+,v8gHddm5,,使矿石掉落、生物掉落、经验值和熔炉速度成倍增加。可配置，服务器端，适用于 Fabric、NeoForge 和 Forge。
+,ZazGNjSE,,受 S.T.A.L.K.E.R. 启发的生存模式：带有污染的异常区域、可升级的文物、排放物、探测器和科学装甲。区域生存，我的世界风格。需要 Terrablender 和 Curios 才能工作。
+,AVJV62Cj,,拥有可定制的多人游戏军队，您可以在游戏前轻松设置；召唤活生生的NPC（例如守卫）来与怪物或敌人战斗。具有不同种类、不同目的的 NPC
+,n3D4BPgL,,将 Pokémon Black&White 中的音乐添加到 Cobblemon 战斗
+,b8DiFMOK,,钯金的钢铁侠插件
+,aosv29zK,,添加类似灵魂的 HUD，具有设备槽、Boss 栏、状态表和团队显示。
+,oxBNHOmi,,Shippy Ships 在游戏中添加了身临其境的船只来探索您的世界！
+,JudjzCsX,,客户端模组，可让您停止拾取您不想要的物品。
+,zhKDhaPQ,,这个模组彻底改变了 Minecraft 的聊天系统，添加了单独的全局和私人聊天。
+,YYlTINeM,,自定义守望者的生命值和攻击力。获得战利品奖励。
+,alDYMU7T,,由小动物驱动的异想天开的自动化
+,hTHPfI2S,,Hypixel Housing 的编译器、IDE 和导入器。
+,3uT4J18I,,（26.1.2 端口）不再有配方冲突！添加一个选项来选择制作结果（如果有多个可用）。
+,7dbCGUGr,,创建可编程物流和自动化网络
+,Z7xAH01M,,打开主世界、下界和末地的战斗门户。在随机的波浪中生存并面对四个老板。包括 20 个自定义怪物、自动事件、地狱守卫和一个供模组包创建者使用的游戏内编辑器。
+,W0k70zwu,,iChun 标志性 Morph mod 的现代移植
+,SzO1O63Q,,干净/简单的装甲平视显示器，采用现代风格制作，可以轻松使用，同时提供优质体验。
+,MzU6Lh9B,,一台身临其境且功能齐全的计算机，为陈旧且过度使用的任务书和指南书提供了替代方案
+,3jCkacxI,,为游戏添加军事风格的盔甲
+,Rtw99Org,,Mod 混合各种投影以获得无上限的 FOV（基于 Flex FOV）
+,A2pNL8T7,,通过F5禁用除第一人称视觉之外的其他类型视觉
+,vOjCavUT,,火影忍者目的地分支和著名的 Mathioks 火影忍者动漫 Mod 的重做。多人游戏重点有很多变化！
+,LQRvkGba,,柠檬绿主题的科幻科技模组，添加了机器、武器、工具以及各种资源供您发现和收集。
+,gQo4x6RW,,显示玩家坐标、他们所在的生物群落以及白天或晚上的时间。
+,1R7NOWFk,,ShibaGrace 是一个服务器端 Fabric mod，为新玩家提供 45 分钟的 PvP 保护宽限期。它具有智能聊天警告和视觉指示器（例如记分牌前缀和浮动羽毛无人机），可以轻松识别受保护的玩家。
+,mva5q4qZ,,Create Aeronautics 中的潜艇和船！
+,eSqcuS1j,,添加了一个简单的命令，可以在硬核模式下从观众中重生。
+,2Ot6MryC,,一系列可在游戏中后期实现的自定义进步，并配有独特的奖励物品。
+,7FckdYcx,,Lima 系列 mod 的中央库依赖项。
+,LNjUMo5H,,该数据包添加了新的机制和调整，以改善单人或多人 Minecraft 世界的游戏玩法。
+,HqOAZ03k,,闪电启示录增加了召唤闪电的秘密仪式。
+,qHxCUweJ,,对 Minecraft 命令/数据包进行毫不妥协的直接优化。
+,mZzTkAcs,,Neoloxal 模组的库模组。
+,5ZDVVebS,,将敌人炸成碎片！
+,ax5T2Swr,,ZambieD 模组背后的共享库。如果某个模组将您发送到这里，只需安装它即可；剩下的事情它自己完成。
+,A8WM17FM,,从游戏中控制您的 Discord Rich Presence (RPC)。单击实时 Discord 卡可编辑文本、图像和按钮，使用 26 个实时占位符，并为每个服务器设置自定义 Discord 状态。仅限客户端。 Fabric、NeoForge 和 Forge。
+,76K6HCCc,,Cobblemon 的模组，在神奇宝贝战斗之外添加了实时攻击系统。带有 UI 攻击轮选择器和动画。
+,gaSdoMMO,,j4mc 允许您向朋友开放您的单人游戏世界，而无需端口转发。将你的世界打开到 LAN，稍等片刻，mod 就会为你提供一个公共地址，你的朋友可以通过它加入。现在您可以一键通过游戏邀请您的朋友了！
+,io20Ajyj,,探索独特的天空维度，其中包括 Boss、生物群系和超越 Netherite 的新进度系统。还向主世界、下界和末日添加了原版友好的内容。
+,6Uocsa4f,,旅行者系列的一部分；在加入时向玩家提供一本书，其内容由管理员从 Markdown 文件动态管理和持续更新。
+,KbnBpU9P,,香草友好模式，添加了新的紫水晶工具、紫水晶盔甲、新的进步等等..
+,gEqbzplo,,刀剑神域背后的系统，以及剧中已知的 UI。
+,isSnF43I,,客户端径向快速操作菜单，具有可配置的轮子、配置文件、快捷方式以及多人安全命令和键绑定访问。
+,nQF3JYgP,,这个模组添加了鹦鹉螺。还将添加一些水生生物和生物投票，例如螃蟹和海洋深处的怪物，以及其他。
+,xpR9bZMi,,Circle of Craft 是受《狮子王》启发而进行的大规模彻底改造。探索三个新维度——骄傲之地、外域和乌潘迪——与稀树草原野生动物交朋友并与之战斗，并与拉菲基、辛巴、刀疤等人一起遵循故事驱动的任务线。
+,gkfOQk9U,,Lifesteal Network (LSN) 最大的非官方实用程序模组
+,QHl6W6lh,,“Tinkers' Construct 3 (1.20.1) 的大型内容附加内容，引入了新的武器、材料、修改器和以洛夫克拉夫特/克苏鲁神话为主题的独特游戏机制。”
+,SRpMdE4d,,受冒险时间启发的火车上的地下城探索游戏。在无限黑貂物理火车上按程序生成的车厢。丰富的叙事，以及定制的模组，带来完全独特的体验。
+,v6M4YOww,,角色扮演服务器的有趣内容和功能。生存友好！
+,ptrYIoww,,为你的快乐恶魂升级雪球！
+,AQGahqU5,,轻量级且高度准确的指标（不仅仅是 FPS！），具有完全可定制的 HUD
+,JmqA4Alf,,显示材料列表及其所在的箱子
+,RSYs97F8,,添加 17 种以上矿石和很酷的物品，如无线红石、逻辑门、魔法棒、工具等等……超出了只有盔甲和武器的普通矿石模组。
+,YJqoniYI,,扩展 Aeroworks 并兼容 ComputerCraft
+,wI13khII,,具有体积云、超级单元、破坏性龙卷风、动态风、3D 闪电和交互式雷达的逼真天气引擎。
+,3F9H5wFy,,机器、小工具、多块、模块化动力套装等等！复古世界中的新技术。
+,vOwWxw5n,,FCF 是一种高度可配置的鞘翅增强功能​​，与滚桶和新鲜的玩家动画兼容。
+,IHdW24gt,,BTA mod 添加了我想出的随机东西。
+,vT5p53cB,,适用于 Minecraft 特殊版本和旧版本的高级模组库。
+,1ZkzxaSr,,为原始鞘翅添加了独特的踪迹附魔。当玩家使用鞘翅飞行时，身后会跟随一条彩色的粒子轨迹。
+,4q2Q9rk1,,Sable-Player-Ragdoll 和 Sable-Ragdoll-Corpse 已得到修复和改进。
+,jkyv18V9,,该模组添加了一个频率系统，允许玩家使用波通过创建网络远程传输红石信号。
+,rQaI1dyQ,,该模组添加了带有 3D 模型的新警报器块，如果由红石供电，该警报器将发出警报。
+,x9RObZ4h,,通过可配置的图标、颜色和 HUD 位置在十字线周围显示您的健康状况和目标健康状况。
+,fRpkaLG9,,用炫酷的动画检查您的物品！
+,JC3FsJyt,,一款非官方的、由粉丝制作、受《呼啸波涛》启发的空中滑翔模组，适用于 Minecraft 1.21.1，具有动量飞行、助推、镜头跟随、耐力、效果和可选的 Curios 支持。
+,Xlqo0QhO,,Fabric 的 mod，用于扫描 mods 并将 mod 添加到子文件夹中的 Fabric 加载器中
+,2l5OnFsL,,CREATE: LOVE & WAR（一切都是用 Create 机械制造的枪支模组）的非官方移植版，适用于 1.21.1 NEOFORGE！
+,Ghd3HFvP,,世界预设模组允许定义世界预设； modpack 作者可以制作的模板来取代标准的世界创建。
+,B2w7wF1e,,一个小数据包，制作石器需要真正的石头而不是鹅卵石。
+,apfFXHUY,,一个微小的数据包，添加了一个无形的制作配方：2×2库存网格中的2个砾石→1个燧石工厂、制作台和工匠。
+,koTibmqV,,所需的数据包为资源包“德鲁的圣诞点唱机”。它使得歌曲播放歌曲的整个内容而不是片段
+,WUM2EgJz,,该数据包添加了矿石的制作配方（包括深板岩和下界变种！）
+,S7acyZiI,,这个项目让玩家使用丹尼攻击泰坦模组立即在天堂中重生。
+,cUKAwA2j,,稻草床在下界和末路爆炸，就像普通床一样
+,50V9AhxE,,通过这个项目，你可以扔掉任何你想要的物品。
+,TEjXXybF,,使用 1 个蓝色冰块制作冰球！
+,3qNitUjN,,将潜影盒堆成空的或装满相同类型的材料，每叠 64 块
+,2nwF7mhs,,在坩埚中氧化铜
+,Pc0FsTTj,,将盾牌与不朽图腾结合起来制作图腾盾
+,q9JlrVdz,,更好版本的永恒设定无能为力，但拥有超能力。
+,kwpTgbCk,,以一定角度绘制的小地图和世界地图，就像桌子上的世界模型一样。塔楼耸立，峭壁有面，树影婆娑。
+,QuQIhqzt,,一个让流浪商人有机会成为伪装的幻术师的我的世界数据包/模组！
+,3aFJ6Iut,,作为生存调整的一部分，该数据包增强了您的探索体验。
 ,3zaeCSlT,,
-,PbuWXPc4,,
-,rTjtMUJ5,,
-,fe1B3FmQ,,
-,fDIomi6C,,
-,dHAUbDDr,,
-,PtKWXzEG,,
-,sLoWG5Zu,,
-,SUO5nSik,,
-,qYtXvlBc,,
-,FpLBlLy3,,
-,H15yTr2V,,
-,nc9lbKI9,,
-,rjoEH39n,,
-,yxvBuRLC,,
-,fUIcgq6j,,
-,tKWZHEND,,
-,yLb3uUWC,,
-,gmLQspOo,,
-,CMTgYi0U,,
-,peFeF6AS,,
-,DvHuHssf,,
-,KMvVDXMP,,
-,lkSkdJn8,,
-,UEWEVYL4,,
-,Os7n2ju4,,
-,pMbgd3XW,,
-,1qIqmuxK,,
-,xDLk8c0z,,
-,YfXFXkam,,
-,MqQSMXiY,,
-,9c8y2aTK,,
-,vFyS9YeL,,
-,t99XTZpf,,
-,nkzQ25Lf,,
-,6CNzxq9s,,
-,HTNaPgCx,,
-,fKxEkSCn,,
-,bSQ5escX,,
-,fgzREf1Q,,
-,OA72FRY8,,
-,cn0mri3g,,
-,A1LLhSQH,,
-,F9UuswAo,,
-,yCMwuZRP,,
-,M3Sm0Jml,,
-,fjBStYT8,,
-,XPOEMEGh,,
-,iRLdgJ1I,,
-,ZOL8bi7N,,
-,DLGp9dCX,,
-,k8JvyaXM,,
-,ccCnrDqT,,
-,uDy6bd7M,,
-,TiI55Eev,,
-,zQn4lLJU,,
-,NvvAkdnN,,
-,1jz4xzV9,,
-,GUjmOTOL,,
-,nWd6eJgM,,
-,VICZDzwx,,
-,hGjvfSAC,,
-,EbNeGOjo,,
-,bv375mrr,,
-,9JSaKu0u,,
-,uVtLpckQ,,
-,aRYJ88Zs,,
-,Hrk3Eic4,,
+,PbuWXPc4,,一个添加更多附魔和高级附魔的模组
+,rTjtMUJ5,,狐狸喜欢帮忙！让他们帮助你。
+,fe1B3FmQ,,使用 Geckolib 添加自定义渲染器，允许在玩家上渲染化妆品，包括动画和自定义粒子支持。还支持 Cobblemon 插件中的关键项目。
+,fDIomi6C,,为您的 Minecraft 世界打造精彩的玩家动画
+,dHAUbDDr,,对嗅探器工作方式的轻量级改造，使其更加有用。
+,PtKWXzEG,,Arcforge：一种技术模组，可带你从煤火到聚变反应堆。钢铁和合金、蒸汽和燃气轮机、炼油、化学、农业和完整的核燃料循环，建造为大型多块。
+,sLoWG5Zu,,原生 Minecraft 的安静纠错层
+,SUO5nSik,,在 HUD 上显示有关计算机电池的信息，并在电池电量低时发出通知。
+,qYtXvlBc,,发现神秘的巨石并揭开隐藏在其中的古老力量！
+,FpLBlLy3,,Minecraft 1.21 Fabric 模组，添加了红宝石矿石、红宝石盔甲和红宝石工具。
+,H15yTr2V,,在 Minecraft 中体验 DELTARUNE
+,nc9lbKI9,,黑貂装置的简单速度限制模组
+,rjoEH39n,,客户端 Fabric 模组，通过玩家皮肤、干净的昵称和可定制的徽章气泡以及未来的更多功能来增强定位器栏。
+,yxvBuRLC,,一个服务器端 mod，使用命令
+,fUIcgq6j,,编辑项目的默认组件这个简单的 mod 允许您在 Minecraft 按键绑定中使用按键绑定和弦和修饰键（如 Ctrl 或 Alt）。
+,tKWZHEND,,在投掷或射击箭、末影珍珠、三叉戟、雪球和其他射弹之前预览它们的轨迹
+,yLb3uUWC,,痒痒怪物是你最好的朋友……或者说他就是！这个模组为你的世界添加了一个幽默但令人毛骨悚然的朋友，他想逗你开心；他毕竟是挠痒痒的怪物！每隔 15 分钟，他就会厌倦你不回答他，然后他就会追着你。
+,gmLQspOo,,当你的库存打开时，将你的光标保持在 Minecraft 中，这样快速滑动不会将其发送到你的第二个显示器上。仅限 Windows。
+,CMTgYi0U,,将筛选维度添加到基础游戏中。
+,peFeF6AS,,一个恐怖模组，专注于实际使用，并提供模组本身之外的一般用途的设备
+,DvHuHssf,,神话世界模组的碎片库。
+,KMvVDXMP,,Hypixel Skyblock mod 专注于吸血鬼杀手
+,lkSkdJn8,,轻量级 AFK 自动点击器，具有点击/按住模式、可配置计时和防 AFK 相机微移功能。
+,UEWEVYL4,,添加稍微更强的敌对小怪和女孩小怪！
+,Os7n2ju4,,布娃娃化反应添加了布娃娃交互，例如爆炸、猛烈撞击、活塞等。添加了可切换的布娃娃。
+,pMbgd3XW,,默认放置连接玻璃，按住 Shift
+,1qIqmuxK,,时放置普通玻璃又一个添加了各种花朵的模组。
+,xDLk8c0z,,变成任何实体。它可以是原版的，也可以是经过修改的。只需输入“/morph [entity]”即可转变成您在游戏中杀死的任何生物、生物或自定义模组实体。非常适合创意游戏和角色扮演。
+,YfXFXkam,,添加了库存关闭按钮等。还可以通过单击周围的
+,MqQSMXiY,,来关闭窗口只是我的 Mod 的一个库 Mod
+,9c8y2aTK,,扮演几乎任何万圣节怪物！一股神秘的黑暗力量让它接触到的一切都变得怪物，包括玩家！受到感染并加入几个怪物派系之一，每个派系都有自己独特的能力。角色扮演游戏风格的怪异变体。
+,vFyS9YeL,,GeoTectonic 消除了原版的面条洞穴。地下是坚固的岩石，有八个手工设计的洞穴系统，每个洞穴系统都有自己的形状、生物群落规则和找到它的奖励。
+,t99XTZpf,,该项目的目的是使射弹成为客户端，使其更快/零延迟。
+,nkzQ25Lf,,SlashBlade 重磨配方修复，这是一个老错误，mod 修复了它！
+,6CNzxq9s,,该数据包添加了属于 Nimari 魔法塔的独特结构，将其独特的风格带入您的 Minecraft 世界！兼容版本 1.20 至 26.4
+,HTNaPgCx,,CL Miner 是 NeoForge 1.21.1 的自动挖矿机，灵感来自经典的 IC2 Miner。
+,fKxEkSCn,,“终极西格玛汽车”模组的核心就是获得和失去光环。
+,bSQ5escX,,一个 Minecraft 库，用于注册和处理自定义交互事件，包括单击操作和其他玩家交互。在使用 Minecraft 的对话框框架和自定义事件处理时非常有用。
+,fgzREf1Q,,使用大豆、糖、牛奶、海带灰、硫酸镍和热量来享受乐​​趣、创造酷炫的产品、开发新功能等等！
+,OA72FRY8,,在他们的名牌旁边显示末影珍珠图标和每个玩家观察到的珍珠投掷数。适用于 Minecraft 1.21.11 的客户端 Fabric 模组。
+,cn0mri3g,,显示可投掷和可交互物品的轨迹，包括： 末影珍珠 弓 十字弓 实时跟踪射弹的路径，以帮助提高准确性。
+,A1LLhSQH,,一个 GregTech 插件，提供复杂的核裂变模拟。
+,F9UuswAo,,这个模组添加了史诗宝石，它需要稀有材料来制作，以及由它制成的全套装备和强大的老板。
+,yCMwuZRP,,"Получили урон？ И вы уже в другом месте。 Этот мод телепортирует вас в случайное место каждый раз, когда вы получаете урон.受到伤害了吗？飞！每次你受到伤害时，这个模组都会将你传送到一个随机位置。"
+,M3Sm0Jml,,Gain 的侧边栏是无依赖模式，允许您根据自己的喜好修改侧边栏/记分板。
+,fjBStYT8,,用于 replaymod 和 Flashback 的重播录音机
+,XPOEMEGh,,BTA 8.0.1 的 mod，旨在改进热栏切换控制。
+,iRLdgJ1I,,随机物品效果通过为游戏中的每个物品分配随机状态效果（从速度和再生到中毒和枯萎），在其持有或佩戴时应用，从而震撼了原版游戏玩法。效果已播种，因此您可以重新滚动整个池
+,ZOL8bi7N,,一个工具带模组，在某种程度上保持原版风格
+,DLGp9dCX,,使用本地 PNG 和 GIF 文件自定义您的 Minecraft 皮肤和斗篷。没有外部链接，简单的游戏内命令，并且自动保存！
+,k8JvyaXM,,在 Sable Photomancy 的蓝图 UI 中添加缩放控件，并可全面调整结构的物理值大小。
+,ccCnrDqT,,一个香草加模组，为探索增添了一些多样性。
+,uDy6bd7M,,让您可以通过简单的堆叠功能，用普通羊毛/混凝土楼梯块轻松搭建乐高积木。
+,TiI55Eev,,该模组添加了鹅卵石、砖块和铁/金/钻石块及其旧纹理作为可制作的块。
+,zQn4lLJU,,该模组可让您将游戏时间视为干净的 HUD 元素！
+,NvvAkdnN,,记录左键和右键的点击次数。为每个按钮设定一个目标，并在可移动的 HUD 中跟踪您的进度。
+,1jz4xzV9,,添加随机房屋和垃圾。
+,GUjmOTOL,,通过新的创造主题结构和机械来扩展世界生成。
+,nWd6eJgM,,Helpful Fletchers 是一个 Minecraft Fabric 模组，为弗莱彻村民提供了新的防御角色：他们可以用弓箭保护村庄。
+,VICZDzwx,,我的第一个 Mod，如果有任何问题，请在 Discord 上给我留言：Gabrileu1
+,hGjvfSAC,,只是扔小怪或我不知道的东西兄弟
+,EbNeGOjo,,狼牙棒 30 秒冷却
+,bv375mrr,,该模组增加了一个单块自动钓鱼机。
+,9JSaKu0u,,玩家死亡时头颅掉落
+,uVtLpckQ,,使用一组按键绑定切换装甲的可见性
+,aRYJ88Zs,,🎵 MP3 播放器模组 — 该模组将成熟的音频播放器集成到游戏中。
+,Hrk3Eic4,,为服务器添加可配置的下界合金装甲限制。
 ,RSrO9pbx,,
-,cE2up1pW,,
-,yOxNUxrc,,
-,YFQtn2DW,,
-,GfIohcSp,,
-,QWjICHan,,
-,zPjLSNux,,
-,8Ma7UEPx,,
-,o9C05z7R,,
-,mX31zAOV,,
-,rZ8br2UQ,,
-,dxa0Bm8m,,
+,cE2up1pW,,“失去的东西......来寻找再次找到”不是好的。那种可怕的、顽皮的……每次有雾的时候，它们就会透过面纱来找你。
+,yOxNUxrc,,这是沉浸式车辆模组的内容包，添加了波兰道口大门、信号灯等。
+,YFQtn2DW,,一个为你的世界添加非常敌对的战士的模组！
+,GfIohcSp,,分解盔甲和一些物品
+,QWjICHan,,Minecraft 模组，可让玩家通过简单便捷的界面轻松与其他玩家分享坐标。
+,zPjLSNux,,功能齐全的口袋妖怪自行车，具有漂移、电子制动、跳跃、头灯、铃铛和深度定制功能！
+,8Ma7UEPx,,MineRec 是 Minecraft (Fabric) 的客户端模组，只需按一下 F8，即可将您的游戏过程录制为 MP4，由 FFmpeg 提供支持。
+,o9C05z7R,,该模组旨在为游戏添加香草风格的结构
+,mX31zAOV,,该模组添加了《侏罗纪世界》中的迅猛龙 Blue。蓝色可以用生肉驯服。需要 GECKOLIB
+,rZ8br2UQ,,用于更快开发的 Mod 库。
+,dxa0Bm8m,,Veinminer Addon - 使用热键通过动态十字准线和块突出显示进行静脉挖矿
+,Dxtvxf2Z,,现在你可以捡起小怪射出的箭了！
+,IjpGGA9h,,Limen 模组旨在将 Minecraft 宇宙中的其他生物和强大的 Boss 引入普通生存模式，并扩展他们的故事。该项目包含许多原始纹理和模型，大部分代码由 codex 完成。
+,UZateYGX,,这个模组添加了一种特殊的食物——Healthuper！你可以用它来制作许多疯狂的东西，比如Herobrine刷怪蛋、健康盔甲、健康工具等等。
+,R3QUKPyg,,一个允许大规模复制和删除区块的模组 |  一个允许批量复制和删除块的mod
+,t4Tq9jt7,,Minecraft Java 版的客户端模组，使香草玻璃块和玻璃板更清洁，同时保持匹配的玻璃变体视觉上的连接。
+,80uWxpv7,,Cobblemon 警报、工具提示、PC 书签、壁纸等等。完全可定制和客户端。
+,IGVrnkhH,,用于基于物理的飞行控制的 Minecraft Create 插件
+,bLT3xd6G,,这个模组添加了一系列富有想象力的模组。
+,VlDu7joP,,为您的 HUD 添加便签的 Mod。您可以根据需要更改它们：文本、位置、颜色和旋转。
+,JIbBwcQ9,,竞争性 1v1 宾果竞赛！！！
+,2FGjgUh1,,基于装饰食物的装饰模组。并非纯粹的装饰！
+,qA4IqUJK,,新增丰富的饮食系统，增强你的饮食！
+,ICyROmSc,,Hypixel SkyBlock 存储的统一叠加层 — 所有末影箱和背包都在一个可搜索视图中。
+,KqB1AS8R,,与聚合物一起使用的鞘翅饰品
+,336usnuE,,Khazoda 模组库包含大量有用的代码
+,9u6gdeZy,,是否曾经希望能够加载并保存您的自定义 PVP 套件？喜欢那些服务器或插件？
+,xaH4PQRj,,一款为您的世界增添优雅装饰百叶窗的模组！
+,1As7j6fB,,创建世界时添加更多设置并允许应用保存的设置
+,bsrcaiiY,,一个 Minecraft Fabric 模组，为服务器提供玩家身份验证功能。
+,97DaOy60,,带有 Mekanism 的 AE2 和 Jade 附加组件 // 对机器进行分组并在 AE2 终端中按层对它们进行排序 // 在 Jade 工具提示中显示工厂生产线。
+,jdQphBVF,,工匠机器直接来自您最喜欢的农业约会模拟器
+,y0E9vcbS,,确保您不会意外重置钥匙！
+,hMHWrWww,,一个简单的模组，添加了一些有用的服务器端功能。
+,4he1oZzI,,Tenacious Wonder 模组之间的桥梁。
+,cxwMAgWQ,,非官方 Pehkui 兼容库，允许您更改实体大小，内部混合完全重建并扁平化以适应现代 Fabric/NeoForge 版本。
+,NfULUoHI,,MineConf是一个强大的配置
+,r0tit6tM,,该mod在原始视觉上添加了色差效果，并根据速度改变色差强度。客户端模式。
+,qbvK7wHQ,,使用 /login 或可自定义命令自动登录 Minecraft 服务器
+,mlswFHId,,添加具有自定义纹理和独立存储容器的真正双末影箱。
+,ItID6IFD,,生物死亡时会分解成发光的刀剑神域风格碎片，并带有游戏内设置屏幕。
+,mexn5z3x,,使用 GUI 添加自定义村民交易
+,dpXerb2j,,将匹配的物品发送到附近的箱子，重新填充堆栈并使用存储的原料进行工艺。搜索物品以查看哪个箱子里装有该物品，或追踪您上次的转移。
+,kYO3VpZg,,MCA Reborn x Vampirism Compat 是一个非官方兼容性插件，它将 Minecraft Comes Alive Reborn 村民与 Vampirism
+,C7knFbss,,集成在一起建造力场、大门、桥梁和圆顶。控制谁可以在每个方向上通过以及哪些交叉口会触发红石。
+,WdZ3mQ0l,,更改鼠标按钮以反映键盘按钮的行为，删除 4 个刻度延迟
+,M78HuV3L,,ImGui 的 Fabric gui 模块
+,h5PZ58jf,,该 Mod 将数百个流行的动漫角色作为完全动画的实体添加到 Minecraft 中。
+,8AhZgST5,,释放你的F3！移动和固定调试面板、切换各个字段以及使用可配置的配置文件快捷方式在自定义布局之间切换。
+,UiSkJPsM,,以傻瓜般的精准和优雅来调整 Alex Caves
+,zgBvHoqW,,这个模组让牛奶变得更有用——不仅仅是为了你自己！
+,lbM9WGkI,,更多硫磺立方原型，更好的体验！音乐、固体、粘合剂等等
+,Fv5chn52,,GGPlays Cobblemon 服务器的配套模组！
+,BEXcDSgJ,,硫磺洞生物群落的新内容：腐蚀、硫磺蜘蛛等等！
+,xSgBWYL8,,用于车辆工程的先进机械系统
+,DBW4p9Pt,,在快捷栏上方跟踪睡眠进度，查看夜间何时会跳过并获取早晨更新。适用于普通睡眠规则和改善睡眠。
+,q7ix822L,,将睡眠阈值设置为百分比或固定数量的玩家。选择世界何时醒来，并为沉睡者提供可选奖励。
+,WmLlAWdJ,,通过屏幕上或聊天中的死亡坐标找到返回的路。查看您在哪里重生以及哪些朋友仍在等待返回。
+,OQkTkhkf,,我创建了一个 Minecraft 模组，添加了 Armor HUD，类似于 Lunar Client 中的功能。该模组直接在屏幕上显示玩家装备的盔甲及其耐用性。
+,kpwhwrp4,,尺寸变化通知程序，具有可选的到达坐标和旅行聊天功能。按 T​​ab 键查看每个玩家所在的维度。
+,L0etlzzl,,为祖母绿添加了一些新用途。这些可能有助于你的进步并使你变得更强大。
+,EYJ4oFpq,,为航空添加了一个适合 SubLevel 的块加载器，一些有用的更改和新块，例如根据玩家视角输出红石信号的椅子。
+,340U6IrF,,该模组为 Minecraft 添加了 45 个怪物和 9 个新物品！遇见中立的摄影师和其他特工，以及敌对的斯基比迪厕所。
+,uAyn2Lea,,这是一个轻量级的模组，使属性交换变得更加容易（它为你做到了）！使用弓箭矛轻松进行属性交换，以像那些穿着 YT 短裤的人一样拯救自己。
+,jaRugO3N,,Avengers Mod 是一款定制的 Minecraft Fabric 模组，首先专注于钢铁侠，拥有围绕探索、制作、装甲升级、能量飞行和战斗能力构建的完整进度系统。未来扩展到所有其他英雄
+,McTtzw3T,,《彼得·沃尔夫的飞机》为《我的世界》添加了一架完全可操纵的双翼飞机，为游戏带来了轻量级、复古风格的航空体验。
+,woRvLa6r,,矿车链可让您使用铁链将矿车连接在一起，并建造简单的香草风格火车。熔炉矿车可以充当引擎，而当它连接到另一辆矿车时，自动制动杆会出现在其顶部。
+,kXs8LCSd,,在您的快捷栏中显示所有的快捷栏按键绑定！
+,Qg3uKRZF,,为所有金属添加装饰块以匹配铜。
+,D4OdHR65,,一个 Minecraft 结构模组，设置在一个被毁坏的古代世界中，添加了小型、中型和巨型建筑来探索您的世界。
+,57g0cUdx,,适用于 Paper / Folia / Fabric / Forge / Neoforge 服务器的 Minecraft 服务器管理面板
+,IU7ylA3L,,你可以退出游戏而不保存
+,3yqe09Ii,,Create: Copycats+ 3.0.7 的非官方 CreateFly / Fabric 端口，具有公共源代码并获得 Copycats+ 团队的许可。
+,lRpZSeRD,,添加了广泛且可定制的能力框架，以授予玩家主动、被动和触发能力。
+,I2BnQw1Q,,迷你地图、世界地图和航点，以及任何浏览器中您的世界的在线地图，与朋友一起实时填充，带有 ping。客户端：适用于任何服务器和领域，无需安装任何内容。
+,vRtxSy7y,,全面改造原有玩法，使其更具挑战性。
+,nah5y08P,,50 张人造 Pokémon 绘画，用于装饰您的 Cobblemon，每幅都有令人愉悦的包裹边缘。  从 1x1 到 4x4 尺寸，适合每个空间的一幅画。
+,CHIqKaX8,,只需单击一下或按键即可将聊天消息和项目工具提示翻译成您的语言。使用您自己的免费 G​​oogle Apps 脚本翻译 API。
+,nNBUUhcU,,饥饿和食物彻底改革，膳食与进度相关并添加平衡的大锅烹饪系统
+,LYkoD1S0,,用于纸张和织物的安全且轻量级的 HTTP 桥
+,VL8PQQj1,,Minecraft 的音乐播放器和配乐编辑器。播放您自己的音乐（MP3 和 OGG）、替换 Minecraft 音乐或为每个生物群落构建自定义音乐播放列表。织物和 NeoForge。
+,rd4cVVMM,,使用我们的默认值或您自己的默认设置，通过可更改的碰撞箱来匹配怪物，提供逼真、更可信的尺寸，例如小蜜蜂和更大的铁傀儡，无需在 Fabric 和 NeoForge 上使用客户端 mod。
+,25MUGzDH,,使用 /home 传送回你的床或重生锚点，或使用 /spawn 进行世界重生，并带上你的座驾和乘客，在 Fabric 和 NeoForge 上不需要 /sethome 和客户端 mod。
+,8yjCPiDL,,将 Happy Ghast 变成飞行大炮：从飞行员座位上发射火球并观察火球爆炸前的热量，适用于 Minecraft 26.1 至 26.4.1 的 Fabric 和 NeoForge 无需客户端模组。
+,jQtfvgHC,,通用 Minecraft 自定义模型平台，具有自定义模型、动画、声音和新的基于云的多人游戏架构。
+,8vEPWwBX,,防止放置带有自定义模型数据的物品 - 不需要哟帽子！
+,DdUvB2hW,,跨越生物群落和维度时的电影地点标题 - 自适应颜色、发现和完整的视觉控制。
+,fgNKEUno,,为玩家添加便携式存储功能。在玩家背包UI上方集成存储界面，支持搜索、升级、自动化等功能。
+,h8QTC23H,,中国模因模组。它可以让你的世界变得更加有趣。
+,lbgotB86,,感谢您的耐心等待！这些箱子提供 108 个库存槽位，最多可显示 12 种物品类型的图标，因此您无需
+,2eKb4wPk,,即可查看里面存储的物品。该模组添加了 Minecraft Dungeons 1 & 2 中的图腾和各种物品。
+,veRuWh3p,,一个轻量级的 Fabric 模组，可以减少粒子的延迟，同时又不会让它们看起来更糟糕。
+,98ItUzVF,,种植葡萄和其他农作物，酿造葡萄酒、啤酒和烈酒，抽雪茄，并使您的 Minecraft 啤酒厂实现自动化。
+,c0123eJU,,一款故障心理恐怖模组，以黑客狼为特色，黑客狼是一种流氓实体，会通过 3 个不断升级的疯狂阶段入侵您的游戏。
+,5L3IudVA,,该项目添加了定制大锅制作、宝石磨石制作块以及定制盔甲套装和工具。
+,oWe5sSjs,,一个轻量级的服务器端 Fabric 模组，添加了完整的监狱系统、钻石保释金、魔杖区域选择和自动 PvP 谋杀判决。
+,nLaUlPnt,,将泰拉瑞亚的修改器系统添加到 Minecraft 中！
+,z8NJEjdN,,MC排名导出设置mod
+,mdo0FPpQ,,一个 mod，可以让你打开径向轮来 ping 所选队友的位置或物品
+,gxa53TFj,,通过生存、硬核、冒险和创意的单独类别，更快地找到您的 Minecraft 世界，可直接从单人游戏菜单访问。
+,hZ2c9Y1w,,Create mod 的插件，可为您的生产线添加 50 多个平衡配方。
+,AgSUxz8r,,现在可以在各个方向制作间歇泉
+,T2gK3aT4,,奥梅德韦勒模组为您的世界添加了一个新同伴，当饥饿时，它会变成可怕的怪物。该模组是根据 YouTube 用户 Omenaso 设计的。
+,nIwvEaco,,2 个《我的世界》生活质量模组。我主要是为 lifestealnet 社区制作它，但它可以在任何地方使用。它包括一个团队跟踪器，同一团队跟踪器代码上的人员可以在其中看到彼此的位置。它还包括 ping 功能。
+,6p31n2BG,,一个帮助寻找某些小怪的模组。
+,kuqXvEp9,,我的一个模组包的核心模组，随机方块掉落、生物掉落和结构战利品
+,fZph4lZA,,WitchAddons 是 Hypixel SkyBlock 的功能丰富的实用程序模组，专注于 Dungeon 生活质量功能和同步化妆品。它包括地下城解算器、地图、渲染改进、Floor 7 实用程序、可定制的 GUI 元素和化妆品。
+,tm8aARpd,,这个模组添加了一个简单的简单间隙模组，没有复杂的东西，只是更简单的间隙，适用于每个加入的玩家。
+,5hr6kbQK,,Minecraft 的新 Ruby 模组！！
+,H0fYzdes,,简单 Minecraft mod 的多加载程序分支，修复了 MC-127862 错误，该错误使 Alt Gr 键将您的 Ctrl 键锁定在按下状态。
+,aYFlSpj6,,通过您可以看到的模型部分上的彩色轮廓来识别标记的球员。
+,v3NpwkgM,,允许玩家将线索附加到村民身上。
+,KXGuk7bK,,Mekanism 多块的实时屏幕：监控墙、警报、链接卡和平板电脑，可从任何地方观看和控制反应堆、涡轮机和矩阵。
+,KUS6JP9n,,如果你受到伤害，你会与其他玩家交换位置，
+,KNlniPYJ,,不那么充实的猪肉系统的插件。
+,K8xOdkKP,,在原理图大炮中添加燃料项目的配置
+,K8wfu3xo,,有趣的小玩意、抓钩、卡通笑点、魔法装备和您的 Minecraft 冒险的 Allay 伴侣。
+,K5DFLAfR,,您可以在其中放置对玩家有用的信息的界面。
+,JEt4QoZj,,基于古老的令人毛骨悚然的意大利面的经典跟踪者
+,IpLeH7NS,,青澜服务器模组。
+,IiOGM6Xz,,一个名为 SOL 的友好人工智能接管了你的世界，并且每天都变得更加腐败。探索 3 个新维度，击败它的守护者并永远关闭它。
+,IVDPffqI,,Minecraft 的 mod，允许您使用自己的歌曲创建自定义音乐光盘！
+,IMg0e9r8,,用于多人游戏的可制作的传送药水。使用 TPA 式请求系统传送到其他玩家或将他们召唤到您的位置
+,IK5dpXtE,,遗传动物的插件，引入了具有真实孟德尔遗传学的斗鱼。
+,IJSGTUjS,,用于流媒体和电影录制的相机模组，支持 VR
+,Hqj0oovI,,打造您自己的 CS 风格十字准线，并在 vanilla、TaCZ 和 Superb Warfare 中使用它。通过简短的代码分享。
+,HlmGh1QT,,修改狼牙棒，使其在生存环境中更加通用。
+,HbfmFS7k,,Rnadom 热栏块放置
+,HWvmwEJM,,这个模组为你的我的世界世界添加了一些非常强大的头目，带有角色扮演风格的世界探索，生物群落，结构物品等等！
+,BQGEhFI1,,显示玩家列表（Tab）中相关维度对应的昵称颜色
+,wFzwA1E2,,吃动画模组的更新版
+,60w46kDQ,,这个《我的世界》模组添加了一把巧克力剑——一击就能消灭所有人的终极武器。我不知道。我想就是这样。
+,F5qWiUhG,,以数据包为中心的模组，允许设置我的能力要求，我的能力等等
+,4TIFsuWt,,一个 kotlin 库工具包。
+,zGnK8V4w,,用于提及、过滤、历史记录、外观、宏、翻译和隐私的客户端聊天工具。
+,PzDoX6fL,,在 Minecraft 中自动将聊天、标志和游戏内菜单翻译为您选择的语言。
+,rOtSdP1o,,为 Forge 1.20.1 添加了对玩家死亡的炫酷效果
+,soQJTloM,,这个模组添加了村民，他们会在你的地铁站徘徊并随机登上火车，探索你的地铁网络并在车站换乘。
+,TfXWioHF,,Forge 1.12.2 服务器和客户端之间的自动 mod 和配置同步，包括更新、删除和启动前检查。
+,9XOrmbrP,,BVengo 模组所需的共享配置和 UI 库。不提供独立的游戏功能。
+,67PGyMxd,,来认识一下 Bumblebot，它是最先进的仓储和运输技术的前沿。
+,zFMUgh22,,Fabric mod 用于通过 Geyser 和 Floodgate 与 Bedrock 玩家共享 Java 单人游戏世界，并提供游戏内设置和实验性 Xbox 好友加入。
+,dCZc6LpB,,Vivi 的帽子模拟器是一个化妆品模组，提供独特的拥有和个人物品，具有专用所有权、交易、保存的装载等等！
+,a0joYXTq,,HBM 的核技术模组，已正确移植到 Minecraft 26.2。
+,BjsdcREL,,基于NeoMTR的项目为26.1.2提供了汽车
+,MFKkaXcK,,客户端 Fabric 隐私模块，可减少 Minecraft 客户端指纹识别和对服务器不必要的信息泄露。
+,NRxRvP9S,,一根不实用但精致的魔杖。
+,NLUFIwlD,,穿过雕花木门，进入瓦拉希亚 (Valahia)，这是一个由黑暗森林、石峰和河流三角洲组成的迷雾王国，东欧民间传说中的生物出没。
+,NE8wJKFd,,防止紫貂碰撞损坏让它行走！正常行走时助行器部件。适用于 NeoForge 上的 Minecraft 1.21.1。
+,NCZMSkYJ,,这个模组添加了原版中没有的制作配方
+,N8yeKMeo,,轻量级 Fabric 模组在进入生物群落时添加了信息丰富的 RPG 风格的弹出窗口。
+,N1jIVNTk,,让数据包在服务器关闭时运行函数。
+,MyyMp4rH,,这个mod只播放c418定制版的温暖
+,MeuQ0lWN,,你的手已经不再像以前那样了：当你在库存中移动物品时，物品可能会从你的手指中滑落，徒手打破方块可能会让你流血
+,Me0ljzdC,,将您的 Minecraft 服务器连接到开源服务器管理和网站平台 Pano。支持网络控制台、实时指标、播放器、插件、文件、备份、时间表、帐户链接、AuthMe、LimboAuth、LuckPerms 和禁止同步。
+,awsrsQfj,,Create 火车和航空车辆
+,HIKF5XW9,,从自行车铃声到船舶雾号添加一个命令，根据您选择的内容生成 worldedit 模式（块的组合）
+,HHoSds8k,,可怕的霸王龙与渡渡鸟的结合
+,HHl91IgK,,这是一个模组，它仅用您选择的所有项目来高亮广场，就像如果您选择图腾，它会使广场阿拉诺德成为图腾或您想要的项目。
+,H0Lc32Ln,,📸 将您的望远镜变成相机！
+,GuBQ5BBf,,在我的世界中添加钻头和更好的东西
+,Gm7hHYwE,,我对 Beta Minecraft 噩梦机制的看法！
+,gjmNdOOd,,火相结界，但具有冰冻效果。霜冻之怒！
+,xXbsoXq3,,为 Minecraft 添加了一个非常简单的货币系统，并带有一些额外的功能。
+,GJ5ILbX4,,将赛车带入我的世界！用圆环制作轨道、定义时间限制、奖励战利品等等！
+,GHYeDa6d,,阿尔法未完成！该 Mod 将为 Minecraft 添加更多 VeggieTales、LotR、Narnia 和 Whatnot 物品、方块、生物！什么都只是我自己的想法。希望有一天这会成为一个大型模组。
+,G9AqxXav,,带有发光射线的大小枪：每次射击都会使所击中的物体减半或加倍。将外壳变成树一样高的巨人，或者将猪变成老鼠。命中范围、速度、范围、伤害和生命值取决于大小。
+,Frv0dYDP,,冰学家 Boss 在冰洞中拥有自己的冰冻家园，可以从中赢得冰霜法杖，还有企鹅护送您的船穿越冰冻的海洋。
+,FqMNDwCx,,在地表之下建立生活。遇见活生生的矮人殖民地，赢得他们的信任，掌握秘银工程，破解宝石晶洞，酿造奇怪的力量，并面对被山脉遗忘的死亡定居点。
+,pssRZ1Uh,,改善村民对魔法书籍的交易！
+,Fhe7vVZ9,,新生物群、生物和结构
+,FdArh4x4,,客户端 Minecraft 模组，可通过自定义护盾缩放和变暗的禁用护盾直观地显示护盾禁用状态。
+,Mau6LMbG,,一个为游戏添加一些新武器的模组
+,FUBhdMCc,,用你的小鸡反击吧！
+,FCOinUgU,,从游戏内屏幕打开或关闭模组，无需翻阅您的模组文件夹。
+,F2728hRJ,,进入领土后，将 Wynncraft 城市名称显示为屏幕上的横幅。灵感来自《魔兽世界》和贝塞斯达游戏。
+,F0jjUVGe,,在所选热键栏上方显示您持有的物品的耐用性。
+,caYqHax8,,将要塞变成一个巨大的地下迷宫，末地传送门位于巨龙的口中。
+,EqUMuN29,,突出显示活动 Litematica 原理图中通过其他块可见的所有缺失或位置不正确的块。
+,EilF8cy7,,这个mod禁用了reduceDebugInfo游戏规则
+,EA7xCS6V,,针对 Visual Effects+ 的实时游戏内每个生物群落调整，包括来自其他模组的生物群落
+,E5srQGGG,,添加各种玩具和装饰
+,Dz9sb7Hu,,这增加了一些仍然感觉像香草的食物
+,Dyj3Puk7,,适用于 House of Embers 服务器的可切换 HUD 面板、警报和工具：实时技能、赏金、采矿、钓鱼、农业和宠物。
+,c1nash4c,,"/function stasistotem:get_totem {x:(X 坐标),y:(Y 坐标),z:(Z 坐标)} 给出自定义图腾。弹出它后，你会传送到位于那里的静止室。"
+,DuzMBxru,,从动画枪口发射 TaCZ 射弹，并用十字准线跟随枪管。
 “你将去的生物群系”修复模组,,518623,
 “通量”机械,2s2tmYs0,395269,让 Mekaverse 充满 Flux 之力
 [AS]失落废墟,TWsbC6jW,297680,新增200+完美融入世界的建筑结构
@@ -9040,7 +9215,7 @@ Binnie's植物学,jcZf13lh,223525,Forestry 模组扩展，添加新的蜜蜂、�
 Bobo的超市,,238047,
 bspkrs核心,,323993,
 B测往昔,,247840,
-C^2M 引擎,VSNURh3q,533097,优化区块性能的Fabric模组
+C^2M 引擎,COlSi5iR,533097,优化区块性能的Fabric模组
 Calemi的实用设备,,320196,
 Carpet拓展,VX3TgwQh,349240,地毯模组功能扩展
 CHENZIQIU的创意,,532027,
@@ -9057,7 +9232,7 @@ CrT集成,,435298,
 CT 小型煤炭,,280766,
 DayZ 重制版,K8e1iRHs,461566,Minecraft 里的 DayZ
 Delta 困难模式,,318459,
-Derec的地球生物,BEI4l3AD,392290,"下载量超过 300,000，添加一批色彩丰富的新生物供你发现！这是我高中时为大学申请制作的项目。"
+Derec的地球生物,BEI4l3AD,392290,下载量超过 300,000，添加一批色彩丰富的新生物供你发现！这是我高中时为大学申请制作的项目。
 DFU载入优化,hvFnDODi,433518,延迟非必要初始化以加速游戏启动
 Doctor Who - Regeneration​,8gkWtwQu,274275,获得12次重生机会而非死亡
 Dooglamoo的世界,,272835,
@@ -9126,7 +9301,7 @@ JEI物品管理器,u6dRKJwZ,238222,JEI - 物品与配方查看器
 JEI猪灵以物易物,,437558,
 JEI绘画预览,,546740,
 JEI药水效果,EO27GKs1,532286,JEI插件：显示状态效果信息
-JEI进度,5JY3QNIB,444941,JEI扩展：进度搜索功能（发音同"yeah"）
+JEI进度,5JY3QNIB,444941,JEI扩展：进度搜索功能（发音同yeah）
 JEI附魔信息,,392748,
 JER集成,,506948,
 JoJo-波纹时代,jO5CSnvG,362961,添加《JOJO的奇妙冒险》第一部的新装备、武器与能力
@@ -9604,7 +9779,7 @@ Yuo的更多附魔,,698171,
 动态的树：神秘时代附属,,292752,
 动态的树：禁忌与奥秘附属,,416698,
 动态的树：科技复兴附属,,386772,
-动态的树：群峦传说附属,rTzlIrI4,362368,TerraFirmaCraft 与 Dynamic Trees 的兼容模组。世界生成树木和种植树木都会动态生长。
+动态的树：群峦传说附属,8u5EZQJb,362368,TerraFirmaCraft 与 Dynamic Trees 的兼容模组。世界生成树木和种植树木都会动态生长。
 动态的树：自然灵气附属,,403135,
 动态的树：超多生物群系附属,8QHjGuhP,1336681,动态树与更多生物群系模组的兼容补丁
 动态的树：遍历附属,,407056,
@@ -9931,7 +10106,7 @@ Yuo的更多附魔,,698171,
 夸克,qnQsVE2z,243121,Quark——微小特性的集合体
 夸克-奇思妙想,qeEEslrN,301051,Quark扩展：为建筑党设计的精巧功能
 夸克背包饰品,,445208,
-奇奇怪怪的燃料,plz4dLKx,0,以"燃料"为核心的实用冒险模组
+奇奇怪怪的燃料,plz4dLKx,0,以燃料为核心的实用冒险模组
 奇才妙械,NWkx0rbj,297414,由热空气和奇特材料驱动的科技模组。
 奇点,,280741,
 奕 秉甲,,570421,
@@ -9974,7 +10149,7 @@ Yuo的更多附魔,,698171,
 实体旗帜,,470149,
 实体模型JSON,,521687,
 实体模型特性,4I1XuqiY,844662,EMF是适用于Fabric和Forge的OptiFine格式自定义实体模型替换模组
-实体渲染机制优化,NNAgCjsB,448233,异步路径追踪隐藏不可见方块/实体
+实体渲染机制优化,mAHz905I,448233,异步路径追踪隐藏不可见方块/实体
 实体纹理特性,BVzZfTc1,568563,支持Fabric端实体发光/随机/自定义纹理（类似Optifine）
 实时聊天翻译,,240908,
 实用世界,,228979,
@@ -10779,7 +10954,7 @@ Yuo的更多附魔,,698171,
 极限反应堆,idkvShUy,250277,极端反应堆是经典模组Big Reactors的重制版，适配多版本
 极限末地生存,TdMpuC7n,228015,全面改造末地，加入大量可探索区域、可挑战 Boss 和可获取奖励。
 松鼠,,638108,
-林业,MHni9gjy,59751,树木、蜜蜂及其他内容
+林业,2oORTOi2,59751,树木、蜜蜂及其他内容
 果树 🍊,4bZDWNlG,355467,引入水果种植与养蜂的深度内容
 枪，炮，原子弹！,,405952,
 枫林,,689679,
@@ -11973,7 +12148,7 @@ Yuo的更多附魔,,698171,
 连锁采集,bRAPbNyF,431910,高度可配置的轻量级工具连锁采集附魔
 迫真原版增强,,591818,
 迷上城建,rItLmRo4,583071,打造美丽城市的全套建筑方块与物品
-迷你HUD,UMxybHE8,1207445,"迷你F3"信息显示模组，含光照等级、刷怪区块、史莱姆区块等覆盖层
+迷你HUD,UMxybHE8,1207445,迷你F3信息显示模组，含光照等级、刷怪区块、史莱姆区块等覆盖层
 迷你刷怪场,,311880,
 迷你实用设备,,460341,
 迷宫,ZaPPjG9h,0,添加充满迷宫结构的维度世界
@@ -12060,7 +12235,7 @@ Yuo的更多附魔,,698171,
 铜制工艺,,654429,
 铜锅！,,485539,
 铜锅！,YJa9l8Zi,485539,对「食物不该提供状态效果」论调的有力回击
-铟,Orvt0mRa,459496,基于Indigo的Sodium扩展，支持Fabric渲染API
+铟,gcXgGZ7R,459496,基于Indigo的Sodium扩展，支持Fabric渲染API
 铱矿产,,280896,
 银橡前哨,,411725,
 铷,,574856,

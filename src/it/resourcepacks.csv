@@ -1,831 +1,1025 @@
 name,modrinth,curseforge,description
-,dJDguz4I,554334,
-,fowZjVlu,916716,
-,LWGq2eg6,888795,
-,5TWoVsKB,825227,
+,dJDguz4I,554334,Aggiungi altre case degli abitanti dei villaggi a RS Villages
+,fowZjVlu,916716,Aggiunge le ricette mancanti per consentire il gameplay di sopravvivenza.
+,LWGq2eg6,888795,Mod di icone per la mappa e la minimappa di xaero Molti mod di icone
+,5TWoVsKB,825227,Aggiunge chef e case di cucina ai villaggi RS!
 ,neV8mvWG,902219,
-,U5SedJ9S,580036,
-,MWxo45tD,966271,
-,vPaHlT2U,1009214,
-,HVnmMxH1,627557,
-,ta5dy0aA,477204,
-,e1btfmyH,511091,
-,BaY1UdGV,853880,
-,8GunilxB,538850,
-,yfDziwn1,867964,
-,RRxvWKNC,580683,
-,IsCR9XVF,544434,
-,dspVZXKP,819030,
-,wCD3KHxh,854640,
-,gAvG8ZeC,917314,
-,h6zxsNVF,664719,
-,PTSGmxET,471167,
-,tDBJQuOZ,961553,
-,w0TnApzs,436482,
-,izsIPI7a,431203,
-,oL18adaQ,597127,
-,RphJSnEs,406081,
-,UYd23ZmY,592278,
-,rx58ZUPu,300317,
-,DH3mBsnJ,359168,
-,prcbs7PM,367352,
-,XlqZTP4W,296616,
-,EQWX2WiO,618217,
-,YAVTU8mK,813608,
-,kawJN2LZ,834285,
-,16olY6M5,813307,
-,qQCeAB8E,903049,
+,U5SedJ9S,580036,Nuove barre dei boss migliorate!
+,MWxo45tD,966271,Ho realizzato un Texturepack realistico con l'aiuto dell'intelligenza artificiale. Questa è la versione potenziata.
+,vPaHlT2U,1009214,Un pacchetto di risorse EMF che porta le animazioni per gli occhi di Fresh Animations ma per il giocatore. Proprio questo...
+,HVnmMxH1,627557,"Preservare gli elementi di Minecraft con qualità, dettagli e prestazioni eccezionali."
+,ta5dy0aA,477204,Una visione reinventata di Minecraft
+,e1btfmyH,511091,Il pacchetto per tutti i tuoi mob dell'Universo Minecraft!
+,BaY1UdGV,853880,GUI scura con texture uniche per blocchi funzionali. Modalità oscura per 80 mod
+,8GunilxB,538850,Aggiunge 10 diversi frame personalizzati da utilizzare con i tooltip leggendari.
+,yfDziwn1,867964,Traduzioni non ufficiali per la mod Sodium Minecraft
+,RRxvWKNC,580683,Fuoco basso sul tuo schermo! Amichevole alla vaniglia
+,IsCR9XVF,544434,Pacchetto aggiuntivo per BetterVanillaBuilding che aggiunge sovrapposizioni posteriori per erba/terra/sabbia ecc.
+,dspVZXKP,819030,Fa sì che l'erba e i relativi blocchi utilizzino la texture superiore sui lati. Funziona con altri pacchetti di risorse!
+,wCD3KHxh,854640,Il pacchetto texture per Minecraft offre un aspetto realistico con trame dettagliate ed effetti di luce naturali. Perfetto per gli appassionati dell'estetica naturale.
+,gAvG8ZeC,917314,Cambia i templi RS per essere nello stile di Better Jungle Temple
+,h6zxsNVF,664719,"Mandala GUI è un tema elegante, nello stile di Mandala Creations. È stato creato appositamente per le persone a cui piace la modalità oscura. Cambia solo l'interfaccia utente di Minecraft, senza modificare oggetti o blocchi."
+,PTSGmxET,471167,Le texture vanilla di Minecraft sono state fedelmente reimmaginate in full HD con supporto PBR completo.
+,tDBJQuOZ,961553,Aggiorna gli zombi per renderli più realistici con animazioni simili alla fisica
+,w0TnApzs,436482,"La sensazione della trama originale di Minecraft, con il doppio della risoluzione e il doppio del divertimento!"
+,izsIPI7a,431203,"MakeUp mira a fornire il miglior rapporto qualità/prestazioni, costruendo uno shader che possa essere adattato alle risorse di chiunque."
+,oL18adaQ,597127,Fa brillare i minerali per renderli più visibili e aggiunge loro anche contorni collegati in modo da non perdere un singolo blocco. Supporto mod disponibile
+,RphJSnEs,406081,"Shaderpack con altissima personalizzazione. Se ti piacciono gli effetti, questo shaderpack è fatto apposta per te!"
+,UYd23ZmY,592278,Aggiungi Golem di Rame e Apicoltori ai Villaggi RS
+,rx58ZUPu,300317,Backport di texture moderne Vanilla e modificate alle versioni legacy
+,DH3mBsnJ,359168,Miglioramenti favorevoli alla vaniglia. Supporto delle funzionalità Optifine
+,prcbs7PM,367352,Aggiunge un bordo a tutti i minerali e li rende più facili da trovare
+,XlqZTP4W,296616,"Gli alberi sono rotondi nella vita reale, perché non lo sono in Minecraft?"
+,EQWX2WiO,618217,Uno shaderpack Iris stilizzato a tema horror con elevata personalizzazione e prestazioni.
+,YAVTU8mK,813608,Una combinazione di pacchetti di estensioni ufficiali per Fresh Animations
+,kawJN2LZ,834285,Componente aggiuntivo di compatibilità per mod Friends and Foes e CTOV
+,16olY6M5,813307,Usa il formato Optifine/ConnectedTextureMod/Vanilla(CoreShaders) per rendere alcune cose luminose o emissive per Vanilla.
+,qQCeAB8E,903049,Un pacchetto dati che aggiunge scambi supplementari agli abitanti del villaggio VillagersPlus.
 ,2HCcCaiw,962689,
-,lsMrkYaZ,915864,
-,qcfGSnrv,871190,
-,5aPp18Lx,496311,
-,ff4JOkSA,557489,
-,yUIJRaXB,936567,
-,iqOgCgNa,606254,
-,PUUpX2qq,520028,
-,nX8FKH9H,749689,
-,4Tjpn35e,1007509,
-,nkIDbx5j,580481,
-,LBcosBrl,356831,
-,VBRCYdWr,567347,
-,zQHARVIr,455845,
-,xldhKzjO,927966,
-,2YyNMled,231821,
-,mjPjLK0t,945447,
-,zzh3Y6f4,298127,
-,WiAsCCzc,817895,
-,iHC8BZn4,1040578,
-,UHDcis5V,506559,
-,ijwaqfQD,380118,
-,HNlCBDGp,696522,
-,6uJCfiCH,921717,
-,an4fOhuR,720642,
-,wE0hjz4k,883456,
-,VpyBGfGz,591507,
-,6SLU7tS5,349116,
-,DG1SXHAm,951805,
-,pedwdTC8,862558,
-,uakHOvte,986528,
-,orfTV6nk,223164,
-,qYQZ6QvN,939100,
-,LgvDiFDR,476719,
-,wpQSS5ZP,664122,
-,dLYWYSIm,878406,
-,DyS2E78l,986353,
-,LxWe8vLh,1096454,
-,CpA767Rl,308355,
+,lsMrkYaZ,915864,Un semplice componente aggiuntivo che adatta alcuni minerali modificati allo stile JICKLUS!
+,qcfGSnrv,871190,Traduzioni russe e correzioni di testo per le mod. | Traduzione del testo russo e dell'applicazione.
+,5aPp18Lx,496311,Un pacchetto di risorse leggero fornisce principalmente modelli 3D dall'aspetto vanigliato
+,ff4JOkSA,557489,Dai un aspetto cespuglioso a tutte le foglie
+,yUIJRaXB,936567,Questa volta vi presento il pacchetto PvP 'Blue Flash'. si tratta di un semplice pacchetto di texture PvP che cambia la texture della GUI di armature e armi basata sul colore bianco blu. questo pacchetto migliora i tuoi combattimenti PvP. versione disponibile dalla 1.16
+,iqOgCgNa,606254,Aggiunge torri simili a Breath Of The Wild per rendere l'esplorazione un po' più divertente!
+,PUUpX2qq,520028,Pacchetto di risorse 32x con una pazzesca attenzione ai dettagli
+,nX8FKH9H,749689,Un carattere gotico medievale per giochi di ruolo
+,4Tjpn35e,1007509,Le texture di legno predefinite sono alquanto noiose e ripetitive. Pensi di aver bisogno di un cambiamento?
+,nkIDbx5j,580481,[ 1.13 - 1.19 ] Un vero vetro trasparente e molto connesso !
+,LBcosBrl,356831,Il pacchetto BetterVanillaBuilding contiene nuove texture per un'ampia gamma di blocchi e oggetti Minecraft predefiniti.
+,VBRCYdWr,567347,"Fornisce capanne, blocchi e oggetti della colonia con una sensazione di stile vaniglia."
+,zQHARVIr,455845,STONEBORN è una revisione dell'interfaccia utente semplice e unica ispirata ai media fantasy.
+,xldhKzjO,927966,Hai mai avuto la sensazione che gli sprite della generazione 9 siano troppo brutti e abbiano un aspetto frettoloso? Ecco una soluzione per te!
+,2YyNMled,231821,"Dramatic Skys è un pacchetto aggiuntivo che renderà i cieli del tuo gioco HD con nuvole e luci realistiche. Questo pacchetto funziona con qualsiasi altro pacchetto di risorse, basta semplicemente aggiungerlo a qualsiasi altro pacchetto nella schermata di selezione!"
+,mjPjLK0t,945447,GUI a tema spaziato: piena di stelle e nebulose.
+,zzh3Y6f4,298127,Un carattere aperto simile a quello di Google.
+,WiAsCCzc,817895,"Un simpatico pacchetto 8x, realizzato ridimensionando le texture di Simplista con il supporto completo LabPBR."
+,iHC8BZn4,1040578,"Shaderpack horror atmosferico e altamente personalizzabile, successore di Insanity Shader."
+,UHDcis5V,506559,Il miglior pacchetto di risorse Vanilla? Forse...
+,ijwaqfQD,380118,Migliori texture dell'erba (ottifine)
+,HNlCBDGp,696522,"Questo pacchetto di risorse è una versione leggera del pacchetto completo di risorse 424Friends, poiché contiene solo dipinti modificati che sono stati sostituiti con dipinti a tema 424Friends utilizzando i nostri loghi e icone ufficiali."
+,6uJCfiCH,921717,"Una modifica di shader complementari spettrale, molto lunatica e suggestiva"
+,an4fOhuR,720642,"Un pacchetto di risorse contenente armi, armature e oggetti della serie Youtube di MrFudgeMonkeyz, Annoying Villagers"
+,wE0hjz4k,883456,Datapack di compatibilità tra il villaggio revisionato di ChoiceTheorem e i gazebo mod
+,VpyBGfGz,591507,Aggiungi case PneumaticCraft a RS Villages
+,6SLU7tS5,349116,🌙 Il pacchetto di risorse in modalità oscura per Minecraft: Java Edition
+,DG1SXHAm,951805,Un mirino focalizzato sul PVP che trasforma il mirino vanilla in uno PvP
+,pedwdTC8,862558,Visualizza il valore del cibo nei tooltip
+,uakHOvte,986528,Un mirino focalizzato sul PVP che trasforma il mirino vanilla in uno PvP
+,orfTV6nk,223164,La classica esperienza di Minecraft ma nell'incredibile HD 128x!
+,qYQZ6QvN,939100,Cambia lo sfondo del menu di Minecraft con qualsiasi immagine di tua scelta
+,LgvDiFDR,476719,Aggiunge varianti ai minerali!
+,wpQSS5ZP,664122,Vero 16x PBR predefinito
+,dLYWYSIm,878406,Datapack di compatibilità tra CTOV e mod Periferica Avanzata
+,DyS2E78l,986353,Una nuova texture e un rimodellamento di alcuni blocchi e oggetti di Crea: Teletrasporto
+,LxWe8vLh,1096454,Un piccolo pacchetto 16x che aggiunge una rudimentale compatibilità tra Ashen 16x e le mod Let's Do
+,CpA767Rl,308355,1.8.8+; Rende trasparenti (chiare; trasparenti) tutte le GUI e gli HUD del gioco per un design minimale elegante e moderno! + Supporto per la sovrapposizione di fuoco e zucca.
 ,6gN0TwLG,909738,
-,r4GILswZ,419139,
-,vlbXWQ2k,907048,
-,B9RvpVrv,622551,
-,uudmIrRl,864002,
-,apRwIWGw,690845,
-,mKaYfrOy,640296,
-,ePaZVJM4,634440,
-,uZAJ8Zy7,870007,
-,qUbxpIPN,554329,
-,tN4E9NfV,855981,
-,zCW2yzTP,861004,
-,2C5ThaTB,520155,
-,zSHTYbCW,885169,
-,dqHyaXIs,407973,
-,aTAs6Zq8,859805,
-,izDZRaNR,428068,
-,Bod7oeB2,643512,
+,r4GILswZ,419139,Un'esperienza ancora più dettagliata con texture a risoluzione quadrupla!
+,vlbXWQ2k,907048,Niente più scudi che coprono metà dello schermo!
+,B9RvpVrv,622551,Aggiunge catene montuose realistiche ai tuoi mondi Minecraft.
+,uudmIrRl,864002,Portare un po' di originalità in The Aether!
+,apRwIWGw,690845,Texture uniche per ogni libro incantato nel gioco! Funziona senza Optifine/Citresewn!
+,mKaYfrOy,640296,Cambia le piramidi RS in stile Better Desert Temple
+,ePaZVJM4,634440,Cambia RS Witch Huts in stile Better Witch Hut
+,uZAJ8Zy7,870007,Pacchetto dati di compatibilità tra il villaggio revisionato di ChoiceTheorem e il mod Wizards
+,qUbxpIPN,554329,Cambia RS Dungeons in stile Better Dungeon
+,tN4E9NfV,855981,Modifica le frasi del gioco per spiegare la funzionalità di segnalazione dei giocatori in modo più chiaro.
+,zCW2yzTP,861004,Immergiti in un mondo Minecraft mozzafiato come mai prima d'ora con il nostro pacchetto di texture ultra-realistiche e gli straordinari effetti visivi. Scatena la tua creatività e intraprendi un viaggio epico che ti lascerà incantato!
+,2C5ThaTB,520155,Modernizza il carattere di Minecraft e rendilo liscio e bello.
+,zSHTYbCW,885169,"Con questo ti presento il pacchetto Glowing Trim Armors. Questo pacchetto funziona rinominando l'armatura 16[13+3] Colori 18 disegni di finiture OPtifine richiesto Serie-[a,c,d,e,g,i,l,n,q,r,ch,rs,gb,p,s,m] e aggiungi numeri negli ultimi 1-18 ex-r1,d16,g4....eccetera anche shader supportato"
+,dqHyaXIs,407973,Aggiorna i lupi addomesticati affinché sembrino cani veri (41 nuove razze di cani)
+,aTAs6Zq8,859805,Un mirino focalizzato sul PVP che trasforma il mirino vanilla in uno PvP
+,izDZRaNR,428068,Texture emissive per Minecraft
+,Bod7oeB2,643512,Spade e strumenti per giochi di ruolo per PVP (include anche un mirino PVP personalizzato!)
 ,GJ4GGBq6,689285,
-,mh9nQqo4,881633,
-,zrzYrlm0,811803,
-,kl640Av3,652685,
-,P5wB88AS,554331,
-,7z5vv7za,686611,
-,DCHWs5EF,499464,
-,a2GCqbko,883459,
-,Z9UclEVT,704941,
-,O7z3QKAG,422346,
-,qfYE1L5z,662592,
-,3xf3eGxN,390367,
-,kJix7Q1N,887445,
-,S2Zdxlhc,951803,
-,RbDebQrR,1014677,
-,ZTdGFilE,1038940,
-,udpUpENa,956447,
-,1PGegzf5,911408,
-,XSPvBAGx,554361,
-,WbANFu9v,775765,
-,ESu26zW9,332329,
-,uefkcaqY,920589,
-,KEtTF8II,847523,
-,FRSckbRo,336686,
-,L21ipgCe,892905,
-,mC2IML84,877191,
-,Symh7COQ,468836,
-,8PxXQiGm,649817,
-,E4PmmlqX,333412,
-,S313KZR3,905155,
-,C5cIabB8,222097,
-,A8aBf1Xa,451763,
-,L0iIXINl,882877,
-,ZyLGK5YD,973588,
-,DERCGCA3,888288,
-,zREUZ4Cs,683155,
-,fUawEtti,964322,
-,KP2WhfaM,316946,
-,vqrI97xw,952112,
-,rox3U8B6,327786,
-,9nStzADg,858982,
-,cWBm5y89,1096434,
-,f9KJTi50,263638,
-,ur1ZuVtB,1096438,
-,R4g9Nf07,593570,
-,8bf2GogI,855152,
-,BcyGAwlg,860903,
-,9D4BBjDX,855573,
-,WQ8xE11Z,690393,
-,7FPKQLzr,871465,
-,Srw5RQ6k,513425,
-,rpaqVyiI,1028445,
-,eddq8rrf,683123,
-,TghJ0CEU,957898,
-,FXw3rwS0,836124,
-,6seZEdkp,846549,
-,ruIZ2s2r,522485,
-,LSmohupN,864112,
-,BY2ksJHF,351975,
-,lxdu8mT0,820784,
-,xGCng9FL,776419,
-,RPrIU0O0,1068288,
-,QSKCFxWX,893328,
-,bY6ifSOi,538478,
-,itBxlKsu,858848,
-,8Xv7wkWd,844259,
-,olO1TaXd,785390,
-,XFnaXwdB,759452,
+,mh9nQqo4,881633,CC:Ottimizzato nello stile di Crea
+,zrzYrlm0,811803,I mob ostili escono dal terreno o compaiono quando si generano!
+,kl640Av3,652685,Negozi di animali nei villaggi RS!
+,P5wB88AS,554331,Aggiungi Farmer's Delight ai villaggi delle strutture riconvertite
+,7z5vv7za,686611,Fai brillare i minerali al buio
+,DCHWs5EF,499464,Un pacchetto di risorse che rende Bare Bones compatibile con Fresh Animations
+,a2GCqbko,883459,Datapack di compatibilità tra CTOV e Paragliders mod
+,Z9UclEVT,704941,Aggiunge ricette del taglialegna per BetterNether
+,O7z3QKAG,422346,Introduce le icone nei diversi aspetti del gioco
+,qfYE1L5z,662592,Aggiunge un contorno colorato emissivo ai minerali! Funziona con la maggior parte dei pacchetti di risorse!
+,3xf3eGxN,390367,La OST Pixelmon Mod di Chris Geddes
+,kJix7Q1N,887445,Migliora la dimensione finale!
+,S2Zdxlhc,951803,Un piccolo mirino che trasforma il mirino vaniglia in uno più piccolo
+,RbDebQrR,1014677,Piccola raccolta di mod compatibili con Stoneborn UI Overhaul.
+,ZTdGFilE,1038940,Migliora la tua esperienza di gioco con la texture Better 3D Craft che aggiunge oltre 70 nuovi modelli 3D di blocchi e oggetti al tuo gioco.
+,udpUpENa,956447,Ripristina le linee colorate bloccate al colore normale
+,1PGegzf5,911408,"26,3 × Aggiunge sovrapposizioni di blocchi senza soluzione di continuità, fondendo insieme blocchi compatibili per un mondo più naturale e dettagliato."
+,XSPvBAGx,554361,Genera le strutture di I&F nei Villaggi RS
+,WbANFu9v,775765,Carattere di A Legend of Zelda Wind Waker
+,ESu26zW9,332329,"Stai cercando un nuovo look per Minecraft, che mantenga ancora l'atmosfera tradizionale? Allora dovresti procurarti il ​​CreatorPack! Divertiti con Minecraft con texture ad alta definizione, morbide e pulite in ogni parte del gioco!"
+,uefkcaqY,920589,Crea un tema per le targhe di avanzamento.
+,KEtTF8II,847523,Nuovo panorama ora con shader!
+,FRSckbRo,336686,Aspetto classico di Minecraft con modelli 3D rinnovati.
+,L21ipgCe,892905,Sostituisce le texture dorate dei Tarocchi con la loro variante colorata per la mia mod Tarocchi.
+,mC2IML84,877191,Questo pacchetto di risorse aggiunge badge e icone decorativi agli oggetti.
+,Symh7COQ,468836,Created Storage Network è un Resource Pack che aggiorna le texture di questa incredibile mod realizzata da Lothrazar con le texture di un'altra incredibile mod di Simibubi.
+,8PxXQiGm,649817,Pollai nei villaggi RS!!!
+,E4PmmlqX,333412,Rustico ma classico
+,S313KZR3,905155,Pacchetto dati di compatibilità tra il villaggio revisionato di ChoiceTheorem e il mod Monobanks
+,C5cIabB8,222097,Toni realistici e varianti di blocchi casuali progettati per rendere Minecraft un po' più organico.
+,A8aBf1Xa,451763,"Un pacchetto di risorse pbr/pom che non ti toglierà il tuo stile vanilla, ma lo renderà molto migliore!"
+,L0iIXINl,882877,La mia interpretazione di un carattere tipografico Minecraft più elaborato
+,ZyLGK5YD,973588,"Texture di oggetti, blocchi e gui nell'estensione 32x32 per Crea"
+,DERCGCA3,888288,"Questo pacchetto di risorse è un complemento perfetto alla mod Loading Backgrounds, poiché si occupa di aggiungere immagini di caricamento relative alle strutture."
+,zREUZ4Cs,683155,Bushy lascia il componente aggiuntivo per Whimscape
+,fUawEtti,964322,"Texture di oggetti, blocchi e GUI in estensione 32x32 per Greg Tech, GregTech, GT"
+,KP2WhfaM,316946,[INTERROTTO] Diventa Ant-Man!
+,vqrI97xw,952112,"Texture di oggetti, blocchi e GUI in estensione 32x32 per Terra Firma Craft."
+,rox3U8B6,327786,Minecraft con lo stile dei trailer
+,9nStzADg,858982,Consente ai Pokemon di generarsi in dimensioni variabili. RICHIEDE Pehkui
+,cWBm5y89,1096434,Un piccolo pacchetto da 16x che aggiunge una rudimentale compatibilità tra Ashen 16x e Eldritch End
+,f9KJTi50,263638,Disabilita la musica di sottofondo nel menu principale (schermata del titolo)
+,ur1ZuVtB,1096438,Un piccolo pacchetto 16x che aggiunge una rudimentale compatibilità tra Ashen 16x e Better End
+,R4g9Nf07,593570,Texture arrotondate dipinte a mano con supporto completo LabPBR.
+,8bf2GogI,855152,"Migliora, affina e corregge vari aspetti mantenendo lo stile Vanilla."
+,BcyGAwlg,860903,Pacchetto di risorse che migliorerà le trame del mod Waystones.
+,9D4BBjDX,855573,Questo pacchetto di risorse ti consente di avere minerali 3D e luminosi.
+,WQ8xE11Z,690393,Modifica RS Monuments in stile Better Ocean Monument
+,7FPKQLzr,871465,minerali luminosi e animati che brillano di notte e anche nell'oscurità e le versioni vanno dalla 1.16 alla più recente
+,Srw5RQ6k,513425,Il pacchetto di texture per le persone che odiano il pacchetto di texture.
+,rpaqVyiI,1028445,Modelli Ashen Custom Mob compatibili con Fresh Animations di Fresh__LX.
+,eddq8rrf,683123,Introduce nuove razze di gatti aggiornando quelle esistenti per renderle più realistiche (supporto Optifine/Fabric)
+,TghJ0CEU,957898,Rivedi le animazioni del tuo giocatore Minecraft e portale in vita!
+,FXw3rwS0,836124,Menu Smorza/Riduci/Riduci Fare clic su Suono
+,6seZEdkp,846549,GUI Minecraft reinventata | Tema leggero
+,ruIZ2s2r,522485,"Questo pacchetto cambia la saturazione della pioggia in modo che diventi un colore più tenue invece del forte blu predefinito, in questo modo è più simile alla pioggia che vedi nella vita reale. Perfetto per migliorare l'aspetto di alcuni shader."
+,LSmohupN,864112,Una versione fantasy medievale 16x di Minecraft.
+,BY2ksJHF,351975,Un pacchetto di pura pixel art 32x con un'atmosfera avventurosa.
+,lxdu8mT0,820784,Un pacchetto di texture che aggiunge texture della modalità Storia al mod Wither Storm di Cracker
+,xGCng9FL,776419,Crea l'archiviazione semplice di Tom in stile
+,RPrIU0O0,1068288,Ora i gatti saranno molto più attraenti! Ma non smetteranno di essere amichevoli con la vaniglia...
+,QSKCFxWX,893328,Completa la colonna sonora di Minecraft con la musica nostalgica e perduta di C418!
+,bY6ifSOi,538478,Questo pacchetto di texture fornisce finiture minerali o gemme per gli incantesimi dei libri. Sono fondamentalmente incantesimi visivi ma tematici.
+,itBxlKsu,858848,Ravviva l'aspetto di End Cities utilizzando il mod BetterEnd
+,8Xv7wkWd,844259,Una fortezza nella giungla parzialmente sepolta da esplorare con le torri sopra!
+,olO1TaXd,785390,Texture realistiche con colori vaniglia realizzati su misura per gli shader
+,XFnaXwdB,759452,Un carattere RPG basato sulla tecnologia Sharp
 ,Kit8I4Pu,825997,
-,hJAzl1Bs,326818,
-,O7XvzQkN,1028450,
-,PFPUNiJp,426352,
-,GalExSh7,384081,
-,p7P0HjJw,878428,
-,73G2oXxA,893171,
-,ia2umfZR,399487,
-,ti4S0dP0,305952,
-,AdXxxPfs,758265,
-,oUSJyuav,656215,
-,5cWrW4FI,834273,
-,a84VJ7Y9,771370,
-,E8fGzGhh,616586,
-,TjOXlt9Y,885553,
-,beHlML1z,955645,
-,EkrInWCl,350660,
-,PsMUgCo5,622551,
-,uJ0YMl4f,547822,
-,7DqvgzpQ,836155,
-,CjZB9nf0,836909,
-,R2M9Yj9d,354421,
-,re5yGOyz,679166,
-,uPCMwj7H,928023,
-,6ZymelzH,993307,
-,H0lxoIBE,904898,
-,uvpymuxq,380969,
-,iunZDj0l,869986,
-,eN2UAbCS,355140,
-,pMLZzzF5,858433,
-,lUrFvZH1,470652,
-,ZVTx4h1P,554341,
-,cwUMcX8W,687374,
-,6NpNU321,626693,
-,7vT7Bwz9,837728,
-,ctsYF3nI,972258,
-,DasdQ0y9,465262,
-,9M4nfwjl,637986,
-,hFoOkEdk,509339,
-,quMLCyp9,886331,
-,Dp3twuO6,977843,
-,FsygnwFm,422825,
-,Grn2JrYW,554344,
-,PXOlmnke,821245,
-,TM94CBvz,990393,
-,wKu40yBb,876714,
-,ZemCyvLM,959646,
-,wmXxr9ku,859798,
-,BFzJ6aQL,384081,
-,lP7OH3rE,859808,
-,NlV6RQjs,335761,
-,ItHr72Fy,572892,
-,nXngdyOv,554338,
-,CdRC4fyI,628469,
-,nELgl6gi,948934,
-,eshAdv4B,643669,
-,9aE6Ib8a,943817,
-,hl0bs6jf,821708,
-,sPT9u2eL,665218,
-,ZpBKASR2,478165,
-,6DwvxSMP,585361,
-,UiaFErsS,872654,
-,yiTthr0O,918450,
-,d1nRD7RG,342663,
-,JEZ93XXG,551139,
-,jjGcjeIR,886426,
-,wFLeBRkG,503839,
-,Bw7Oyi0i,1096464,
-,slufHzC2,990406,
-,Keq5OmV7,858850,
-,kWgq7eAt,391858,
-,50Rh3CqF,657574,
-,meCkzj8O,851479,
-,Lle48EBp,393001,
-,8zPEQCkL,229122,
-,d3JOyUGH,878413,
-,ZrnmXWf6,896735,
-,3gQXrsPx,554485,
-,6PJbKvJH,834282,
-,7YjclEGc,831385,
-,e2fAZfFz,1016013,
-,ZMcqgmIV,663050,
-,tqtqwUe3,694918,
-,qbxgGjQ6,737167,
-,NzaimZYw,888328,
-,sDzgzRzB,554354,
+,hJAzl1Bs,326818,Fantasia epica medievale
+,O7XvzQkN,1028450,Aggiunge il supporto ad Ashen 16x per una varietà di mod della community. [DEPRECATO]
+,PFPUNiJp,426352,Il pacchetto di risorse a tema nevoso e invernale!
+,GalExSh7,384081,Golden Days Alpha riporta in auge l'iconico colore del fogliame dell'erba Alpha e altro ancora! Usa questo pacchetto sopra Golden Days Base per rivivere l'esperienza Alpha in Modern Minecraft! Richiede l'abilitazione del pacchetto di risorse Programmer Art integrato e di Golden Days Base.
+,p7P0HjJw,878428,Pacchetto dati di compatibilità tra il villaggio revisionato di ChoiceTheorem e il mod Savage e Ravage
+,73G2oXxA,893171,"questo è un pacchetto PvP, tutte le versioni sono 1.16-ultima, tutti gli amror sono cambiati e gli oggetti netherite, diamante, ferro, oro, catena, legno, pietra"
+,ia2umfZR,399487,[ 1.7 - 1.19 ] Un vero vetro chiarissimo !
+,ti4S0dP0,305952,"Questo è un pacchetto di texture pixel di Minecraft creato da Jakob.zero, caratterizzato dall'utilizzo di motivi a blocchi di varie dimensioni come base per le sue texture pixel, evidenziando il fascino unico del mondo a blocchi."
+,AdXxxPfs,758265,Texture pixelate per EnhancedVisuals. Sembra più vaniglia.
+,oUSJyuav,656215,Aggiorna gli animali della fattoria per renderli più realistici
+,5cWrW4FI,834273,Pacchetto dati di compatibilità per Croptopia mod e CTOV
+,a84VJ7Y9,771370,Un semplice pacchetto di risorse per rendere arcobaleno la tua barra XP.
+,E8fGzGhh,616586,"Un nuovo pacchetto di risorse pbr/pom che ti fornirà maggiori dettagli, preservando l'essenza del tuo gioco e creando la sensazione della tua pixelizzazione preferita."
+,TjOXlt9Y,885553,Texture connesse predefinite con Fusion
+,beHlML1z,955645,Un mirino focalizzato sul PVP che trasforma il mirino vanilla in uno PvP
+,EkrInWCl,350660,"Schermata di caricamento scura, GUI ed elementi per rendere le cose più facili per gli occhi!"
+,PsMUgCo5,622551,"Lo sky pack più grande, versatile e ricco di funzionalità che tu abbia mai trovato."
+,uJ0YMl4f,547822,Cambia RS Strongholds in stile Better Stronghold
+,7DqvgzpQ,836155,Un pacchetto di risorse in stile vaniglia che mira a rendere il gioco più 3D senza uccidere il tradizionale stile pixelato di Minecraft.
+,CjZB9nf0,836909,Aggiungi il supporto agli elementi dell'evento in OR
+,R2M9Yj9d,354421,Pacchetti di risorse in stile invernale/natalizio per Vanilla Additions.
+,re5yGOyz,679166,luna.
+,uPCMwj7H,928023,"Usa le colture Cobblemon (albicocche, bacche, radici, erbe, ecc.) con i vasi botanici"
+,6ZymelzH,993307,"Una rivisitazione della mod, The Aether. Adattato e realizzato per funzionare insieme al pacchetto di risorse Excalibur da Maffhew."
+,H0lxoIBE,904898,Aggiungi Gazebo ai Villaggi delle Strutture Riadattate
+,uvpymuxq,380969,Migliora l'aspetto delle foglie con elevata compatibilità e prestazioni mod!
+,iunZDj0l,869986,Pacchetto dati di compatibilità per beautify mod e CTOV
+,eN2UAbCS,355140,"Una variante del pacchetto di risorse 32x Fedele di Vattic. Mira a rimanere vicino al suo stile originale, con alcune modifiche."
+,pMLZzzF5,858433,"Ciao ragazzi, ci incontriamo di nuovo questa volta, questo pacchetto di risorse vi aiuta ad avere una visione migliore e più chiara in Minecraft."
+,lUrFvZH1,470652,"Un fantastico pacchetto di texture PvP da 32x, Celesta ti immerge in un mondo di esperienza PvP senza precedenti che ti porta sul campo di battaglia con pura innovazione!"
+,ZVTx4h1P,554341,Utilizza il Mod Grotte e Scogliere per migliorare RS
+,cwUMcX8W,687374,Obiettivo di lasciare tutta la GUI oscura sia Minecraft base che mod
+,6NpNU321,626693,Fa spawnare le case delle Periferiche Avanzate nei villaggi RS
+,7vT7Bwz9,837728,Aggiungi una gigantesca fortezza nella giungla al mondo basata sulla mod Better Nether Fortress di Yung!
+,ctsYF3nI,972258,Migliora l'aspetto dei noiosi e insipidi lupi di Minecraft!
+,DasdQ0y9,465262,Rende l'uovo di drago dettagliato e animato.
+,9M4nfwjl,637986,Il primo vero pacchetto di guide è tornato
+,hFoOkEdk,509339,Cambia i letti per renderli più eleganti e carini!
+,quMLCyp9,886331,"Abbiamo creato un pacchetto risorse predefinito, con alcune immagini del gioco, ma è anche facilmente personalizzabile semplicemente cambiando le immagini."
+,Dp3twuO6,977843,Modelli alternativi di armi 3D per celle minerarie
+,FsygnwFm,422825,Utilizza bordi luminosi per rendere più facile individuare i minerali
+,Grn2JrYW,554344,Fa spawnare le case di IE nei villaggi RS
+,PXOlmnke,821245,Ora puoi portare gli abitanti del villaggio al guinzaglio!
+,TM94CBvz,990393,Migliora l'aspetto dei noiosi e insipidi gattopardi di Minecraft!
+,wKu40yBb,876714,Fuoco meno invasivo
+,ZemCyvLM,959646,Un pacchetto di risorse moderno per GregTech
+,wmXxr9ku,859798,Un mirino migliore e moderno che cambia il mirino vaniglia
+,BFzJ6aQL,384081,"Golden Days è un pacchetto di risorse di Minecraft pensato per riportare vecchie trame, luci, nomi e suoni dalle versioni precedenti di Minecraft, come la Beta. Richiede l'abilitazione del pacchetto di risorse Programmer Art integrato."
+,lP7OH3rE,859808,Un mirino basato su cecchino e tiratore che cambia il mirino vaniglia
+,NlV6RQjs,335761,Pacchetto texture anime
+,ItHr72Fy,572892,"Prova Fullbright UB in sodio, optifine e vaniglia"
+,nXngdyOv,554338,Cambia le capanne delle streghe RS nello stile di Hexerei
+,CdRC4fyI,628469,Componente aggiuntivo di compatibilità per mod Farmer's Delight e CTOV
+,nELgl6gi,948934,Ripristina il testo della lingua DarkRPG nella lingua vanilla
+,eshAdv4B,643669,Pacchetto GUI personalizzato Pokemon
+,9aE6Ib8a,943817,Riduce l'ostruzione dovuta a pioggia e neve
+,hl0bs6jf,821708,Aggiungi le torri del mago ai villaggi delle strutture riconvertite
+,sPT9u2eL,665218,"Aggiunge variazioni di tono della pelle, colore degli occhi e colore delle sopracciglia agli abitanti del villaggio."
+,ZpBKASR2,478165,Un piccolo CIT che attribuisce texture personalizzate ai libri incantati per essere più identificabili.
+,6DwvxSMP,585361,Vedi Salute del giocatore e del mob!
+,UiaFErsS,872654,Pacchetto dati di compatibilità tra il villaggio revisionato di ChoiceTheorem e il mod VillagersPlus
+,yiTthr0O,918450,Un pacchetto di risorse che rende Excalibur compatibile con nuove animazioni e appena modificati!
+,d1nRD7RG,342663,Una patch per Programmer Art/texture classica
+,JEZ93XXG,551139,Look cartoon e pulito alla vaniglia in 8x8!
+,jjGcjeIR,886426,I retroscena di Minecraft.
+,wFLeBRkG,503839,"Da utilizzare con il mod Placche di avanzamento, conferisce loro l'aspetto di pietra decorata."
+,Bw7Oyi0i,1096464,Un piccolo pacchetto 16x che aggiunge una rudimentale compatibilità tra Ashen 16x e Regions Unexplored
+,slufHzC2,990406,"Questo è il pacchetto di risorse EMF Player Animation. Fornisce animazioni fantasiose all'entità del giocatore. Compatibile con le animazioni di altri mod. Come le emote di Quark, le tecniche Parcool e le animazioni Not Enough."
+,Keq5OmV7,858850,Ravviva l'aspetto di End Cities in un modo amichevole alla vaniglia
+,kWgq7eAt,391858,L'ombra che meritiamo!
+,50Rh3CqF,657574,Texture uniche per ogni libro incantato con tantissime mod supportate!
+,meCkzj8O,851479,Bellissimo pacchetto di risorse che aggiunge shader al panorama 1.18. | Tutte le versioni supportate
+,Lle48EBp,393001,Aggiunge un contorno a ciascun minerale. (Versione fedele x32)
+,8zPEQCkL,229122,Migliaia di possibilità in un blocco rosa!
+,d3JOyUGH,878413,Datapack di compatibilità tra CTOV e BYG mod
+,ZrnmXWf6,896735,Aggiunge la compatibilità con le nuove animazioni al mod Altre varianti mob.
+,3gQXrsPx,554485,Ottieni musical in RS Villages con Etched on!
+,6PJbKvJH,834282,Componente aggiuntivo di compatibilità per la mod Chef's Delight e CTOV
+,7YjclEGc,831385,"Le entità e gli oggetti supportati come torce, lanterne o attrezzi incantati emettono luce! Lato server!"
+,e2fAZfFz,1016013,"Dimentica l'aspetto noioso dei forzieri alla vaniglia, ora avrai texture più realistiche!"
+,ZMcqgmIV,663050,Controlla la salute di qualsiasi mob...
+,tqtqwUe3,694918,Aggiungi le case raccoglitrici di BYG a RS Villages
+,qbxgGjQ6,737167,Un carattere da gioco di ruolo moderno e fluido che è facile da leggere
+,NzaimZYw,888328,"Se ti piacciono gli oceani, questo pacchetto di risorse complementare alla mod Loading Backgrounds è l'ideale per te, poiché cambia lo sfondo di caricamento dei giochi e lo sostituisce con bellissime immagini dell'oceano."
+,sDzgzRzB,554354,Trasforma gli avamposti RS nello stile di Savage e Ravage
 ,50akz7zH,906447,
-,OyWCbj0l,564189,
-,LJazX7OI,947578,
-,6udpuGCH,639779,
-,6GgEjSHS,322713,
-,kS4FsCxd,859499,
-,a5ESRz6Q,825234,
-,IjeNkkG5,858484,
-,ZbZNRA1g,882133,
+,OyWCbj0l,564189,Piccole spade e strumenti per il PVP (include anche il mirino per il PVP!)
+,LJazX7OI,947578,Estensione creata dai fan per i libri incantati di Xali
+,6udpuGCH,639779,Texture uniche per libri incantati!
+,6GgEjSHS,322713,Aggiunge un lampeggiamento casuale e inquietante ai blocchi del portale finale e agli occhi dell'Ender
+,kS4FsCxd,859499,trasforma i dischi musicali in piccole cassette
+,a5ESRz6Q,825234,Aggiunge nuove case e postazioni di lavoro ai villaggi RS!
+,IjeNkkG5,858484,Nuovi suoni per pioggia e tuoni
+,ZbZNRA1g,882133,I boss di Minecraft con una versione rinnovata!
 ,qaTINtKD,909754,
-,BORRKwOq,870000,
-,ivApM40Z,554363,
-,S1rcrDD7,442365,
-,UsixlLlt,385666,
-,VYltvPuN,548717,
-,mWmuC2TQ,326778,
-,ARf3yR3v,1096521,
-,IUJGdLaw,627173,
-,BcDJfnX2,504003,
-,u5lozjSP,977313,
-,oYrEfh82,849740,
-,8tVJRgvq,351202,
-,GOMwBq8d,926608,
-,ZM5PH9W6,412189,
-,yopVn4E8,580181,
-,tEzYpIwc,807817,
-,gfr4403r,408801,
-,5QsxmK1S,813415,
-,VDTtLGSV,969926,
-,890hHez9,834277,
-,asD9taD4,1006193,
-,bsBedndu,857188,
-,6lrP7ALa,592525,
-,vZ8CfI8h,925115,
-,5gU0lpwH,928901,
-,OEr1cDQd,554351,
-,osPoiuKP,413810,
-,e67KFc9t,322168,
-,KwbFimmq,344940,
-,d0w6GHbr,794499,
-,5Wz8MWHt,811234,
-,dS7SM6Rb,537217,
-,wYGa3J0a,454245,
-,UGEVQ6t9,884709,
-,CUfOpYVR,571281,
-,RvfAlf4Z,548744,
+,BORRKwOq,870000,Pacchetto dati di compatibilità tra il villaggio revisionato di ChoiceTheorem e il mod Domestication Inovation
+,ivApM40Z,554363,Fare in modo che le strutture RS abbiano blocchi ambientali
+,S1rcrDD7,442365,Collega tonnellate di texture vanigliate!
+,UsixlLlt,385666,Nuovo design per il mirino di Minecraft
+,VYltvPuN,548717,Mostra quali oggetti vengono rilasciati in blocchi senza Silk Touch. Funziona con qualsiasi pacchetto di risorse!
+,mWmuC2TQ,326778,Gioca alle nuove texture di Minecraft sulle vecchie versioni!
+,ARf3yR3v,1096521,Un piccolo pacchetto 16x che aggiunge compatibilità tra Ashen 16x e Visuality
+,IUJGdLaw,627173,Pacchetto di risorse per la revisione della GUI carina e floreale
+,BcDJfnX2,504003,Sostituzione della tradizionale trama del totem con un attraente design a tema axolotl.
+,u5lozjSP,977313,Vegetazione cubica
+,oYrEfh82,849740,"Rende i minerali in Minecraft luminosi e più facili da vedere al buio Luminoso, Visibile, Emissivo, Contorno"
+,8tVJRgvq,351202,Una revisione invernale dell'esperienza predefinita!
+,GOMwBq8d,926608,"Questo pacchetto modifica la saturazione della pioggia nella modalità pioggia fisica, risultando in un colore più tenue e meno vibrante rispetto al blu intenso predefinito. Questa regolazione lo avvicina all'aspetto della pioggia nella vita reale."
+,ZM5PH9W6,412189,"Rende la GUI e l'HUD più elaborati: modalità oscura, configurabilità con Respackopts"
+,yopVn4E8,580181,Questo pacchetto di risorse aggiunge una versione leggermente migliorata del carattere Vanilla Minecraft (versione 32x)
+,tEzYpIwc,807817,Crea un'estetica mod sulla mod Eureka.
+,gfr4403r,408801,Un pacchetto di risorse che rende invisibili i frame degli elementi.
+,5QsxmK1S,813415,Rende le tonalità dell'acqua dipendenti dal bioma per un paesaggio più coeso.
+,VDTtLGSV,969926,"Questo pacchetto di risorse mira a migliorare l'aspetto dei libri incantati, ora ognuno sarà diverso!"
+,890hHez9,834277,Pacchetto dati di compatibilità per mod Bountiful e CTOV
+,asD9taD4,1006193,"Clarent preserva l'esperienza di Excalibur eseguendo il backport di funzionalità, correggendo bug e mantenendo la compatibilità tra le versioni di Minecraft. Mentre Excalibur avanza, Clarent preserva il passato."
+,bsBedndu,857188,"Fa brillare al buio le nuove finiture dell'armatura 1.20, Brillante, Visibile, Emissivo, Contorno, Finiture, 1.20"
+,6lrP7ALa,592525,"Texture vanilla semplificate rimuovendo il rumore cromatico, con supporto completo LabPBR."
+,vZ8CfI8h,925115,Un Datapack che aggiunge evoluzioni per Eevee per i tipi che non le hanno.
+,5gU0lpwH,928901,Texture simili alla vaniglia. Supporta il mod di animazione del mangiare ඞ
+,OEr1cDQd,554351,Genera apicoltori di api più ronzanti nei villaggi RS
+,osPoiuKP,413810,Questo pacchetto di texture fornisce finiture minerali o gemme per gli incantesimi degli strumenti. Sono fondamentalmente incantesimi visivi ma tematici.
+,e67KFc9t,322168,"Analizzando lo stile artistico predefinito e spingendolo ai suoi limiti più belli, Barely Default si basa rispettosamente sulla tradizione di Minecraft per offrirti un'esperienza coesa, pulita e coerente! Barely Default aggiunge mesi di nuovi dettagli da scoprire al tuo gioco"
+,KwbFimmq,344940,Un rinnovamento a tema Halloween dell'esperienza predefinita!
+,d0w6GHbr,794499,"Pacchetto risorse che cambia le icone della barra rapida, dei cuori e dell'armatura"
+,5Wz8MWHt,811234,Un pacchetto di risorse Minecraft vanigliato con una visione artistica migliorata attraverso l'uso di modelli e trame personalizzati.
+,dS7SM6Rb,537217,STONEBORN è una revisione di Gear rustica e semplice ispirata ai media fantasy.
+,wYGa3J0a,454245,Aggiunge varianti per funghi marroni e rossi.
+,UGEVQ6t9,884709,"La mia opinione sull'agricoltura più bella, compatibile con le mod"
+,CUfOpYVR,571281,Aggiunta di taglie ai villaggi RS!
+,RvfAlf4Z,548744,Un pacchetto di risorse creato per migliorare la tua esperienza con Redstone
 ,DAphTo2f,909676,
-,yvtFvpUE,895273,
-,ab1yZ2md,670120,
-,CTAstxQN,376961,
-,gksxFwJ1,946842,
-,bDPrulz9,636912,
-,9SBmGqnV,905517,
-,70yluNSI,711916,
-,CFeoJnHX,682954,
-,SoYbSOGW,666290,
-,MhBq4iya,1017176,
-,N7pdPOrX,864063,
-,L16BPBvl,904988,
-,GVW3MpmB,353232,
+,yvtFvpUE,895273,Fa dondolare (e rotolare!) le barche nell'acqua
+,ab1yZ2md,670120,Aggiunge varianti dipendenti dal bioma agli scheletri. Anche i Randagi e gli Scheletri Wither ottengono altre varianti
+,CTAstxQN,376961,Un pacchetto di risorse che aggiunge indicatori visivi agli oggetti incantati
+,gksxFwJ1,946842,Un carattere RPG a tema retrò
+,bDPrulz9,636912,"Oltre 50 mod supportate, carattere VT Smooth, |  MC - 1.18 - 1.21.3"
+,9SBmGqnV,905517,Aggiunge semplici blocchi 3D al gioco.
+,70yluNSI,711916,Componente aggiuntivo di compatibilità per mod Waystone e CTOV
+,CFeoJnHX,682954,Un pacchetto di risorse PBR minimo per la mod Crea.
+,SoYbSOGW,666290,Pacchetto GUI personalizzato Rent-A-Girlfriend
+,MhBq4iya,1017176,"Nuovi modelli e animazioni, mostri mutaforma, smembramento e altro ancora!"
+,N7pdPOrX,864063,"SMART BOOST è un pacchetto di texture minimalista, ispirato alla grafica del trailer di Minecraft. grafica molto minimale e fluida con un aspetto accattivante e bello. SMART BOOST è un pacchetto di texture da 16 pixel. versione dalla 1.16 all'ultima"
+,L16BPBvl,904988,Aggiunge i Santuari del Paladino ai villaggi RS!
+,GVW3MpmB,353232,Un rinnovamento a tema natalizio dell'esperienza predefinita!
 ,FmYJLZx3,286633,
-,Gm2RS5fW,943350,
-,ENCwFpBk,845819,
-,fyGliXG0,648065,
+,Gm2RS5fW,943350,Sostituisce i suoni di Epic Fight con i suoni di Sekiro.
+,ENCwFpBk,845819,Aggiunge le icone delle entità dei Pokémon trovati nel Mod Cobblemon a JourneyMap in stile Pixel o Shuffle!
+,fyGliXG0,648065,Pacchetto dati di compatibilità per mod più abitanti del villaggio e CTOV
 ,dtUxfCNZ,904131,
-,DxTxvV0E,949260,
-,iV0hpqLt,704940,
-,irAi0fTI,497571,
-,BkTdFBUU,813185,
+,DxTxvV0E,949260,Rende il vetro invisibile e il vetro colorato trasparente. Niente più confini fastidiosi!
+,iV0hpqLt,704940,Aggiunge ricette del taglialegna per BetterEnd
+,irAi0fTI,497571,Forzieri riaperti!
+,BkTdFBUU,813185,Uno shader pack dai colori pastello estetico e performante con molteplici preimpostazioni di colore.
 ,Q8Pek4aC,827450,
-,6vhHOIKw,861241,
-,tGPo774G,779808,
-,OrWwrISO,366938,
-,DWUyH6Mk,1096470,
-,BULmW8dH,697994,
-,Rspf9Ia2,492872,
-,Y7dBqGlW,663524,
-,MnivJnH2,1096459,
-,4YkvO5Rp,682643,
-,B8XiXauo,897045,
+,6vhHOIKw,861241,fa sì che i nomi degli incantesimi abbiano icone e colori per libri e oggetti incantati e incantesimi colorati
+,tGPo774G,779808,Un carattere nitido e chiaro
+,OrWwrISO,366938,Rimuove Incanta Luccichio su tutti gli oggetti
+,DWUyH6Mk,1096470,Un piccolo pacchetto 16x che aggiunge compatibilità tra Ashen 16x e Appleskin
+,BULmW8dH,697994,Drown's Tool Tweaks è un pacchetto di risorse progettato per rendere gli strumenti vanilla e modificati più coerenti e per aggiungere variazione.
+,Rspf9Ia2,492872,Fornisce una guida alla preparazione della birra all'interno del gioco nell'interfaccia utente 'Brewing Stand'.
+,Y7dBqGlW,663524,"Texture stilizzate e procedurali create da zero, con supporto completo LabPBR."
+,MnivJnH2,1096459,Un piccolo pacchetto da 16x che aggiunge una rudimentale compatibilità tra Ashen 16x e Advanced Netherite
+,4YkvO5Rp,682643,Un aspetto fresco ma familiare di grafica 16x16 pixel per Minecraft
+,B8XiXauo,897045,Datapack di compatibilità tra CTOV e il mod Iron's Spells 'n Spellbooks
 ,a79auWZr,353554,
-,wH6e4Ark,878091,
-,jbhXFk8s,513233,
-,LQaHxbyh,994247,
+,wH6e4Ark,878091,Pacchetto di risorse musicali di Ender Dragon Battle utilizzato nel modpack di Ender's Journey
+,jbhXFk8s,513233,"Pacchetto Minecraft realistico 64x con PBR, POM e modelli personalizzati con oltre 3 milioni di download su tutte le piattaforme"
+,LQaHxbyh,994247,"Una riprogettazione completa dell'interfaccia, dei pulsanti, degli slot, degli indicatori e molto altro di Sophisticated Backpacks!"
 ,uBgJtPlZ,903050,
-,ADTDsWVN,842285,
+,ADTDsWVN,842285,Sostituisce i noiosi messaggi di morte di Minecraft con divertenti e unici!
 ,rOWBH37D,909772,
-,oOmzVcny,379555,
-,2CHnCFZX,298082,
-,eJJZdOOj,489807,
-,6w0Ygc8D,592214,
-,5bNHpilN,822053,
-,GQGN9FhO,1028439,
-,xdLxq20I,951359,
-,AO9YGaRF,297434,
-,Jqgb3e3H,1006123,
-,Uigm3P2d,592232,
-,GRUV6SMM,949239,
-,Uw76oOCJ,434605,
-,ti9KkMHm,551206,
-,EYdutVcx,711031,
-,hIdXd06Y,695262,
-,prik3cIi,883457,
-,vBH38M7b,637018,
+,oOmzVcny,379555,Texture futura vaniglia per Minecraft 1.12.2
+,2CHnCFZX,298082,"Il carattere Material di Android, ora su Minecraft in grassetto."
+,eJJZdOOj,489807,Questo è un backport di Lum di paulevs
+,6w0Ygc8D,592214,Blocchi di costruzione Minecraft x32 e variazione della flora + modelli 3D (x16 compat) (Faithful opzionale)
+,5bNHpilN,822053,Questo pacchetto di risorse ti consente di scegliere tra una varietà di bagliori di incantesimi con colori diversi per i tuoi oggetti incantati. Funziona con Vanilla Minecraft.
+,GQGN9FhO,1028439,Modelli di mob personalizzati per Ashen 16x.
+,xdLxq20I,951359,Un carattere gotico medievale basato su Dark Souls
+,AO9YGaRF,297434,Un carattere ampio e con grazie presente in alcune distribuzioni Linux.
+,Jqgb3e3H,1006123,Risolve i problemi di texture con Autoslabs e molti altri mod
+,Uigm3P2d,592232,"Retexture degli elementi del modello banner, compatibili con le mod"
+,GRUV6SMM,949239,Estensione realizzata dai fan alle pozioni di xali
+,Uw76oOCJ,434605,"Un pacchetto GUI per creare una barra XP RGB animata, una hotbar e schermate di inventario! È richiesto OptiFine o Animatica (tessuto)."
+,ti9KkMHm,551206,"Dona fiori, trifogli e rocce vanigliati a Erba, Podzol, Mycelium, Crimson Nylium e Warped Nylium!"
+,EYdutVcx,711031,Cambia la texture della mappa e della mappa piena per assomigliare di più a ciò che hai effettivamente in mano.
+,hIdXd06Y,695262,Un remake nitido e pulito del carattere mojangles predefinito per tutte le risoluzioni.
+,prik3cIi,883457,Datapack di compatibilità tra CTOV e Paladins and Priests mod
+,vBH38M7b,637018,"Parallax PBR è un pacchetto di texture realistiche che migliora Minecraft con texture dettagliate e immagini coinvolgenti, portando un tocco di realtà al tuo mondo a blocchi."
 ,kNewBYCK,517254,
-,ivUZsvzp,782814,
-,BB5Kj4qg,903888,
-,8fUbD0Qy,416323,
-,Mddj0vpG,1028456,
-,S6XROiqp,676748,
-,h1XaRPDH,992235,
-,8olVtpyI,698096,
-,td2vmZqO,250080,
+,ivUZsvzp,782814,"Questo piccolo pacchetto di risorse sostituisce le particelle di fiamma, fiamma dell'anima e fiamma di rame con versioni animate."
+,BB5Kj4qg,903888,Pacchetto CEM che rende il tuo tridente più bello! Edizione in cristallo.
+,8fUbD0Qy,416323,"Luna HD Resource Pack (1.21.3, 1.20.6) si ispira alla bellezza della luna stessa. Il pacchetto fornisce alcune delle texture più belle incollate su modelli 3D realizzati a mano dai migliori artisti della community."
+,Mddj0vpG,1028456,Rimuove le foglie cespugliose da Ashen 16x.
+,S6XROiqp,676748,"Questo è un pacchetto di materiali ausiliari in pietra rossa che aiuta a visualizzare le informazioni sulla pietra rossa utilizzate senza modificare lo stile originale这是一个红石辅助材质包,在不改变原版风格Per favore, non esitare a contattarci."
+,h1XaRPDH,992235,"Utilizza gli shader core del pacchetto risorse Vanilla per inclinare la pioggia, conferendole un aspetto più dinamico. Non sono necessarie modifiche!"
+,8olVtpyI,698096,GUI Minecraft reinventata | Tema oscuro
+,td2vmZqO,250080,Pacchetto di risorse da utilizzare con la mod Conquest Reforged per un'esperienza migliore e completa.
 ,LSTBJenG,998152,
-,shhv3Jy5,1104239,
-,R6NEzAwj,385587,
-,HuL3Q7xv,1080571,
-,9pR04wDX,1019617,
-,p6DhaYT0,979103,
-,EpQFjzrQ,678384,
-,X4yzdg2X,1061743,
-,UP2ZKKkg,1038055,
-,LMIZZNxZ,534748,
-,HJR6V0I2,811791,
-,WX4iF5Cj,467280,
-,zYasBjYU,905289,
-,EPsIYDj1,322360,
-,hwexxTUf,898373,
-,u4nhiAdP,961754,
-,UQCJikYy,500044,
-,Wgc7LNqS,233263,
-,kYxnqmnH,971821,
-,IJRcfnAh,901630,
-,uYE6VsYf,1014149,
-,UaS8ROxa,602290,
-,jKa9Ievs,861245,
-,10ZKs5Zh,848261,
-,ohjic8VB,862925,
-,NbmssBLT,825072,
-,pUZXW8CZ,870866,
-,1Ja8Sg6j,629172,
-,IE80M8ZB,1040392,
-,u69nu00u,827093,
-,1jZGHJ05,1052640,
-,ZSAWWDEn,1091267,
-,sN83aAhx,1052822,
-,PGGrfcvL,618339,
-,RfuHyyIz,876698,
-,ti9eZ3CP,627908,
-,1eQI3hb5,403272,
-,LukwUauE,1064711,
-,upxmhLsL,884697,
-,zUfkXkv1,892146,
-,3sV1gvyJ,1087342,
-,2OXong6G,886791,
-,UdM7EYgj,915945,
-,eIP3d9ve,1127159,
-,DElGZnv9,990553,
-,W9BuhONg,687721,
-,d2srP5t3,921255,
-,8cIUYFmo,746479,
-,Go0Wa8T9,1064227,
-,22ryUPeh,861287,
-,gfiYlQU0,860898,
-,OaWx51mi,1068292,
-,7Rq0ipFz,573998,
-,9E0mswEP,679026,
-,QTBR20BE,503047,
-,85Qf7nOT,974032,
-,J4cajZTT,850907,
-,wGj3AMfS,979783,
-,r0TLtRDs,1002854,
-,1ocOEl1h,1102018,
-,wJgNb2w8,871203,
-,L85p0yMA,905855,
-,Uupo7yGf,854122,
-,dEAKT8y9,345953,
-,78PcooxF,1089178,
-,zeox1uzK,1253055,
-,g4bSYbrU,1241234,
-,oUuaUFjT,1051529,
+,shhv3Jy5,1104239,Un piccolo pacchetto 16x che aggiunge compatibilità tra Ashen 16x e Eating Animation
+,R6NEzAwj,385587,"Trasformare la grafica di Minecraft con qualità, dettagli e prestazioni eccezionali."
+,HuL3Q7xv,1080571,"Il pacchetto di risorse è stato ristrutturato con glifi, tavolette e altri oggetti dell'Ars Nouveau, rendendoli più moderni."
+,9pR04wDX,1019617,Animazioni dei giocatori davvero decenti.
+,p6DhaYT0,979103,Aggiorna la tua esperienza di gioco Minecraft vaniglia con nuove trame!
+,EpQFjzrQ,678384,Uno shader pack stilizzato fantasy moderno con illuminazione colorata e grafica straordinaria
+,X4yzdg2X,1061743,Rendere i tuoi computer ancora più greggy
+,UP2ZKKkg,1038055,Texture in modalità oscura per Applied Energistics 2
+,LMIZZNxZ,534748,Un pacchetto shader creato per trasmettere lo stile del pacchetto grafico Super Duper cancellato e di altri popolari titoli Minecraft.
+,HJR6V0I2,811791,I mob umanoidi ottengono nuove varianti attraverso oltre 85 teste di giocatori personalizzate o mob vanilla inutilizzati! Non è necessario alcun pacchetto di risorse!
+,WX4iF5Cj,467280,Uno shaderpack molto leggero che è ancora sofisticato a modo suo.
+,zYasBjYU,905289,Trasforma la barra della salute e alcune icone degli effetti in ANIME mostruose di Undertale
+,EPsIYDj1,322360,Uno shaderpack che conferisce a Minecraft una revisione visiva moderna pur rimanendo fedele al suo aspetto originale.
+,hwexxTUf,898373,Diversifica i suoni delle caverne già esistenti aggiungendo ancora più suoni delle caverne
+,u4nhiAdP,961754,Questo pacchetto mira a portare il fascino di Fresh Animations nel mondo modificato.
+,UQCJikYy,500044,Le api riposano!
+,Wgc7LNqS,233263,Un pacchetto di risorse sviluppato da molto tempo per reinventare gli effetti sonori e le trame della pioggia di Minecraft.
+,kYxnqmnH,971821,Aggiunge la megaevoluzione a Cobblemon!
+,IJRcfnAh,901630,Componente aggiuntivo Cobblemon Unown Così tante lettere.
+,uYE6VsYf,1014149,Fai sembrare il tuo giocatore come nei trailer! Giocatore animato dinamico ispirato al pacchetto di risorse Fresh Animations.
+,UaS8ROxa,602290,Estremamente leggero con ombre e riflessi
+,jKa9Ievs,861245,Texture di modelli di blocchi e oggetti 3D per rotaie in Minecraft
+,10ZKs5Zh,848261,Soartex Grove è un sostituto grafico 64x ad alta definizione per Minecraft
+,ohjic8VB,862925,Nuove placche di avanzamento per la mod Cobblemon!
+,NbmssBLT,825072,Rendi le nuove animazioni compatibili con Whimscape!
+,pUZXW8CZ,870866,Mob classici con una versione aggiornata!
+,1Ja8Sg6j,629172,Realizza tutti i tipi di vetro senza bordi!
+,IE80M8ZB,1040392,Minecraft in modo scolpito e simile all'argilla! 128x
+,u69nu00u,827093,"[Porta Java] Questo pacchetto trasforma gli abitanti dei villaggi in giocatori umani con molte diversità e varianti. Supporta anche Fresh Animations, istruzioni nella descrizione"
+,1jZGHJ05,1052640,Abbassa il fuoco in prima persona per migliorare la visibilità!
+,ZSAWWDEn,1091267,Trasforma l'interfaccia utente Faithful 64x in modalità oscura!
+,sN83aAhx,1052822,"Un modello 3D sostitutivo per la canna che cerca di non allontanarsi dall'originale, aggiungendovi dettagli"
+,PGGrfcvL,618339,Migliora i modelli di lanterne e catene con un aspetto 3D migliorato per un'esperienza più coinvolgente.
+,RfuHyyIz,876698,Un pacchetto di texture per rendere la barra del boss più speciale
+,ti9eZ3CP,627908,Cambia e migliora il modello delle scale rendendole 3D!
+,1eQI3hb5,403272,Rimuove l'effetto vignetta che scurisce gli angoli dello schermo. (Include la tinta del bordo del mondo rosso!)
+,LukwUauE,1064711,"Better 3D Beds è un pacchetto di texture per Minecraft che migliora significativamente l'aspetto dei letti nel gioco, rendendoli più realistici e dettagliati con nuovi modelli 3D. Questa texture sostituisce i vecchi modelli di letto con versioni più belle e coinvolgenti."
+,upxmhLsL,884697,Un pacchetto che rinnova gli Zombi e aggiunge più varianti!
+,zUfkXkv1,892146,Regala ombrelli agli abitanti del villaggio!
+,3sV1gvyJ,1087342,"Le interfacce immersive di Shrimp sono un rinnovamento grafico completo della GUI di Minecraft, apporta varietà e fascino alle scatole precedentemente grigie."
+,2OXong6G,886791,Il pacchetto Glowing Trim Elytra trasforma le elitre in elitre con finiture luminose in 16 colori e 18 design di finiture. questo pacchetto funziona semplicemente rinominando le elitre e rendendole luminose versione supportata-1.16-ultima
+,UdM7EYgj,915945,Minerali luminosi
+,eIP3d9ve,1127159,Cambia l'aspetto dei gatti in quello di adorabili ragazze gatto.
+,DElGZnv9,990553,Aggiunge texture di minerali emissivi al pacchetto risorse Stay True
+,W9BuhONg,687721,Il sole è rotondo.
+,d2srP5t3,921255,Un pacchetto che rinnova i Creepers e aggiunge più varianti!
+,8cIUYFmo,746479,Ferma il garrese che vibra
+,Go0Wa8T9,1064227,Interfaccia utente semitrasparente per un aspetto più moderno e minimalista di Minecraft
+,22ryUPeh,861287,"Fa sì che Cobblemon funzioni meglio con i biomi di neve, poiché non affondano più e non subiscono danni nella neve farinosa"
+,gfiYlQU0,860898,Texture e suoni della GUI ispirati a Cobblemon
+,OaWx51mi,1068292,Questo pacchetto trasforma la normale icona della barra della fame di carne in carote dorate. Fedele alla trama della carota dorata del gioco. Compatibile con AppleSkin.
+,7Rq0ipFz,573998,Rimuove il fastidioso logo dal pacchetto di risorse Icone
+,9E0mswEP,679026,Migliorare le texture di Biomes o' Plenty!
+,QTBR20BE,503047,Ricreazione del pacchetto 128x incluso di Minecraft RTX Bedrock
+,85Qf7nOT,974032,Texture modernizzate per il mod Cassetti portaoggetti
+,J4cajZTT,850907,Realistico ma ancora impegnato nelle texture vanigliate!
+,wGj3AMfS,979783,Icone dell'etere per la minimappa di Xaero
+,r0TLtRDs,1002854,"Rinnova la tua esperienza di trading di Minecraft con la nostra interfaccia ispirata al mercato: vivaci tende rosse, strutture rustiche in legno e fascino autentico!"
+,1ocOEl1h,1102018,Un pacchetto texture PvP 16x a tema verde
+,wJgNb2w8,871203,Mob ispirati ai giochi di ruolo!
+,L85p0yMA,905855,Un mod sostitutivo della GUI del contenitore che spera di abbinare il menu a ognuno dei colorati blocchi interattivi di Minecraft.
+,Uupo7yGf,854122,Texture di blocchi e oggetti 3D per scale in Minecraft
+,dEAKT8y9,345953,Uno shaderpack che cerca di rimanere il più semplice possibile aggiungendo comunque ombre dinamiche e preservando quanto più possibile il rendering vanilla.
+,78PcooxF,1089178,Un nuovo componente aggiuntivo per animazioni per cavalli migliori!
+,zeox1uzK,1253055,Non trovi strano il mirino? Questo pacchetto di risorse risolve questo problema migliorando gli attacchi con mirino!
+,g4bSYbrU,1241234,Ricrea il Sole e la Luna in 3D ed è compatibile con le mod che aggiungono funzionalità del cielo.
+,oUuaUFjT,1051529,"Questa texture rinnova tutte le spade di Minecraft rendendole più belle e moderne, facendole occupare meno spazio sullo schermo, in altre parole, questa è un'ottima texture da usare in PvP"
 ,A57yBY4O,914315,
-,vz2hVVZC,856606,
-,UoLAbzII,1238490,
-,k3qLOytc,616555,
-,xbzFxAxu,1000702,
-,CZrLuVQo,1052630,
-,N5b9zcOL,434088,
-,mEoXNmGB,966998,
-,MyKpZ3St,942914,
-,zecHkxw5,947014,
-,LSwvoIOi,1031329,
-,jgqB0JT9,1004371,
-,9wrMXul2,970498,
-,qznifDTe,380413,
-,QTqrHaYC,865903,
-,nvZcjWQN,1089090,
-,dOV2wnYX,891816,
-,iQRsGaVM,635356,
-,Gf5qKi6y,1153733,
-,ah15eUSk,821727,
-,uUTTKXJ8,1008488,
-,g6UiPfKR,905076,
-,eYOrj1fk,664393,
-,l9VrawNM,694653,
-,v56DDppn,1092434,
-,IZyRn6LS,897371,
-,dkLpFBWR,1057128,
-,D9KAZQwX,1082383,
-,lY5JwdOp,1348936,
-,K2Q9LnPH,939603,
-,EwJHG2NA,618200,
-,F0xSze0F,872063,
-,iDUHM8rt,1031790,
+,vz2hVVZC,856606,Un componente aggiuntivo che collega le Fresh Animations di FreshLX con il mio Barely Default. Questa è la migliore esperienza di Minecraft che puoi avere
+,UoLAbzII,1238490,Un pacchetto di risorse Minecraft che aggiunge modelli alimentari 3D e animazioni alimentari!
+,k3qLOytc,616555,Pacchetto texture carattere liscio (32x)
+,xbzFxAxu,1000702,Un pacchetto che rende Boss Rush di AL compatibile con Fresh Animations di Fresh_LX!
+,CZrLuVQo,1052630,Abbassa lo scudo per una vista visibile!
+,N5b9zcOL,434088,Lucida e ridisegna alcuni oggetti in Minecraft!
+,mEoXNmGB,966998,Traduzione spagnola non ufficiale per il mod Spell Power. Include tutti gli slang/variazioni.
+,MyKpZ3St,942914,Cambia il suono del clic predefinito in uno molto migliore e più soddisfacente.
+,zecHkxw5,947014,Conferisce a tutti i vetri e alle vetrate colorate un bordo in ferro scuro per uno stile rustico!
+,LSwvoIOi,1031329,Rende tutto luminoso proprio come la visione notturna
+,jgqB0JT9,1004371,Rende le mazze 3D in mano e 2D nell'inventario.
+,9wrMXul2,970498,Texture PBR lucenti per i tuoi macchinari!
+,qznifDTe,380413,Questo pacchetto di risorse aggiunge una lanterna e una torcia 3D alla tua mano!
+,QTqrHaYC,865903,Aggiunge una modalità oscura per Crea Mod Forgia/Tessuto
+,nvZcjWQN,1089090,"Una rivisitazione della mod, Farmer's Delight. Adattato e realizzato per funzionare insieme al pacchetto di risorse Excalibur da Maffhew."
+,dOV2wnYX,891816,"Texture di oggetti, blocchi e GUI in estensione 32x32 per Applied Energistics 2"
+,iQRsGaVM,635356,Nessuna sfocatura della zucca [beta 1.6.6 - 26.4.1]
+,Gf5qKi6y,1153733,"Interfaccia utente pulita, erba fitta e colore del cielo personalizzato."
+,ah15eUSk,821727,Solo un tipico pacchetto di risorse che a volte cerca di essere fedele allo stile originale del gioco
+,uUTTKXJ8,1008488,Un pacchetto texture PvP a tema viola
+,g6UiPfKR,905076,Aggiunge i mob mancanti e le icone dei mob modificati alle mappe di Xaero.
+,eYOrj1fk,664393,Raccolta di pacchetti di texture di FantasyPvP precedentemente nota come FantasyPvP_256
+,l9VrawNM,694653,Dai la fisica agli scheletri!
+,v56DDppn,1092434,Ottieni la tua scarica di dopamina e sostituisci i noiosi suoni dei colpi con l'iconico suono dell'hitmarker (hitmarker non incluso)
+,IZyRn6LS,897371,Nuova compatibilità delle animazioni con i mob aggiornata.
+,dkLpFBWR,1057128,"Risolto il problema nel pacchetto originale, in cui i livelli di incantesimo superiori al massimo non avevano texture"
+,D9KAZQwX,1082383,Ora le mucche sembreranno molto più realistiche!
+,lY5JwdOp,1348936,"Un pacchetto di risorse Vanilla friendly, che rende le fornaci di Minecraft più dettagliate, più fluide e effettivamente in 3D!"
+,K2Q9LnPH,939603,Aggiunge Pokemon gatto a Cobblemon. Richiede Cobblemon.
+,EwJHG2NA,618200,"Armature migliori, armature da cavaliere!"
+,F0xSze0F,872063,"Un pacchetto di risorse che trasforma l'iconica luna quadrata di Minecraft in un cerchio! Riesce a mantenere gli stessi colori e quasi la stessa consistenza della luna normale, proprio come Enhanced Sun! E include anche le fasi lunari!"
+,iDUHM8rt,1031790,Rende Programmer Art compatibile con Fresh Animations! (Con supporto del pacchetto di estensione!)
 ,NmEGeLB5,1093200,
-,Sb5mtr2w,1245351,
-,crMGMRni,1030930,
-,KTpX4dHT,966992,
-,Zxce2VFq,1014673,
-,pqCaRjYt,1008500,
-,2XNqF3Y2,1019297,
-,8d8M3Qoz,461745,
-,doORjuN5,455882,
+,Sb5mtr2w,1245351,Un pacchetto di risorse Minecraft che aggiunge modelli di secchi 3D!
+,crMGMRni,1030930,Aggiunge forzieri di andesite per creare velivoli immersivi
+,KTpX4dHT,966992,Traduzione spagnola non ufficiale per il mod Invocations. Include tutti gli slang/variazioni.
+,Zxce2VFq,1014673,Un componente aggiuntivo inesplorato delle regioni per le foglie folte di Xali
+,pqCaRjYt,1008500,Un pacchetto texture PvP a tema rosso
+,2XNqF3Y2,1019297,Un pacchetto di risorse per l'Energia Applicata ispirato allo stile visivo del mod Create.
+,8d8M3Qoz,461745,Rendi i tuoi mondi molto vivaci e molto più pieni!
+,doORjuN5,455882,Un pacchetto di texture PBR realistico per Minecraft Java Edition
 ,Aik1ReoK,1021263,
-,dJ0i9p1N,783566,
-,fbTZG6SB,1056380,
-,ja3KYkgc,1131006,
-,M7KG4X7U,506496,
-,j4jO6gCp,872745,
-,2DvwHvEq,714073,
-,xdyTyVL5,1254408,
-,zMki5qeL,963042,
-,ztqVVkhx,813439,
-,A32gwfe8,1264102,
-,H5zt4oZA,946429,
-,oC4pZTdw,803076,
-,ctcDyQTJ,988824,
-,gUPVFYEV,966855,
-,RVuHApuv,1379694,
-,ZddTMHhl,1241218,
-,UrO57mt2,739747,
-,VuMFO1Oz,1085053,
-,GFYCh249,1085471,
-,lewweaHO,1076084,
-,J0bGM0Lw,965614,
-,c7TYY6zY,1092506,
-,66pREOkb,966846,
-,CKt3TjWO,898415,
-,e2vOvRqb,391818,
-,9MIstW3S,377388,
-,fnWiZtPh,964706,
-,gpB2hGsz,846301,
-,wmps0BbU,1102010,
-,PvorqFZK,433396,
-,KLw2nTFF,974895,
-,vUbGnkNv,1000607,
-,Q1DELmr6,916842,
-,kNBBebkY,1080098,
-,UTpAK1X9,885626,
-,DaTwFRHK,389212,
-,aXfyrEe6,1137133,
+,dJ0i9p1N,783566,"Un componente aggiuntivo di compatibilità GUI modificato per Stoneborn, che aggiunge il supporto per oltre 250 mod."
+,fbTZG6SB,1056380,Questo pacchetto aggiunge pianeti 3D stilizzati alla mod Ad Astra!
+,ja3KYkgc,1131006,Un pacchetto di compatibilità Knight Quest per Epic Fight.
+,M7KG4X7U,506496,"Particelle aggiuntive, uniche e fisse su tutta la linea"
+,j4jO6gCp,872745,Fa brillare tutti gli oggetti incantati con l'arcobaleno
+,2DvwHvEq,714073,Il pacchetto texture Foglie bianche/Erba nella neve cambia i colori delle foglie e delle piante nei biomi della neve in sfumature di bianco.
+,xdyTyVL5,1254408,Risolti gli oggetti di Simply Swords e Mine Cells che non erano contrassegnati come pugnali in Better Combat
+,zMki5qeL,963042,Trasforma il set dell'armatura Deatchill in qualcosa ispirato ai Cavalieri della Morte.
+,ztqVVkhx,813439,"Aggiunge suoni realistici dell'impatto dell'arma, ecc. Componente aggiuntivo perfetto per la mod Better Combat"
+,A32gwfe8,1264102,Aggiunge un contorno a tutti gli strumenti incantabili.
+,H5zt4oZA,946429,Trasforma le volpi delle nevi in ​​un popolare Vtuber: Shirakami Fubuki. Che è molto carino...
+,oC4pZTdw,803076,Created Pretty Pipes è un Resource Pack che aggiorna le texture di questa incredibile mod realizzata da Ellpeck con le texture di un'altra incredibile mod di Simibubi.
+,ctcDyQTJ,988824,Vuoi che i blocchi si rompano senza particelle? Anche io
+,gUPVFYEV,966855,Traduzione spagnola non ufficiale per il mod Better Archaeology. Include tutti gli slang/variazioni.
+,RVuHApuv,1379694,Aggiorna le texture di TFC Ambiental.
+,ZddTMHhl,1241218,"Minerali luminosi in Minecraft vanilla che non richiedono alcuna modifica, nemmeno OptiFine o Continuity, e funzionano con il sodio!"
+,UrO57mt2,739747,Tema Farmer's Delight per le targhe di avanzamento.
+,VuMFO1Oz,1085053,Backport della 1.21.2 (24w33a) Torcia Redstone
+,GFYCh249,1085471,"Un datapack per Cobblemon che aggiunge Pokemon senza un modello ufficiale, ad alto standard :)"
+,lewweaHO,1076084,"Desideri GUI e HUD più coinvolgenti, più interessanti e più colorati? Allora questo pacchetto è per te!"
+,J0bGM0Lw,965614,Fa sì che i forzieri di Lootr abbiano lo stile artistico di Prominence.
+,c7TYY6zY,1092506,Vetro trasparente con continuità/ottifine
+,66pREOkb,966846,Traduzione spagnola non ufficiale per il mod Minecells. Include tutti gli slang/variazioni.
+,CKt3TjWO,898415,questo è un pacchetto PvP e anche un pacchetto di supporto per il pacchetto dati Chaos Trader e il pacchetto dati Chaos Apple. può essere utilizzato come semplice pacchetto PvP e come versione aggiuntiva del pacchetto texture dalla 1.16 all'ultima
+,e2vOvRqb,391818,Look cartoon e colorato in 8x8!
+,9MIstW3S,377388,Più piacevole alla vista!
+,fnWiZtPh,964706,"Aggiunge più varianti di zombie, compatibili con Fresh Animations"
+,gpB2hGsz,846301,Riporta la vecchia nebbia alfa!
+,wmps0BbU,1102010,Un pacchetto texture PvP 16x a tema viola
+,PvorqFZK,433396,"Questo modpack è stato creato per sostituire la MUSICA solo su Minecraft, per una migliore esperienza di gioco. Ammettiamolo, la musica di Minecraft può diventare noiosa e alcuni brani possono essere fastidiosi. Include musica della serie Stargate, musica da Free Stock Music!"
+,KLw2nTFF,974895,Pacchetto risorse PBR per The Aether Mod
+,vUbGnkNv,1000607,Un pacchetto che rinnova i boss di Minecraft!
+,Q1DELmr6,916842,Un pacchetto che rende gli scheletri di AL rinnovati compatibili con Fresh Animations di Fresh_LX!
+,kNBBebkY,1080098,"migliora l'aspetto delle foglie con l'impostazione grafica veloce, lavora anche su grafica elaborata"
+,UTpAK1X9,885626,Questo pacchetto rimuove la sfocatura della zucca e riduce la sovrapposizione del fuoco
+,DaTwFRHK,389212,"Componente aggiuntivo per UltimaCraft, che aggiunge l'animazione delle foglie cespugliose e delle foglie cadenti"
+,aXfyrEe6,1137133,"Un pacchetto di risorse che cambia le texture di ghiaia, pietra nera, blocchi di magma e minerali del Nether in Netherrack per estrarre facilmente netherite/detriti antichi nella lava."
 ,WcfyE2qJ,535560,
-,q07DQAXj,1081907,
-,29CObK6J,870121,
-,7GSwMeoa,965613,
-,71ctNY6u,373804,
-,8earkiWo,1111895,
-,wJkMxmyK,563837,
-,cTm36Ih9,695817,
-,Pb23xuCB,1063734,
-,gFIgesW5,627317,
-,rm3plbH7,566827,
-,iC3aDZwb,957963,
-,HjSPiUds,428227,
-,dJd2FHNx,618736,
-,kXiPMJsD,846603,
-,rk1nx6Gr,1097843,
-,fa06JGLx,678799,
-,py1bJwXp,1085230,
-,UuvUPWUV,1239428,
-,DTmKqdgc,367438,
-,NLiFCR9U,640876,
-,F2D7CupJ,947373,
-,qNrmtXAJ,976493,
-,Hg9I7jyY,229788,
-,wRGAqH6L,1114805,
-,ri5ZLOYS,908432,
-,ZmyjTSjb,345860,
-,orgtdk9U,862295,
-,YbwPPde4,1152769,
-,WfUVCgib,1061801,
-,IR9SLmt3,864851,
-,vSkjVF7G,966850,
-,ybSB27ca,983151,
-,9NXbHzs3,983201,
-,XZhhYcY0,1090911,
-,sLNjRsFF,1027082,
-,5ekfW0sy,1296530,
-,tRnWk5eY,1089184,
-,6k66yAqN,422744,
-,RgVos2bo,1159131,
-,3tXcbjvK,861104,
-,YoZjigqW,846276,
-,lBQSreft,557454,
-,AFl4lkap,1102852,
-,uSUkeiw6,1050626,
-,unF1UIT0,1058061,
-,eJB0aDIf,1128934,
-,abPebRRB,1098749,
-,Wfi30LiS,963059,
-,BBx79tDa,849788,
-,8vfIIrYM,1040251,
-,bYcjtBki,1068335,
-,mBOrTfBq,1108988,
+,q07DQAXj,1081907,La texture PVP Crosshair è stata sviluppata appositamente per i giocatori di Minecraft che desiderano migliorare le proprie prestazioni nel combattimento PvP
+,29CObK6J,870121,"Coven è un pacchetto di risorse con supporto PBR completo, Parallax e non richiede Optifine! Si consiglia di utilizzare Iris."
+,7GSwMeoa,965613,Rimuove quei fastidiosi spaventapasseri che si generano ogni pochi blocchi.
+,71ctNY6u,373804,Componente aggiuntivo PBR per UltimaCraft. Aggiunge il supporto dello shader Optifine per le texture utilizzando il formato LabPBR.
+,8earkiWo,1111895,Trasforma la tua esperienza Minecraft con 'Luminosità completa'!
+,wJkMxmyK,563837,"Vanilla+ con miglioramenti della qualità della vita, modifiche e correzioni di bug"
+,cTm36Ih9,695817,Un modello a blocchi per l'oggetto in corno di capra
+,Pb23xuCB,1063734,"3D Farm è un pacchetto di texture visivamente sbalorditivo per Minecraft che trasforma varie piante in modelli 3D meravigliosamente dettagliati, migliorando la tua esperienza di agricoltura e giardinaggio."
+,gFIgesW5,627317,Rendere Bare Bones più user-friendly per i giocatori (ad esempio foglie più frondose).
+,rm3plbH7,566827,"Una revisione della GUI minimalista in 32x: quarzo bianco traslucido con accenti di quarzo rosa, pur rimanendo fedele al layout vaniglia di Minecraft."
+,iC3aDZwb,957963,Risolti i problemi relativi alla combinazione di Combattimento epico con l'armatura Iron's Spells 'n Spellbooks.
+,HjSPiUds,428227,Modifica il modo in cui appaiono le teste dei mob nelle prospettive in prima e terza persona.
+,dJd2FHNx,618736,Un pacchetto che migliora i modelli di ninfee e rampicanti e fa sembrare i fiori 3D in mano.
+,kXiPMJsD,846603,Rende il fogliame migliore
+,rk1nx6Gr,1097843,Creepy Artist è un pacchetto di risorse di Minecraft che mira a sostituire i dipinti con dipinti inquietanti.
+,fa06JGLx,678799,Revisioni visive di alcuni mob che necessitano di miglioramenti!
+,py1bJwXp,1085230,Un pacchetto di texture che contiene tutto il necessario per il PvP
+,UuvUPWUV,1239428,The Sacred Script • Una famiglia di design di caratteri con tratti distinti e una suite in continua crescita di opzioni di personalizzazione.
+,DTmKqdgc,367438,Un pacchetto di risorse dedicato a dare vita a Minecraft attraverso animazioni in blocchi e oggetti!
+,NLiFCR9U,640876,Aggiungi ruote funzionanti ai carrelli da miniera!
+,F2D7CupJ,947373,"HD gratuito, pacchetto di risorse realistico a 256x con supporto shader PBR. (Conversione Java di JG RTX.)"
+,qNrmtXAJ,976493,Rimuovi tutta la nebbia nel gioco.
+,Hg9I7jyY,229788,Versione ricaricata di uno dei pacchetti di risorse più realistici: LB Photo Realism
+,wRGAqH6L,1114805,Un pacchetto che rimodella alcuni dei modelli di oggetti Let's Do per assomigliare di più ai loro sprite.
+,ri5ZLOYS,908432,"Pacchetto di risorse PvP che cambia le armi Minecraft come spade, arco, balestra, ecc. in armi CS:GO"
+,ZmyjTSjb,345860,Libera spazio sullo schermo con elementi di dimensioni dimezzate
+,orgtdk9U,862295,Portare un nuovo design mantenendo la semplicità della GUI predefinita
+,YbwPPde4,1152769,"Aggiungi un tocco speciale al tuo cielo di Minecraft con il pacchetto di texture circolari Sole e Luna, che trasforma le fasi del sole e della luna in forme arrotondate e più morbide, offrendo un aspetto unico ed elegante all'orizzonte del gioco."
+,WfUVCgib,1061801,Supporto STONEBORN per il modmenu mod
+,IR9SLmt3,864851,Rimpicciolisce il totem.
+,vSkjVF7G,966850,Traduzione spagnola non ufficiale per il mod Aether Redux. Include tutti gli slang/variazioni.
+,ybSB27ca,983151,Aggiorna gli scheletri per renderli più realistici con animazioni più realistiche
+,9NXbHzs3,983201,GUI scura con texture uniche per blocchi funzionali. Interfaccia utente/HUD della modalità oscura.
+,XZhhYcY0,1090911,Dai la fisica agli scheletri: ora con nuove animazioni!
+,sLNjRsFF,1027082,Rende la Pietra dell'Anima fabbricabile utilizzando il Suolo dell'Anima e la Sabbia dell'Anima.
+,5ekfW0sy,1296530,Vetro connesso senza optifine.
+,tRnWk5eY,1089184,Un nuovo componente aggiuntivo di animazioni per gatti migliori!
+,6k66yAqN,422744,Modelli Mob rinnovati
+,RgVos2bo,1159131,Pacchetto texture Fullbright SP (Sodio con PolyTone)
+,3tXcbjvK,861104,Pacchetto che ti permette di trasformare noiose spade di Minecraft in maestose armi fantasy!
+,YoZjigqW,846276,GUI in modalità oscura per Pixelmon Mod.
+,lBQSreft,557454,"Varie revisioni e aggiunte di texture animate, supportate da PBR!"
+,AFl4lkap,1102852,Reinventa le texture di Tom Simple Storage per avere un aspetto più vanigliato!
+,uSUkeiw6,1050626,Cambia tutti i modelli di torce in un nuovo look fresco ed elegante
+,unF1UIT0,1058061,Rende l'armatura vaniglia 3D usando ETF + EMF
+,eJB0aDIf,1128934,Aggiunge un nuovo aspetto a tutte le noiose GUI modificate
+,abPebRRB,1098749,È un pacchetto di risorse che cambierà i modelli di tutte le armi uniche della mod Simply Swords per renderle epiche e 3D!
+,Wfi30LiS,963059,Rimuove il Grimorio runico al primo accesso da Simply Swords
+,BBx79tDa,849788,"Rende l'armatura meno invadente, Trims, 1.20, Limited Life Like"
+,8vfIIrYM,1040251,GUI di Mandala personalizzato non ufficiale: compatibilità con la modalità oscura
+,bYcjtBki,1068335,Sostituisce le uova di spawn con i mob nelle casse
+,mBOrTfBq,1108988,"Una combinazione di diciassette diversi componenti aggiuntivi di Cobblemon, che introduce quasi 160 Cobblemon."
 ,TM6bvxX6,1027227,
-,UlSCqtop,1104926,
-,4XVKh1GK,284370,
-,N7Eq8Y7N,996858,
-,7VDyaMyP,646979,
-,8TU6o1es,897427,
-,B4uFCmul,1029868,
-,VsX5R47V,1117593,
-,iKIcN9kc,916492,
-,ecvZ19Jw,906620,
-,EM3an8Tk,639090,
-,BOgQ3bcY,1004413,
-,uJC1fwNH,892893,
-,etbi6jFn,386377,
-,yhG3oUCc,896714,
-,FA4ebMMU,1079595,
-,bt01VSR0,1056358,
+,UlSCqtop,1104926,Traduzione spagnola non ufficiale per gli Accessori mod. Include tutti gli slang/variazioni.
+,4XVKh1GK,284370,Aggiunge modelli di armi 3D a MC! (Texture oggetto personalizzato)
+,N7Eq8Y7N,996858,Abitanti e abitanti dei villaggi con una versione rinnovata!
+,7VDyaMyP,646979,Una piccola reinterpretazione di Create Mod
+,8TU6o1es,897427,Porta i suoni classici di Minecraft all'ultima versione con Alpha Sound Pack di Kartixx.
+,B4uFCmul,1029868,Sostituisce il totem con una croce di legno
+,VsX5R47V,1117593,Un piccolo pacchetto 16x che aggiunge compatibilità tra Ashen 16x e Prominence Original Soundtrack
+,iKIcN9kc,916492,Un pacchetto che rende Zombies Revamped di AL compatibile con Fresh Animations di Fresh_LX!
+,ecvZ19Jw,906620,Un pacchetto di risorse per il pacchetto mod 'Conquest of Hunterra'
+,EM3an8Tk,639090,Creepers simili a gatti
+,BOgQ3bcY,1004413,un nuovo modo di immaginare le texture di creare una nuova era
+,uJC1fwNH,892893,Armature con una versione rinnovata!
+,etbi6jFn,386377,Piccoli strumenti nelle tue mani!
+,yhG3oUCc,896714,Sostituisce il Totem dell'Immortale con un orologio.
+,FA4ebMMU,1079595,"Questo pacchetto sostituisce le lettere minuscole con una versione più piccola delle lettere maiuscole, come si vede su alcuni server. 🫐"
+,bt01VSR0,1056358,Rende gli strumenti più piccoli nelle tue mani.
 ,,813608,
-,4ueVo9s5,310448,
-,rq4lDGdf,338808,
-,50dA9Sha,453763,
-,is0RBTVN,,
-,ph649bBE,,
-,NDGtLHNa,,
-,n3D4BPgL,,
-,XBG9JHVh,,
-,uZZV7Tow,,
-,oLKN3EWY,,
-,gH7TFo2A,,
-,hPtgdgNu,,
-,ibOaAENO,,
-,V3zcYDgz,,
-,AaM5cwkX,,
-,cuWlzYoH,,
-,yyMnYm0Q,,
-,1qzjVkSR,,
-,RcwZYnbI,,
-,Yqk2E6wC,,
-,OQotiLg6,,
-,nwVERkWN,,
-,aNcOVoD7,,
-,m2mK3Z3d,,
-,cN9v6xiN,,
-,iBxN1sfm,,
-,rPDBpCF0,,
-,BLwBv2rg,,
-,IlHHmhrK,,
-,Wmk95CwO,,
-,csn1eTSJ,,
-,2g98CyLv,,
-,BVKGsyHg,,
-,jDGGUJ9V,,
-,xkAfvZEL,,
-,oTtN62qR,,
-,sMjHrV4H,,
-,VZyrKf1C,,
-,lNxb0JQx,,
-,RXi11d74,,
-,oReQ3Y40,,
-,OAZ2ru9k,,
-,olAppR5s,,
-,80dGXrFf,,
-,Hm8zyOJi,,
-,hdzfPqHk,,
-,T0Rh5WD5,,
-,VO7LQTcJ,,
-,35i8L4dq,,
-,3m9Mk7s6,,
-,gD7O10lb,,
-,ZMrb9fWk,,
-,uXfAnX2B,,
-,g19jp0eQ,,
-,EH6mCYRo,,
-,qoL4kNxC,,
-,KyEMkwIH,,
-,578VPQc9,,
-,x4eURsGc,,
-,y95H0S2A,,
-,P2eIjmVZ,,
-,loikNIFr,,
-,ZN2T1gTR,,
-,awdH6xxw,,
-,TvR6BXI7,,
-,3ZMrMl9P,,
-,rIrpTtSn,,
-,6KCxQJ9v,,
-,pC9elrcj,,
-,vzELPpoO,,
-,EP7Vl0S6,,
-,ySlXLEXF,,
-,8QxHDIm7,,
-,gNO8sNNX,,
-,p2srASIy,,
+,4ueVo9s5,310448,Miglioramenti ai display in pietra rossa
+,rq4lDGdf,338808,SquarePattern Rinomina in Squareful URL non modificato SquarePattern: texture più quadrata. Rimuovi l'ambiguità di un gran numero di pixel ad arco nella versione vanilla. La GUI inclusa non ha più angoli arrotondati.
+,50dA9Sha,453763,Rendi il tuo gioco come i trailer! Entità animate dinamiche per rinfrescare la tua esperienza Minecraft.
+,is0RBTVN,,"Una ricompilazione di pacchetti di risorse in stile vanilla attentamente curata e ottimizzata per i moderni motori ad alte prestazioni, con minerali luminosi, corpi celesti realistici e fedeltà visiva migliorata senza sacrificare la classica essenza di Minecraft. Migliore esperienza con"
+,ph649bBE,,Fa sembrare Minecraft come Dungeons II
+,NDGtLHNa,,"⚔️ Mega PvP: esperienza Vanilla+ definitiva Benvenuto in Mega PvP, un pacchetto di risorse performante progettato per elevare le tue battaglie PvP e ripulire la tua interfaccia di Minecraft mantenendo la classica sensazione Vanilla! Se ti stai aggrappando a BedWars,"
+,n3D4BPgL,,Aggiunge la musica di Pokémon Bianco e Nero alle battaglie di Cobblemon
+,XBG9JHVh,,Un pacchetto di risorse che garantisce texture personalizzate di Enchant Books per Hypixel Skyblock.
+,uZZV7Tow,,Un carattere progettato con volti e forme familiari di mob come personaggi perfetti per i temi di Halloween.
+,oLKN3EWY,,Il mio pacchetto di risorse universale per tutti i miei progetti
+,gH7TFo2A,,OreUI ed estetica in un'unica interfaccia utente! Aspetta... BUIO CON I???
+,hPtgdgNu,,Una confezione da 16x progettata per conferire a Minecraft Vanilla un aspetto pulito e ad alta chiarezza senza sacrificare la sua anima originale. Costruito in tre anni.
+,ibOaAENO,,alcuni addon focalizzati su Hypixel Skyblock per il mio Sammy Purple Pack!
+,V3zcYDgz,,Texture ottimizzate per quasi tutte le modalità di gioco PvP
+,AaM5cwkX,,Ho creato il mio pacchetto 4K ad alta risoluzione.
+,cuWlzYoH,,Il tuo nuovo mirino preferito per ogni scenario e ogni versione!
+,yyMnYm0Q,,Un pacchetto di texture che rende le cose PvP oscure come cristalli scuri e piccoli oggetti. Grazie anche a RealPangi per alcune texture.
+,1qzjVkSR,,"Un pacchetto di risorse, che con un pacchetto dati complementare aggiunge dipinti extra a Minecraft utilizzando la funzionalità delle varianti di pittura introdotta nella versione 1.21"
+,RcwZYnbI,,Versione moderna del Soartex Fanver
+,Yqk2E6wC,,Absolute Pack è il pacchetto di risorse personalizzato progettato specificamente per ottimizzare la tua esperienza di gioco sul server Minerite.
+,OQotiLg6,,"Un gran numero di texture nella versione originale sono state modificate per adattarsi ai minigiochi PVP di Minecraft. Inclusi blocchi di uso comune con contorni per PVP, pugnali PVP, interfaccia utente trasparente e altro ancora."
+,nwVERkWN,,"Karma lato server per Fabric 1.21-1.21.11 e 26.1-26.3: il gioco pacifico lo innalza, le uccisioni lo abbassano, con abilità, un Ascendente segreto ed eventi."
+,aNcOVoD7,,"Un pacchetto di texture PBR basato su VNR, che fornisce proprietà fisiche e dettagli di parallasse per texture vanilla 16x."
+,m2mK3Z3d,,"BPV migliora il tuo gameplay, perfetto per tutti i tipi di giocatori PvP o Vanilla, riduce gli sprechi visivi come i totem pop e il blocco degli scudi"
+,cN9v6xiN,,為 Minecraft 模組 BlockFront 提供帶自訂字型的繁體中文
+,iBxN1sfm,,为 Minecraft 模组 BlockFront 提供带自定义字体的简体中文
+,rPDBpCF0,,Aggiunge rimodellamenti personalizzati e animazioni/mosse personalizzate ai Pokemon!
+,BLwBv2rg,,Pacchetto di risorse che aggiunge cappelli e oggetti personalizzati realizzati o richiesti dai membri della gilda Per uso personale e server
+,IlHHmhrK,,Aggiunge solo texture di armatura per Illager basate su Minecraft Dungeons (compatibile con Illager Invasion).
+,Wmk95CwO,,"Questo pacchetto di risorse trasforma gli Endermen in Enderwomen. parole chiave: endergirl, femmina, donna, enderman"
+,csn1eTSJ,,Aggiunta la serie Sotetsu 12000 in Minecraft tramite mod MTR
+,2g98CyLv,,Un pacchetto di risorse che aggiunge le vecchie texture dei minerali all'ardesia e alla pietra. Per il rame e l'oro inferiore è una texture personalizzata che si adatta all'atmosfera dei vecchi minerali!
+,BVKGsyHg,,Modifiche personalizzate alle texture dei mob di DragN's Livestock Overhaul e DragN's Pet Overhaul!
+,jDGGUJ9V,,"Aggiunge blocchi e oggetti di mobili, tecnologia, cibo e vari."
+,xkAfvZEL,,Il successore ufficiale del vecchio progetto Cartoon Pack da aprile 2026
+,oTtN62qR,,"Quack Pack Beta è un pacchetto di risorse semplice e divertente creato per dare al tuo gioco un aspetto fresco mantenendo l'atmosfera originale. Cambia texture e dettagli per rendere tutto più unico, fluido e divertente con cui giocare. Questo pacchetto è ancora in versione beta, quindi m"
+,sMjHrV4H,,"Un pacchetto di texture con 13 attacchi artigianali nello stile di BastiGHG e Projekt Ori, che contiene un cielo personalizzato, un rivestimento, una valigia e una penna."
+,VZyrKf1C,,"Un pacchetto di texture nello stile di BastiGHG e la Golden Ruby Edition da 2 milioni di ZickZackV5, che contiene un cielo personalizzato, un overlay, un totem e altro ancora."
+,lNxb0JQx,,"Un pacchetto di texture in stile BastiGHG e la Black Edition da 1,5 milioni di ZickZackV4, che contiene un cielo personalizzato, un overlay, un totem e altro ancora."
+,RXi11d74,,"Un pacchetto di texture nello stile di BastiGHG e ZickZack V4, che contiene un cielo personalizzato, una sovrapposizione, un totem e altro ancora."
+,oReQ3Y40,,"Un pacchetto di texture nello stile di BastiGHG e ZickZackV5, che contiene un cielo personalizzato, una sovrapposizione, un totem e altro ancora."
+,OAZ2ru9k,,Questo pacchetto di texture rende ogni texture di Minecraft una versione peggiore di se stessa realizzata in MS Paint. Questo pacchetto non è completo e verrà aggiornato con nuove texture ogni volta che ne avrò voglia :)
+,olAppR5s,,Lancia 3D di alta qualità con modellazione dettagliata.
+,80dGXrFf,,Traduce i componenti aggiuntivi per Create in lingua russa / Переводит аддоны для Create на Русский язык
+,Hm8zyOJi,,Il minerale ora BILLEGGERÀ e assomiglierà agli elementi chimici della tavola periodica e diventerà più evidente nella miniera
+,hdzfPqHk,,Sostituisce i modelli per bambini dell'aggiornamento Tiny Takeover con modelli più belli. Richiede EMF ed ETF. Richiesto anche Tiny Takeover Backport per 1.21.1
+,T0Rh5WD5,,"Un pacchetto di risorse che aggiunge MOLTEPLICI cappelli, decorazioni e armi personalizzate"
+,VO7LQTcJ,,Animazioni dettagliate dei giocatori ed espressioni del viso.
+,35i8L4dq,,Questo pacchetto di risorse è stato messo insieme a casaccio :)
+,3m9Mk7s6,,"Un pacchetto di risorse Vanilla+ che rinnova le risorse del gioco, aggiungendo un sapore unico alla tua esperienza Vanilla!"
+,gD7O10lb,,Questo progetto aggiunge una versione modificata del suono del meme La peacè ogni volta che rompi il lapislazzuli
+,ZMrb9fWk,,Pacchetto di risorse per texture e suoni per il plugin TARDIS
+,uXfAnX2B,,Aggiunge il suono del tornado ronzante di Helicity Roblox
+,g19jp0eQ,,"Un pacchetto di texture realizzato da Mochiikus con alcuni elementi di una moltitudine di altri pacchetti, combinati insieme per renderlo mio!"
+,EH6mCYRo,,Decisamente delizioso ›<:̠̄>
+,qoL4kNxC,,"Il più grande pacchetto aggiuntivo Cobblemon che offre modelli, spawn e animazioni per OGNI SINGOLO POKEMON."
+,KyEMkwIH,,Pacchetto di risorse modello per la modifica dei frame di impatto.
+,578VPQc9,,Il più grande pacchetto aggiuntivo Cobblemon creato per fornire modelli e più Mon Spawn in modo da poter finalmente raggiungere il completamento completo del dex!
+,x4eURsGc,,Questo pacchetto di risorse rende più facile vedere il circuito di Redstone.
+,y95H0S2A,,Aggiunge i peluche dell'Archivio Blu come modello sostitutivo del Totem dell'Immortale
+,P2eIjmVZ,,"Una raccolta di interpretazioni di risorse uniche di Antibang che revisiona GUI, caratteri e altro ancora."
+,loikNIFr,,Texture rinnovate con un tocco fresco
+,ZN2T1gTR,,Rende il terreno più terroso
+,awdH6xxw,,Erba migliore e veloce per ogni blocco erboso tranne i sentieri sterrati. Pensato per essere utilizzato con Voxy.
+,TvR6BXI7,,Transparent Interface è un pacchetto di risorse progettato per migliorare la visibilità del gioco trasformando i menu tradizionali e le interfacce utente grafiche (GUI) in pannelli puliti e trasparenti.
+,3ZMrMl9P,,Un pacchetto di risorse che rende l'interfaccia utente minimalista e trasparente.
+,rIrpTtSn,,Un pacchetto di risorse che ricrea gli oggetti di Minecraft nel mio stile
+,6KCxQJ9v,,Migliora l'esperienza vanilla aggiungendo nuove texture e piccoli dettagli su vari blocchi e oggetti.
+,pC9elrcj,,V4C2.0 in arrivo ;3 Ora su CurseForge presto PMC. Fai sembrare le tue mele dei furries:3 Un pacchetto di risorse che ho realizzato nel 2025 e ci sto lavorando nel 2026:D
+,vzELPpoO,,"Una modifica predefinita pulita per il PvP e la sopravvivenza quotidiana, che offre migliore visibilità, fuoco basso e distrazioni minime pur rimanendo fedele al classico Minecraft."
+,EP7Vl0S6,,Varianti concettuali per i draghi del santo
+,ySlXLEXF,,Riproduce il suono di spawn quando qualcuno muore come Unstable SMP
+,8QxHDIm7,,Ciò rende il cemento e il terracotta più vibranti
+,gNO8sNNX,,Questo fa sembrare le foreste screziate come i trailer! Consigliato con l'aspetto del trailer e realizzato con Live Texture Editor
+,p2srASIy,,"Questo pacchetto di texture aggiunge texture/modelli dipendenti dal nome a Minecraft, consentendo molta personalizzazione. Ha oggetti personalizzati, mob, armature ed elitre"
 ,QI0EmgZ1,,
-,yeUpxlTl,,
-,YJKiDLqH,,
-,LvTRP69S,,
-,UK3WHIaj,,
-,3hIOSy87,,
-,8KFdcxdj,,
-,kKVwsfeS,,
-,k79JoCCw,,
-,z4qGyu7p,,
-,7xHJ85ho,,
-,PCvNjFRq,,
-,4ow1n4UF,,
-,vX11WV19,,
-,oeoUP3ti,,
-,RvpNnZKx,,
-,nsObL4oX,,
-,P2BGK8zu,,
-,Pg4m1C0i,,
-,tII5F49c,,
-,CThyIKdq,,
-,IX81jffo,,
-,f341ijBH,,
-,dZ8FM2jK,,
-,S4p05uD4,,
-,nBNbamGr,,
-,MRpYQBym,,
-,tCsck07I,,
-,a1auqPdF,,
-,laWRmndL,,
-,b7vKOE1w,,
-,q5CmPCpO,,
-,B6iy11le,,
-,r6rzpkhM,,
-,CP013X1a,,
-,waQANUqg,,
-,TAcMMMRZ,,
-,Q840KNA0,,
-,NBvf6Tk2,,
-,djfW1pYp,,
-,KVzSURrA,,
-,yto4dgjY,,
-,yzFMTGAV,,
-,vFEpEBME,,
-,poDwCFvX,,
-,6KKv3iJ5,,
-,bwEaqd3l,,
-,ea4jxMKB,,
-,6haGlPtg,,
-,x4yjQY6P,,
-,12yovzkI,,
-,O0CqNWMM,,
-,RRpEcnHl,,
-,CYyl3CC9,,
-,ImpHRB4Z,,
-,ZOzycZmz,,
-,pLkkusbi,,
-,KvneBtwe,,
-,9SaBFOho,,
-,kHYQoinZ,,
-,JPbjZKvV,,
-,PfTiQIcD,,
-,rJtRDwLv,,
-,nbaOz6Jx,,
-,qo6zSWaA,,
-,z0gCLSWq,,
-,33fXrs2U,,
-,eM1OcfEW,,
-,mVRutNb7,,
-,xxQ8ZJm9,,
-,raUkxdxM,,
-,oxbpEyvs,,
-,hHmAXG3o,,
-,rVDQ91pg,,
-,ecr4rN6P,,
-,ziYVPhBm,,
-,AAEldIAg,,
-,uS6Plzla,,
-,hd41kSAg,,
-,AB2GXxL8,,
-,G9uWxCFK,,
-,kQwwy8Xm,,
-,tQcVpRdt,,
-,pyczYR2a,,
-,coDHNQwQ,,
-,JpPGhbQo,,
-,OONJLRcC,,
-,bL5OpC35,,
-,G4IjeX9S,,
-,uuB8ZKq4,,
-,lz7CcKuw,,
-,WndMkOZQ,,
-,2wsM2P2a,,
-,JcuuE93b,,
-,XsxtcieJ,,
-,3gTG2QTO,,
-,Rg1nw8IW,,
-,xnajgDJ6,,
-,1K4g4JF8,,
-,qq5aqMhW,,
-,HRkT4pDh,,
-,QXnT1E0h,,
-,fuD84CAZ,,
-,DoJhSsmP,,
-,EWOZUM4s,,
-,EqnfK2ON,,
-,C9VNcsEd,,
-,ySnOGF2V,,
-,XYqssoXQ,,
-,ZxGUgACz,,
-,DW6jsmyg,,
-,z2UBNPeQ,,
-,1DIgfMtK,,
-,92GvgAvY,,
-,Y5C8x7ji,,
-,Fk70ZNYZ,,
-,ZPQGlRJT,,
-,91OMUAmL,,
-,7DTKBXvr,,
-,1RjZbDXo,,
-,vfdRUgFD,,
-,JUWtYEMI,,
-,tNAkwkok,,
-,EKRteTyJ,,
-,rqasGr35,,
-,elQ6Q907,,
-,Va3BanZa,,
-,5DF3hBIs,,
-,ARGDWSQq,,
-,YLcccJCk,,
-,lIDAJAby,,
-,SpgcWKWY,,
-,60QZU8Md,,
-,vtFYGarZ,,
-,xk007MaS,,
-,7OFEgDS3,,
-,u4iPx1Dr,,
-,odZZdRCE,,
-,O2zhH8n8,,
-,8Ly9MKJa,,
-,TAIMVZCL,,
-,BJoffwm5,,
-,ubCG349l,,
-,nphazg3u,,
-,5vRvzDPO,,
-,b8PVSzJC,,
-,tPtjib62,,
-,khMbd0K1,,
-,chI5vWhB,,
-,PgpTtNoI,,
-,TC6XISro,,
-,fR0AN6tJ,,
-,UinPYBF7,,
-,CmEN0T1m,,
-,ajENsjSi,,
-,i05p3PCW,,
-,SEt2q8cl,,
-,sA6eDnQN,,
-,uBBepXuH,,
-,OhzX8kDf,,
-,P4Y2W7Ny,,
-,seu4hXOx,,
-,6gN7YVi7,,
-,NVBMhec4,,
-,G5rf50k2,,
-,kdch0Jxf,,
-,mbndKTrW,,
-,p6lVqTvA,,
-,7WGFjJcv,,
-,lctgpCsu,,
-,I1HDemew,,
-,dIyWZMgP,,
-,23O9JVMV,,
-,Nyfj98b5,,
-,srJbhHkf,,
-,X4S78Ho4,,
+,yeUpxlTl,,"Questo è un pacchetto di risorse del Cavaliere Vuoto che cambia cose come le spade in chiodi, le elitre in ali monarca, gli smeraldi in geo e molto altro ancora."
+,YJKiDLqH,,Un secchio per il latte DrPepper davvero fantastico
+,LvTRP69S,,"Mela hacker. Una mela che assomiglia a una mela hacker ma non fa nulla, quindi è spazzatura"
+,UK3WHIaj,,Mostra le varianti di axolotl all'interno dei loro contenitori (non sono richieste modifiche)
+,3hIOSy87,,Fa risplendere la terracotta smaltata per migliorarne la visibilità. (OptiFine/Continuità necessaria)
+,8KFdcxdj,,Aggiunge fiori a tutte le colture una volta che sono completamente cresciute.
+,kKVwsfeS,,Fa brillare i minerali per migliorarne la visibilità - Edizione Bare Bones. (OptiFine/Continuità necessaria)
+,k79JoCCw,,Fa brillare i minerali per migliorare la visibilità. (OptiFine/Continuità necessaria)
+,z4qGyu7p,,Rende il fuoco più basso e trasparente!
+,7xHJ85ho,,"Abbassa scudi abbassa lo scudo nella visuale in prima persona, offrendoti una migliore visibilità durante il gioco. Perfetto per il PvP e il gameplay in generale, poiché mantiene lo schermo più chiaro."
+,PCvNjFRq,,Fornisce modelli 3D a molti oggetti cercando di mantenere lo stile vanilla.
+,4ow1n4UF,,Panorama della foresta cremisi - Shader di vividezza visiva
+,vX11WV19,,"Questo progetto mira a far sì che i modelli di armatura color vaniglia coprano meno pelle, ma invece della tradizionale armatura minimale, in realtà ha un tema: top corti e diademi! Meglio abbinato al mod di genere femminile di Wildfire"
+,oeoUP3ti,,"Cuori con orecchie da gattino, barra della fame di pesce e altro ancora!"
+,RvpNnZKx,,"Cuori con orecchie da coniglio, barretta della fame con carote e altro ancora!"
+,nsObL4oX,,"letteralmente, come ha fatto nessuno a farlo ancora?"
+,P2BGK8zu,,Questo pacchetto di risorse mira a sostituire le trame dei blocchi di inventario 3D con versioni 2D appositamente disegnate
+,Pg4m1C0i,,Scaffali ristrutturati per Java 1.21.1/1.21! comprende quattro diverse varianti. Accoglienti librerie a tema Cottagecore per te
+,tII5F49c,,questo è un pacchetto di risorse di compatibilità tra Punchy! e vari pacchetti di risorse e mod che aggiungono libri 3D
+,CThyIKdq,,Una luminosità totale senza pioggia e senza neve. (Ufficiale)
+,IX81jffo,,Questo è il pacchetto di risorse Minecraft Mace dall'aspetto fantasioso
+,f341ijBH,,Questo è un pacchetto di risorse Trident dall'aspetto fantasioso
+,dZ8FM2jK,,Questo è il pacchetto di risorse di Minecraft Swords dall'aspetto fantasioso
+,S4p05uD4,,Questo è un pacchetto di risorse per pala Minecraft dall'aspetto fantasioso
+,nBNbamGr,,Questo è un pacchetto di risorse Shear dall'aspetto fantasioso
+,MRpYQBym,,Questo è il datapack e le texture che accompagnano il nostro SMP.
+,tCsck07I,,Aggiunge reliquie che danno effetti basati su diverse aree del gioco
+,a1auqPdF,,Un addon con un piccolo pezzo di pasta. Combatti vari Pokemon per trovare le ricette necessarie per farlo evolvere in vari Pokemon legati al cibo progettati da vari creatori di Cobblemon!
+,laWRmndL,,Questo pacchetto dati e pacchetto risorse remixa la musica di Pigstep passando alla versione AvM (Animation VS Minecraft) di Alan Becker e Scott Buckley.
+,b7vKOE1w,,Rende il Tinkhammer utilizzabile come piccone e qualche altra modifica
+,q5CmPCpO,,I caratteri personalizzati aggiungono caratteri personalizzati e solo il russo
+,B6iy11le,,"Cieli morbidi dell'ora d'oro per Minecraft: nuove nuvole gonfie, un sole splendente, una luna piena di crateri con tutte e 8 le fasi e neve polverosa granulosa bluastra. 16x, da 1,15 a 1,21."
+,r6rzpkhM,,"Un pacchetto PvP e FPS leggero con minuscolo fuoco solo terrestre, senza particelle, blocchi lisci a colori piatti e suoni di esplosione attenuati. Il totem resta vanigliato."
+,CP013X1a,,questo pacchetto di risorse rende gli strumenti più piccoli
+,waQANUqg,,Modifica il pulsante dell'inventario Questlog per adattarlo allo stile Unique Dark.
+,TAcMMMRZ,,Nessun fuoco Vuoi una visione più chiara durante il PvP? Questo pacchetto di risorse rimuove le immagini del fuoco in modo da poter vedere più facilmente l'ambiente circostante e gli avversari mentre brucia. Caratteristiche Rimuove le immagini del fuoco Migliore visibilità durante il PvP Meno ostacoli visivi
+,Q840KNA0,,Questo pacchetto di risorse rimuove completamente le particelle di esplosione generate dai cristalli finali e dalle ancore di rigenerazione.
+,NBvf6Tk2,,"Rose Thorn Pack è il mio personale rinnovamento e remake del pacchetto 100K di ZedZ0r. Il pacchetto originale da 100K non è stato ancora rilasciato pubblicamente, quindi ho deciso di ricrearlo e rinnovarlo con il mio stile, texture personalizzate e miglioramenti visivi. Ho contattato ZedZ0r"
+,djfW1pYp,,Small Tools rende gli strumenti di Minecraft più piccoli per un aspetto pulito e compatto pur mantenendo la loro funzionalità originale.
+,KVzSURrA,,Moonlit Clouds è un pacchetto di risorse per il cielo di Minecraft che trasforma il tuo cielo in una bellissima atmosfera illuminata dalla luna con nuvole da sogno e una tranquilla estetica notturna. 🌙☁️
+,yto4dgjY,,"Dai ai tuoi oggetti Minecraft un nuovo look colorato con Rainbow Glint! Questo pacchetto di risorse aggiunge un vibrante bagliore di incantesimo in stile arcobaleno, rendendo gli oggetti incantati unici e accattivanti. Perfetto per il PvP, la sopravvivenza e i giocatori che amano i design colorati."
+,yzFMTGAV,,"Il pacchetto si concentra sul mantenere le texture semplici e facili da riconoscere supportando al contempo un'ampia gamma di contenuti modificati. Include risorse per molte mod e librerie popolari di Minecraft, consentendo allo stile visivo di rimanere più coerente durante la riproduzione di"
+,vFEpEBME,,Pensi che i Creepers siano già pericolosi? Prova a combatterli quando non puoi vederli o sentirli.
+,poDwCFvX,,"La musica di sopravvivenza riproduce solo le tracce Volume Beta di C418, in ogni bioma e nel Nether."
+,6KKv3iJ5,,Riduce le ragnatele trattenute mantenendo invariata la trama del blocco originale.
+,bwEaqd3l,,"Questo progetto rimuove la sfocatura della zucca dal gioco, quindi immagina che il tuo amico ti metta una maledizione di zucca vincolante sulla tua testa, beh, questo pacchetto di texture lo rimuove!"
+,ea4jxMKB,,Questo componente aggiuntivo ti consente di utilizzare Redstone Display mentre usi il pacchetto di risorse Faithful-64x. 这个附加包允许你在使用faithful-64x资源包的同时使用红石显示。
+,6haGlPtg,,Un piccolo e familiare Totem dell'Immortale a forma di stella.
+,x4yjQY6P,,Componente aggiuntivo non ufficiale delle mod Clangor. questo componente aggiuntivo aggiunge alcuni effetti sonori realistici e soddisfacenti.
+,12yovzkI,,Ristruttura le colline spazzate dal vento in modo che assomiglino ai picchi spazzati dal vento di Minecraft Dungeons.
+,O0CqNWMM,,"Trasforma gli strati di neve in sabbia, sabbia rossa o ghiaia a seconda del bioma in cui sono posizionati, mantenendo la consistenza della neve per la maggior parte dei biomi."
+,RRpEcnHl,,"Totem dell'Immortale color vaniglia con occhi eterocromici: uno rosa, uno ciano. Realizzato da S1mplyAyaz"
+,CYyl3CC9,,Rimuove la stringa dal tuo gioco Minecraft per le build!
+,ImpHRB4Z,,Un'interfaccia utente pulita e piatta e texture modificate per il PVP e una nuova esperienza.
+,ZOzycZmz,,"Un pacchetto di texture nello stile di BastiGHG e ZickZack V6, che contiene una hotbar animata, una sovrapposizione personalizzata, un modello di totem e altro ancora."
+,pLkkusbi,,aggiunge una sovrapposizione panoramica personalizzata della key art 26.3 Wilderness Bound!
+,KvneBtwe,,Un pacchetto di risorse Minecraft per le modalità di gioco SMP e Diamond SMP.
+,9SaBFOho,,L'attuale barra XP sembra molto noiosa? E vuoi renderlo più interessante? Potresti aver bisogno di questo pacchetto! Cambia la vecchia noiosa barra di XP che diventa colorata e anche con animazione
+,kHYQoinZ,,Un pacchetto di texture che aggiunge un contorno rosso attorno al tuo strumento quando ha meno del 10% di durabilità rimanente.
+,JPbjZKvV,,I peluche Sanrio aggiungono alcuni personaggi Sanrio (CIT PACK)
+,PfTiQIcD,,Aggiunge 6 nuovi peluche dal mio piccolo pony
+,rJtRDwLv,,il totem misu cat è un totem del mio gatto per ogni versione di mc.
+,nbaOz6Jx,,Un pacchetto di risorse che rende tutte le porte disponibili in varianti di assi.
+,qo6zSWaA,,Regala al tuo mondo Minecraft un'accogliente atmosfera autunnale e una spettrale atmosfera di Halloween con zucche più realistiche e dettagliate! 🎃🍂
+,z0gCLSWq,,Questo pacchetto di risorse aggiunge nuovi modelli animati per tutti i blocchi infetti.
+,33fXrs2U,,Cambia le texture della Spada del Cosmo in arcobaleno mentre sei in modalità Massacro. (Funziona solo con Re:Avaritia 1.20.1.)
+,eM1OcfEW,,Gli utenti MC PvP raramente interagiscono con altri esseri viventi... ho risolto il problema creando questo fantastico totem per gatti dal popolare meme!
+,mVRutNb7,,Cambia le texture della vaniglia saturandole. Ottimo per gli shader
+,xxQ8ZJm9,,Questo rende la tua acqua più fresca.
+,raUkxdxM,,Questo rende l'erba più fresca.
+,oxbpEyvs,,"Mambo Totems trasforma il Totem dell'Immortale in un totem a tema Mambo ispirato a Uma Musume: Pretty Derby. Scegli tra design 2D, 3D, Blocky e Plushie Mambo"
+,hHmAXG3o,,Trasforma gli zombi di Minecraft nelle cinque sorelle Nakano di The Quintessential Quintuplets!
+,rVDQ91pg,,"Trasforma tutto il testo, la chat e i menu di gioco predefiniti di Minecraft in un carattere maiuscoletto pulito."
+,ecr4rN6P,,Un pacchetto di texture che cambia la GUI grigia predefinita di Minecraft in rosa.
+,ziYVPhBm,,Questo rende il tuo cielo più fresco.
+,AAEldIAg,,Questo pacchetto si concentra sul portare le uova di Pasqua ai mod che non le hanno!
+,uS6Plzla,,Questo pacchetto di risorse aggiunge un totem rampicante
+,hd41kSAg,,Solo un pacchetto di risorse per sostituire la mano predefinita di PatPat Mod con la salsiccia!
+,AB2GXxL8,,"questo è un pacchetto di texture PvP che renderà verde la maggior parte della tua armatura, ma per il mio amore per i meloni ho dovuto dargli un nome e trasformare la maggior parte delle cose al suo interno in meloni"
+,G9uWxCFK,,"Porta animazioni mob dinamiche, simili a trailer, a DeNoise! Rimappa texture di mob pulite e prive di rumore sui modelli di viso e corpo personalizzati di Fresh Animations."
+,kQwwy8Xm,,"Voidedge 16x: semplice. Pulito. Competitivo. Voidedge è un pacchetto di risorse PvP di Minecraft creato per i giocatori che preferiscono trame semplici, uno stile pulito e un'esperienza di gioco fluida. L'idea alla base di questo pacchetto è di mantenere le cose semplici."
+,tQcVpRdt,,Una patch di compatibilità leggera che porta l'estetica pulita e priva di rumore di DeNoise sui volti iconici e low-poly di Villager News!
+,pyczYR2a,,PhoenixPVP aggiunge texture e immagini personalizzate per migliorare la tua esperienza PvP in Minecraft. E alcuni contenuti sulla qualità della vita per il miglior gameplay.
+,coDHNQwQ,,Tutte le spade ora sono katane! Texture realizzate da me!
+,JpPGhbQo,,Componente aggiuntivo TGV IRIS 320 per Minecraft Transit Railway.
+,OONJLRcC,,un pacchetto aggiuntivo che raddoppia la risoluzione del pacchetto principale
+,bL5OpC35,,Aggiunge vari contenuti a tema Le bizzarre avventure di JoJo a Minecraft.
+,G4IjeX9S,,Una traduzione Ithkuil di Minecraft.
+,uuB8ZKq4,,"Annoiato dalla texture predefinita di Totem of Undying in Minecraft Java, quindi eccomi qui con la texture di Dream Minecraft Totem of Undying nel Resource Pack in Minecraft Java!."
+,lz7CcKuw,,pacchetto pulito per tutti i tipi di PvP
+,WndMkOZQ,,PandaTotem: una struttura totem pulita in stile panda. Realizzato da S1mplyAyaz.
+,2wsM2P2a,,"Un pacchetto di risorse 1.8.x pulito e leggero, ottimizzato per PvP, BedWars e Duelli, progettato per migliorare le tue prestazioni e la visibilità in combattimento."
+,JcuuE93b,,"Vanilla But Fabulously Better è un aggiornamento definitivo all'aspetto predefinito di Minecraft. Questo pacchetto dà nuova vita al gioco aggiungendo texture connesse completamente dinamiche, miglioramenti dei blocchi 3D, varianti di entità personalizzate e modelli di oggetti più fluidi Correzioni visive"
+,XsxtcieJ,,No Сrosshair Hud: elimina il mirino e l'indicatore di ricarica dell'attacco da Minecraft
+,3gTG2QTO,,Tutti i suoni di gioco predefiniti sono sostituiti dal suono shulker bleh (aka. shulker/ambiant1.ogg)
+,Rg1nw8IW,,"Pacchetto di risorse ufficiale per SpectraEvents, che fornisce modelli 3D, texture e risorse visive utilizzate dai server basati su SpectraEvents."
+,xnajgDJ6,,Pacchetto texture speciale PvP in cristallo di Halloween!
+,1K4g4JF8,,Questo progetto aggiunge un tema Yuno Gasai a Minecraft
+,qq5aqMhW,,"BEST PACK RED EDITION è un pacchetto di texture Minecraft progettato per dare al tuo gioco un aspetto fresco, pulito e vibrante. Goditi grafica migliorata, texture eleganti e un'esperienza di gioco fluida."
+,HRkT4pDh,,Un tweak pulito e gradevole per la texture dello scudo per Minecraft: Java Edition.
+,QXnT1E0h,,"Questo pacchetto di texture ridisegna l'HUD di Minecraft, inclusi cuori, fame, armatura, barra XP e barra hot in uno stile con cui lavoro"
+,fuD84CAZ,,Dai agli oggetti di carta e mappa di Minecraft un aspetto coordinato e coerente con trame ispirate al nuovo design della mappa di Minecraft 26.3!
+,DoJhSsmP,,HUD personalizzato a tema ucraino
+,EWOZUM4s,,hai mai desiderato il fuoco dei drdonuts ORA PUOI!!!
+,EqnfK2ON,,Dona a tutti i minerali di vaniglia un bagliore emissivo.
+,C9VNcsEd,,Pacchetto texture richiesto per il modpack Living Immersive Vanilla.
+,ySnOGF2V,,"Gioca a Minecraft in Fiwo, un linguaggio costruito per essere facile da dire e impossibile da fraintendere. Quasi ogni stringa tradotta."
+,XYqssoXQ,,"I nomi Java di Minecraft come li direbbe un Kiwi: Roast Chook, Hoki, Biscuits, Kete, Chilly Bins e Dinghies, oltre all'ortografia neozelandese. Sottile, leggermente sopra le righe. Solo nomi, nessuna trama."
+,ZxGUgACz,,Creeper amichevole con il supporto di Fresh Animation
+,DW6jsmyg,,"Riduce la carica del vento al 40% in modo che la nube esplosiva smetta di bloccare la visuale in PvP. Leggero, in stile vaniglia, 1.21+."
+,z2UBNPeQ,,Crea: incendi traumatizzati traumatizzano i bruciatori...
+,1DIgfMtK,,Conferisce a Ivy un aspetto reinventato per adattarsi a un modpack medievale.
+,92GvgAvY,,cambia il dipinto nelle FC Mobile Card
+,Y5C8x7ji,,Questo rinnova il totem in una texture 64X
+,Fk70ZNYZ,,crea la skin dei totem SuperMJ767 e quando fai scoppiare il tuo totem suona 'MJ può trovarlo? SUPER RICERCA' ogni volta che muori dice 'MJ l'ha trovato!' (ho anche aggiunto schizzi personalizzati)
+,ZPQGlRJT,,"Un semplice pacchetto di risorse 16x che migliora la visibilità dell'estrazione mineraria aggiungendo contorni luminosi a tutti i minerali, incluso uno blu ai detriti antichi per una migliore visibilità"
+,91OMUAmL,,"Un semplice pacchetto di risorse 16x, che ti assicurerà di non cadere o rimanere mai più intrappolato nella neve farinosa"
+,7DTKBXvr,,"Sostituisce i Golem di rame con 10 varianti casuali di Gnomi da giardino, complete di audio personalizzato e texture in stile Excalibur."
+,1RjZbDXo,,Pacchetto risorse che trasforma le mele Golden in grano
+,vfdRUgFD,,Una riprogettazione del guardiano contorto di Dungeons 2 / Barebones
+,JUWtYEMI,,Una raccolta di texture di armature minimali/discrete per mettere in risalto le tue skin pur mantenendo il fascino estetico dell'armatura. Il pacchetto texture revisiona completamente anche tutte le finiture trasformandole in armature personalizzate!
+,tNAkwkok,,Jingle della stazione JR per Minecraft!
+,EKRteTyJ,,Sostituisce il suono che si rompe della palla di ghiaccio con l'effetto sonoro dell'incantesimo shock di ghiaccio di Deltarune
+,rqasGr35,,Questo pacchetto di risorse rende le spade nel gioco più piccole in modo da non coprire metà dello schermo
+,elQ6Q907,,Un semplice pacchetto di texture per Meglio dell'Avventura! che cambia l'aspetto della braciola di maiale in quello delle versioni successive di Minecraft.
+,Va3BanZa,,Icone Cobblemon di MBCMechachu per la minimappa di Xaero.
+,5DF3hBIs,,Supporto mod per il pacchetto di risorse Cobblemon Interface
+,ARGDWSQq,,Un pacchetto di risorse per l'ultima versione del mod Radical Cobblemon Trainers.
+,YLcccJCk,,Un pacchetto di risorse che cambia i suoni di Minecraft in musica di gioco Pokemon da vari giochi Pokemon!
+,lIDAJAby,,Un pacchetto di risorse che aggiunge semplici animazioni inattive alle animazioni di battaglia per i modelli Cobblemon che non ne hanno.
+,SpgcWKWY,,Fa sì che i minerali di Cobblemon emettano luce. Tessuto e Forgia.
+,60QZU8Md,,Aggiunge la musica originale della battaglia Pokemon da utilizzare con la versione 1.4 di Cobblemon!
+,vtFYGarZ,,Ti dà la vera sensazione dei Pokémon in Cobblemon!
+,xk007MaS,,Un pacchetto di risorse che sovrascrive i dischi musicali vanilla con la musica Pokémon.
+,7OFEgDS3,,Modelli 3D per tutte le Poké Rod 1.6 di Cobblemon
+,u4iPx1Dr,,Aggiunge le icone Minecraft combinate con la minimappa e la mappa del mondo di Fresh Animations Xaero
+,odZZdRCE,,"Hai sempre desiderato giocare a Mega Showdown con AllTheMons? Bene, questa è la versione che stavi aspettando! Maggiori informazioni nella descrizione."
+,O2zhH8n8,,"Erbe più soffici! Disponibili versioni in stile X alto, basso o originale, nonché un mix delle tre per un equilibrio ottimale tra grafica e prestazioni. Ottieni la versione completa su Patreon!"
+,8Ly9MKJa,,Per tutte le tue esigenze di cattura! Goditi più brani dei giochi Pokemon che riflettono i biomi che esplori!
+,TAIMVZCL,,Anima i giocatori nello stile di Fresh Animations. Un'estensione ufficiale della FA.
+,BJoffwm5,,Texture rifatte per la mod Comforts per farle sembrare fedeli al moderno Minecraft
+,ubCG349l,,L'add-on aggiunge Pokémon che non sono ancora stati modellati e rianimazioni ad alcuni Pokémon di cobblemon
+,nphazg3u,,| un pacchetto di risorse Cobblemon che fa sembrare gli Hisui Bias Starters come la loro evoluzione finale
+,5vRvzDPO,,Un datapack di Cobblemon realizzato da DiEn.
+,b8PVSzJC,,Le tue finiture di armatura preferite ora compaiono nel tuo inventario! Funziona con Vanilla 1.21.5+ ⚔️
+,tPtjib62,,Your favorite armor trims now show up in your inventory! Works in Vanilla 1.21.5+ ⚔️
+,khMbd0K1,,Il pacchetto di risorse più popolare di Hypixel Skyblock. Ora disponibile per 1.21.11 e 26.x!
+,chI5vWhB,,"Questo componente aggiuntivo aggiunge una varietà di sfondi dalla generazione 3 alla generazione 9 a Cobblemon, tramite i nuovi sistemi aggiuntivi per sfondi."
+,PgpTtNoI,,Rende i raccolti di Minecraft 3D
+,TC6XISro,,"Ti presentiamo le Eeveeluzioni ufficiali rimodellate, ora animate e più espressive che mai."
+,fR0AN6tJ,,"Aggiunge più sfondi a Cobblemon, sia dai giochi, dalla community che dal gioco di carte!"
+,UinPYBF7,,Cambia i suoni di Minecraft con un nuovo stile di suoni più realistici.
+,CmEN0T1m,,Vasi da fiori dettagliati con design vanigliati e più varietà
+,ajENsjSi,,"Questo pacchetto di risorse include cappelli personalizzati e skin dei giocatori per la maggior parte dei personaggi giocabili dei giochi Pokémon della serie principale dalle generazioni 1-8, perfetti per i server di gioco di ruolo o con gli amici!"
+,i05p3PCW,,Colora la vecchia texture del netherrack per renderla un po' più facile da guardare.
+,SEt2q8cl,,Aggiunge 43 suoni extra che gli abitanti del villaggio possono fare! Mantieni l'atmosfera vanigliata rendendo i villaggi più vivaci.
+,sA6eDnQN,,Piccolo pacchetto di risorse per la visione notturna per Polytone o OptiFine
+,uBBepXuH,,Anima varie texture degli oggetti
+,OhzX8kDf,,Un pacchetto di texture che aggiunge animazioni sprite per oggetti commestibili e bevibili.
+,P4Y2W7Ny,,Rende gli Illagers di Drodi compatibili con Fresh Animations!
+,seu4hXOx,,Trasforma [Facciamo] Conchiglie in spiaggia in 3D!
+,6gN7YVi7,,Il nuovo look delle copertine dei libri incantati
+,NVBMhec4,,Hyper Punchy è una funzionalità di animazione per punchy
+,G5rf50k2,,"Modifica l'interfaccia utente in uno stile pulito e sottile ad alta definizione, coprendo tutti gli elementi dell'interfaccia utente vanilla e molte utili mod client."
+,kdch0Jxf,,"Pacchetto dati Vanilla Guns multigiocatore e di sopravvivenza, molte versioni a partire dalla 1.17, aggiunge oltre 50 pistole e 4 granate, tutte con modelli e suoni personalizzati!"
+,mbndKTrW,,"Non ti piacciono i semplicistici berretti bidimensionali e piatti di Cobblemon? - Beh, potrei avere proprio quello che ti serve!"
+,p6lVqTvA,,"Un pacchetto di risorse creato per il server Hypixel che integra tutto SkyBlock, Bedwars e molto altro ancora!"
+,7WGFjJcv,,Aggiunge ulteriori segni a Cobblemon e migliora alcuni già esistenti!
+,lctgpCsu,,Aggiunge un assortimento di dettagli extra ai mob per Fresh Animations. Un'estensione ufficiale della FA.
+,I1HDemew,,"Un pacchetto di texture PvP personalizzato di Spunky Insaan, progettato per migliorare la tua esperienza PvP e SMP di Minecraft."
+,dIyWZMgP,,Aggiunge il vetro collegato senza le striature al centro
+,23O9JVMV,,Anima entità non mob nello stile di Fresh Animations. Un'estensione ufficiale della FA.
+,Nyfj98b5,,Collega blocchi simili a percorsi con la mod Continuity
+,srJbhHkf,,Zaini Sofisticati ma Creativi!
+,X4S78Ho4,,Aggiunge lanterne 3D a Minecraft e l'effetto Holding compatibile con Punchy
+,NfszI0rL,,"Pacchetto di risorse per Stellarity. Contiene texture per tutti i suoi oggetti, oltre ad alcuni altri miglioramenti per una maggiore immersione."
+,TvWmhogr,,Totem dell'immortale di Minecraft ma con la skin di Ycn!
+,puv572Yb,,Totem immortale di Minecraft ma con la pelle di Wemzies!
+,NShVP5Cn,,Totem dell'immortale di Minecraft ma con la skin di xSpleeF!
+,bfx4YWAA,,questo pacchetto di texture rende la tua GUI verde e aggiunge animazioni ad alcuni elementi
+,d1ai0jG2,,ChineseLocalization4TheBrokenScript
+,iSDqZQbE,,"Un TexturePack per Bedwars, ottimizzato per Twerion Bedwars."
+,VpAHTcnp,,"Mob migliori con design più scuri, ispirati all'artigianato e una nuova identità visiva di ZenoCraft"
+,h1VZfZYb,,"Un pacchetto dati che migliora l'ecosistema oceanico e fluviale di Minecraft aggiungendo nuovi mob, blocchi e un nuovissimo boss oceanico. Le nuove creature marine includono orche, squali, storioni, meduse, pesci gatto e tonni"
+,9RbVleNe,,Questo è il mio primo pacchetto in assoluto. Ho cambiato leggermente la trama dell'armatura Netherite dandole un accenno di blu perché mi piace il blu. pacchetto cpvp
+,a4m4CJZu,,"Una rivisitazione del classico mod Clay Soldiers, ma in formato datapack!"
+,gx2HeuWD,,"Una continuazione ad alto impegno di Programmer Art, che copre le risorse da 1.13-1.21+"
+,V6r1i9E0,,Smooth8x è un pacchetto di texture Minecraft 8x8 che migliorerà l'utilizzo della V-RAM o addirittura migliorerà l'FPS per PC di fascia bassa. È anche un pacchetto di texture per chi vuole sperimentare Minecraft in un modo nuovo.
+,kTZ8PIEt,,Modifiche all'interfaccia utente minimalista!
+,yVNHxuYk,,Un meraviglioso pacchetto di risorse con texture semplicistiche e nuovi modelli 3D
+,T9hqZOJH,,Trasforma le cornici degli oggetti negli slot degli oggetti
+,WUq4Lff9,,Le risorse utilizzate nei modpack di Lasting Legacy
+,8BxNWOVt,,"Plugin che aggiunge armi e strumenti personalizzati con meccaniche uniche: Katana, Falce, Spadone, Scalpello, Arco, Lancia, Ancora, Coltello da lancio e Scudo."
+,iR7IweC2,,Hai mai desiderato avere la possibilità di provare Bliss SMP?
+,kVoY9J15,,Hai bisogno di più stile nel tuo mondo? Trasforma i tuoi Golem in macchine di sicurezza adatte. Per proteggere te e le tue cose con stile.
+,4VFOmWQu,,"Contiene tutte le risorse necessarie per il plug-in Pedestal Engine: modelli di piedistallo, menu e grafica delle descrizioni comandi. Richiede il plugin Pedestal Engine per funzionare."
+,cwOiwI9x,,Pacchetto di risorse molto maledetto con vari suoni divertenti.
+,pznjsRpL,,Un pacchetto di stile rinnovato per Minecolonies per GateHouse (Minecolonies) e Caravan (Minecolonies Caravans).
+,7rWJ0OPH,,Questo pacchetto di risorse sostituisce il cibo normale con il fast food
+,4yqWD4Qr,,Questo pacchetto di risorse sostituisce i soliti fiori 2D con fiori 3D
+,1I5uGD0q,,Cieli realistici mozzafiato e ad alta definizione progettati per elevare la tua atmosfera di Minecraft con straordinari cicli diurni e notturni.
+,wpLqd0xF,,Texture di scudi a basso profilo che migliorano la visibilità e il gameplay PvP.
+,oAJ1yijO,,Trasforma l'interfaccia utente di Minecraft in un tema elegante e scuro che è delicato sui tuoi occhi
+,v7n1ZsFg,,Effettua il backport delle texture per migliorare l'esperienza ViaBackwards
+,lYp6oiT3,,Questo componente aggiuntivo di Cobblemon aggiunge o rianima modelli che non hanno animazioni o che non sono altrimenti nel gioco e nessun altro componente aggiuntivo come uno (a volte)
+,zowFcuEX,,"Una versione del pacchetto di risorse 'Tasty Items' che funziona correttamente con la mod 'Hold My Items', aggiungendo animazioni di consumo al cibo e ad altri materiali di consumo"
+,tkUFMI9h,,Una revisione dell'interfaccia utente personalizzata ispirata a Kaguya Shinomiya.
+,Ju3tb4df,,Totem chibi Kaguya animato dell'immortale per Minecraft 1.16.2-26.4.1
+,GTf4s4Fw,,"Even Better Enchanted Books è un pacchetto di risorse che conferisce a ogni incantesimo una texture migliore e unica per i libri incantati, il tutto in uno stile vanigliato pulito."
+,XyU8dexv,,Totem animato chibi Asuna di immortale per Minecraft 1.16.2-26.4.1
+,2lVuIt5Y,,Texture minimaliste 8x ultra pulite progettate per il massimo FPS e fluidità senza sforzo.
+,k13zNOEi,,Questo pacchetto di texture sostituisce i dipinti latenti di Minecraft con nuovi o semplicemente aumenta la risoluzione dei dipinti esistenti.
+,gYA1yat2,,Aggiunge fiori alle colture completamente sviluppate
+,jO2ajNmZ,,Un pacchetto di risorse Minecraft per rendere tutto PIÙ RUMORE nel gioco.
+,95GWtET1,,"Per PvP e minigiochi ad esempio: BedWars, SkyWars, Survival Games, The Bridge, Duel."
+,bAO2sCFV,,Rende il Totem più piccolo e basso per un migliore PvP.
+,CJ92zqXH,,"Pacchetto risorse Minecraft simile a shader: cieli personalizzati da 5.000, illuminazione atmosferica, ombre e acqua HD: non sono richiesti shader pesanti."
+,SEoBxKl3,,Aggiunge vetro più trasparente a Minecraft vaniglia.
+,vMEPkDDU,,Aggiunge le icone sulla minimappa per i draghi e le uova dell'Isola di Berk con il supporto per vari componenti aggiuntivi.
+,so8eswEe,,Aggiunge animazioni con occhi lampeggianti a vari oggetti e blocchi di Minecraft mantenendo lo stile vanilla.
+,6YnyDI0w,,Questo progetto aggiunge le famose BR481 e 483 della S Bahn di Berlino
+,WYz1F6TR,,Un pacchetto che mira ad aggiornare le texture rimanenti pre-1.14!
+,fgTdengM,,Ottieni la massima luminosità in Minecraft con il pacchetto di risorse Bright Plus.
+,bImyXJtk,,Aggiunge fiori ciano in modo casuale alle viti!
+,KVKxVFF1,,Aggiunge fiori gialli in modo casuale ai rampicanti!
+,IkDzy9pY,,Aggiunge fiori blu in modo casuale ai rampicanti!
+,ePECpmWo,,Aggiunge fiori rossi in modo casuale alle viti!
+,PcDjkBmq,,Aggiunge fiori vibranti multicolori alle viti!
+,dFZW2Ujb,,Aggiunge fiori viola in modo casuale ai rampicanti!
+,eVLlfxG8,,Aggiunge fiori color pesca-arancio in modo casuale ai rampicanti!
+,2UogqCRP,,Aggiunge fiori rosa in modo casuale alle viti!
+,86VFJxsY,,Aggiunge variazioni di foglie dai colori autunnali alla lettiera delle foglie!
+,mXgQghQa,,Pacchetto risorse Minecraft fotorealistico
+,989hkeoE,,Aggiunge rotazioni casuali ai vasi di fiori e a tutti i fiori in vaso
+,It1UKgih,,Lanterne ruotate in modo casuale!
+,Z5UMErsn,,"Questo pacchetto di risorse ripristina i modelli e le trame di Baby Zombie, Baby Husk e Baby Drowned da Minecraft 26.1 Snapshot 7."
+,ea6JALo0,,Aggiunge diversi colori di fiori alle viti!
+,YGhWrDyj,,Supporto PBR per texture vanilla
+,zgUTp0cx,,Rende la sopravvivenza e i boss molto più difficili.
+,R78MLYYh,,La GUI di Pixel Perfection Fidelity 2.0
+,s1h6xKZX,,"Basato sull'aspetto classico della GUI di Pixel Perfection, originariamente di XSSheep. Nuova GUI Pixel Perfect migliorata!"
+,lT0ZShjz,,Questo è un semplice pacchetto di risorse che sostituisce il totem con un boccale di birra
+,3eJtEgQ1,,64 texture realistiche in stile Faithful con supporto PBR
+,qVHKXQkK,,"Un pacchetto di texture incentrato su un modello vaniglia stilizzato, ma che dà comunque un tocco diverso all'aspetto del gioco con oggetti, mob e gui."
+,vwzQX3Uy,,Un port datapack del mod origini.
+,GxioaMsJ,,"Un pacchetto di risorse PvP personalizzato 512x512 creato con Paint 3D, progettato per dare al tuo gameplay un aspetto pulito e migliorare le prestazioni generali."
+,6MkxGV0l,,Sostituisce i suoni di esplosione predefiniti con 8 nuovi suoni di cannone
+,Wo2emE6s,,Aggiunge occhi super realistici alle pecore..
+,GSXni6HL,,Cambia lo sprite 'Java Edition' nella schermata del titolo con il nome del drop corrente!
+,Z1p3OSSQ,,Marine Core invece di Heart of the Sea..
+,NK3EBini,,Nylium rotante per Vanilla Minecraft.
+,pc5qdJGU,,"Rende le lucciole rotonde, in un certo senso.."
+,urI9ZBAf,,Rame reinventato per Vanilla Minecraft.
+,PbHLCt6N,,Cambia il nome dell'Happy Ghast in Ghastling.
+,rqztYLqT,,Aggiunge diversi vasi da fiori per alcune piante.
+,uq1le6wB,,Aggiunge un piccolo alieno grigio come Totem dell'Immortale.
+,vZuc3vdZ,,Aggiunge un cielo personalizzato pixelart. Dalla perfezione dei pixel di XSSheep.
+,Ip0tzMWu,,Sole e luna arrotondati per Vanilla Minecraft.
+,a5anTwj0,,"Questo TexturePack è 1.20+ ma è compatibile con 1.21. Non è ancora completo e questo texturepack è più simile a Vanilla+ con materiale Gold City, al momento sono aperto a suggerimenti 'weissucks' su discord."
+,Ryr0MfjG,,Aggiunge un simpatico totem axolotl. versione 3.0 uscita..
+,9aMolZYe,,Pacchetto di risorse in vetro specless di Minecraft.
+,vG2qdzbn,,Pacchetto di risorse in vetro minimalista di Minecraft.
+,Aocdq9Pw,,"Rinomina strumenti e armi Vanilla per sbloccare oltre 100 modelli personalizzati: Claymore, Katana, Falci e altro ancora. Non sono richiesti mod o pacchetti dati."
+,rgycA1d8,,Pacchetto risorse in vetro senza bordi Minecraft.
+,tWo5ozuf,,Pacchetto risorse font Minecraft 32x.
+,2yjoUWVJ,,Pacchetto di risorse GUI trasparente moderno di Minecraft.
+,frGHdTp1,,Aggiungi vari cappelli e armi a tema Pokémon al tuo gioco!
+,c6vpnADq,,"Cornici per portali 3D Nether personalizzate create da Neythox, che aggiungono profondità e dettagli preservando trame e colori originali."
+,TvOutGsR,,"Un pacchetto di texture pulito e premium a tema Mezzanotte con GUI nere profonde, design a stella bianca, texture PvP personalizzate, animazioni fluide ed effetti visivi discreti."
+,FR9sTljN,,Un pacchetto di risorse 3D completo nello stile originale di Minecraft!
+,bLpy3pNK,,"Texturepack Spearmace e Cpvp, Themen attorno al tavolo degli incantesimi di Minecraft. Bianco"
+,B8a9Yvbv,,Adatto sia per stili di gioco PvP che PvE. Pacchetto Megan Fox Smp
+,5SGHsOFX,,"GlassUI sostituisce i classici pannelli grigi con vetro smerigliato traslucido: bordi luminosi morbidi, riflessi tenui, angoli arrotondati. Il mondo rimane visibile dietro i tuoi menu e inventari, quindi l'interfaccia sembra più leggera senza intralciarti."
+,1sSGrZAl,,"Pacchetto di risorse PvP Crystal pulito, a basso fuoco e adatto agli FPS per 1.21.x."
+,rFNrrosm,,"Questo progetto toglie i ciottoli dalla famiglia dello sporco (erba, terreno agricolo, ecc.)"
+,BkXs8juT,,Ristruttura tutti i blocchi di resina per renderli più lisci!
+,8Su3Umf1,,"Mira a rimasterizzare tutti i suoni, le particelle e le trame (non le effettive nuvole volumetriche)"
+,GFteLIgi,,È collegato al mio plugin AbyssSMP per vedere le armi nel gioco.
+,k3PL9Gs8,,Questo pacchetto di risorse rende più facile vedere se i tuoi raccolti sono completamente cresciuti! (Utilizzando texture di ritaglio personalizzate :o)
+,fdrXXTte,,Effettua il backport delle lingue dalle versioni moderne
+,p4GaFiBb,,"Un totem personalizzato Mei Mei, il gatto McDonald's."
+,8Y65mkiQ,,"Dolce nevicata al posto della pioggia, frammenti di ghiaccio sul terreno, golem di neve realistici e cappelli di Babbo Natale sulle zucche."
+,aVShu3hQ,,aggiunge le volpi dei cervi dallo show Netflix Hilda. Questo progetto è in fase di sviluppo molto iniziale e per lo più interrotto.
+,GUCVEcwk,,Pacchetto texture CPvP pulito per PVP
+,bgrKjA1M,,Regala occhi arcobaleno al tuo Totem dell'Immortale!
+,d5F8o6DD,,Pacchetto di risorse per il furto del plugin
+,kQXFuauQ,,questo è solo un altro pacchetto PvP ma con alcuni oggetti strani a cui non pensi spesso come le perle di ender e gli occhi di ender
+,PLocwkGF,,Connected_PBR为机械动力:创意传动模组添加了PBR效果 Connected_PBR aggiunge effetti PBR alla mod di Minecraft Connected.
+,qsRwflSM,,"Questo pacchetto aggiunge differenze visive per le forme Drago, Lotta, Volante, Terra, Fantasma, Roccia e Acciaio per le specie Typecast nel pacchetto Fakemon di Laser. Ogni forma ha texture regolari e lucenti. senza questo pacchetto, questi tipi sembrerebbero il tipo normale"
+,r1rUUN3P,,"Le spade sono state accorciate, rendendole migliori per il PvP."
+,jfvQWTlz,,"Trasforma i cavalli in Geet, la scimmia gatto!"
+,tsbjcggC,,"Blocchi e minerali semplificati ad alto FPS, strumenti/spade da ghiacciaio, fuoco/scudo basso, totem piccolo e mirino personalizzato"
+,VyGNCDGt,,Scava con la pala s̶p̶o̶o̶n̶ attorcigliata.
+,ixrooYA4,,Frostbite PvP [16x] - Christmas Edition è un pacchetto di risorse Minecraft Java 26.3 competitivo e poco ingombrante in stile invernale e natalizio.
+,JLn7F4Uj,,Un bellissimo pacchetto di texture Minecraft a tema invernale con un'atmosfera innevata a tema Aurora e un cielo accogliente.
+,80LX6i4k,,"cambia la polvere da sparo in polvere nera e funziona con accessori aggiuntivi, è prevista la sostituzione della canna della polvere nera per TNT."
+,fq03ctJO,,Rende i minerali più facili da differenziare l'uno dall'altro
+,zZWXrh2z,,Un pacchetto di risorse che trasforma gli abitanti del villaggio nei tuoi pony preferiti!
+,bysAtce7,,txt per minectaft da 1.21 a 26.3 che rende il tuo schermo Cpvp molto più chiaro e visibile!
+,feeZDsRM,,Sostituisci l'immagine 'Edition' in modo che dica Rust Edition. Per coloro che vogliono che nella schermata del titolo sia scritto 'Rust Edition' invece di 'Java Edition' o qualcos'altro. Alba o orizzonte o storno.
+,1Q0piPds,,"Questo è un pacchetto di texture che ho realizzato per Bedwars. Alcune delle cose che ho realizzato sono armi, strumenti, cariche di fuoco e mele d'oro. (Non realizzato da ai)(Il mio primo pacchetto di texture)"
+,shV76TxJ,,"Animazioni più fresche per mod come AdventureZ, Oblivion e Untamed."
+,vM4Bwlf8,,"Questo pacchetto di risorse trasforma tutte le coperte delle armature dei cavalli in nere, ad eccezione della Netherite che diventa bianca."
+,pXayQp6r,,"Un pacchetto di risorse PvP 16x pulito e ad alto contrasto. Colori nitidi, elementi leggibili e una revisione completa del terreno."
+,dNQFROjc,,NekoECO ha modificato il pacchetto di lingua cinese per Neo ECO AE Extension!
+,Rp1DT2ZB,,"👽 Green Aliens è un pacchetto di risorse divertente e leggero che trasforma le skin predefinite dei giocatori di Minecraft in alieni verdi! Funziona su Minecraft 1.21 e versioni successive non richiede modifiche ed è completamente lato client. Non tutti i giocatori si trasformeranno in alieni verdi, risolto a breve."
+,rL1D9Yhh,,Modelli 3D per chiavi di dungeon e taverne
+,cKTme7Zw,,"Questo è un pacchetto di risorse per barche F1 2021 di AdamixGaming, Jerpix e NotGatoz"
+,aWfrF5y8,,"GUI di inventario gotico scuro con un castello, un albero e un'ametista"
+,am9DdEkH,,'A chi piacciono le api - stimulvibe'
+,8dKlaT5q,,Un pacchetto di texture hotbar nero e grigio pulito e minimalista.
+,qlJOruu0,,"Uno strato di saturazione blu pulito per AppleSkin, progettato per abbinarsi ai pacchetti di texture PvP blu. 💙"
+,YPu7LWvG,,Aggiunge contorni ai blocchi difficili da individuare e migliora la texture di alcuni ingranaggi necessari per il PvP modificando la grafica degli strumenti e centrando le texture e aggiunge una migliore visibilità per ragnatele e neve farinosa. Cambia i colori visivi ed è adatto per i bedwar
+,Vv6MqPzj,,Un pacchetto di texture PVP ottimizzato per un'esperienza semplice e allo stesso tempo fantastica ;) - Made By Nakre3
+,AdQz8uPA,,questo pacchetto di texture cambia le texture di Throwing Discs in texture OG.
+,CxBtc0qK,,"Se ami il colore rosa, è la scelta migliore"
+,B8eCfOC4,,Rende blu le icone rosse in Axiom!
+,8vv0SEOx,,"Cambia l'aspetto del sole in Minecraft! Questo pacchetto di risorse aggiunge eleganti occhiali da sole al sole, rendendo il tuo mondo Minecraft un po' più divertente. Creato da TBMH40."
+,U6p33CU0,,"Dotato di armi dallo stile personalizzato, armature ridisegnate, texture di oggetti uniche e vivaci dettagli visivi, Astral Strike conferisce al tuo gioco un aspetto pulito e distintivo."
+,roIL6GNT,,Lingua coreana delle istantanee
+,oHKuItcI,,"Questa è la mazza di Melstroy, che ha usato per rompere il finestrino con una Rolls-Royce."
+,8DuTiLyD,,"Uno strato di saturazione rosso pulito per AppleSkin, progettato per abbinarsi ai pacchetti di texture PvP rossi. ♥️"
+,i5FfY6y3,,Carote dorate ma sono ROSSE!
+,q7ZYMpSr,,Aggiunge materiali PBR alle texture! Davvero brillante.
+,7l5gWSpJ,,Il mio piccolo pony sempre al tuo fianco
+,dltMkVm0,,"Questo pacchetto di texture rosa di Minecraft conferisce al gioco un aspetto carino e colorato. Cambia blocchi, oggetti, armi e armature in diverse tonalità di rosa. Perfetto per i giocatori che amano il rosa!"
+,vpXpCtPg,,"La versione Java del giapponese viene ora visualizzata in un formato fluido e di facile lettura, simile alla versione integrata. Carattere giapponese liscio in stile Bedrock per Java Edition."
+,kzh0LXXB,,"Ombreggiatura bicolore per ogni lettera in Minecraft, inclusi ASCII e cinese, con testo in grassetto pulito."
+,fzAPxBw5,,Ridimensiona il Sole e la Luna al 50% delle loro dimensioni originali.
+,N6Ed32AR,,Un pacchetto di risorse leggero per un'esplorazione più chiara dell'oceano. Rimuove la tinta di sovrapposizione dello schermo subacqueo
+,gaGsARYT,,"Segnali di pietra rossa (MC 26.3, di Mizols): mostra l'esatta intensità del segnale (1–15) sulla polvere di pietra rossa con numeri bianchi nitidi e una sfumatura di colore a semaforo dal rosso (1) al giallo (8) al verde (15)."
+,DCFdcMQi,,"Better Particles è un pacchetto di risorse Minecraft: Java Edition pulito e incentrato sull'utilità, progettato per massimizzare la chiarezza del feedback di combattimento negli incontri PvP e PvE frenetici."
+,JZwIG3hN,,Un panorama personalizzato per il menu principale di Minecraft. Sostituisce lo sfondo predefinito della schermata del titolo con un nuovo aspetto. Di NotHeartYT.
+,k7LlCqtC,,!!Grazie a Chuzume!! Ho fatto in modo che la tua pelle rimanga visibile anche quando indossi un'armatura.
+,fPiYqgG3,,"Icone a blocchi 2D, visibilità ridotta... Pacchetto dati HUD alimentare in grado di visualizzare la fame e la saturazione che un prodotto alimentare può fornire."
+,Rxn37Ny3,,Questo è il mio pacchetto di texture completamente luminoso
+,gOd9nOmV,,"Un port non ufficiale del pacchetto di risorse della mod IllagerBlabber che dà voce a saccheggiatori, evocatori e vendicatori in Vanilla Minecraft."
+,1tthiUyo,,Questo pacchetto di risorse aggiunge un totem Yuuri con un suono personalizzato. Yuuri proviene dall'anime Girls' Last Tour.
+,2nFGnZ3Z,,"Pistola Mu!!! rimarrai sorpreso, lo prometto."
+,E8ghiY6L,,Aggiungi texture HK su oggetti e armi (non finito) Per favore dicci se ti piace il bigan del nostro pacchetto
+,VEMmgiIf,,questo aggiunge strumenti 3D simili ad azioni e cose e questa è la versione 3D degli strumenti classici migliorati.
+,kSpZutVY,,"Un pacchetto di risorse PvP vibrante e ad alta saturazione con oggetti PvP ridisegnati, diamanti verdi, totem scuri, cristalli più levigati, portali del Nether blu e molti altri miglioramenti visivi!"
+,SO9tEBuX,,Fuoco basso per PvP e sopravvivenza.
+,lTP9YhR7,,ResorucePacks per ScalperTCG con 71 collezioni e oltre 12500 carte
+,JTw5UrzR,,ResorucePacks for ScalperTCG with 71 collections and 12500+cards
+,sIxBbSVg,,ResorucePacks for ScalperTCG with 71 collections and 12500+cards
+,eJsDnekl,,"Rinomina un tridente in 'Mjolnir' e diventa il martello di Thor: inventario, impugnato e lanciato. Richiede EMF, ETF e CIT ricuciti."
+,8y7YtRhK,,"questo pacchetto migliora la tua esperienza PvP, ad esempio rendendo trasparenti il ​​tuo inventario e la hotbar, rendendoli più facili da vedere. Aggiunge descrizioni al cibo, ai fuochi d'artificio ecc... Questo pacchetto è ancora in fase di sviluppo quindi aspettati dei cambiamenti."
+,XO2ESi0J,,Un semplice pacchetto di texture che rende il mirino perfetto | di Kizow |
+,8JokPmAa,,Un pacchetto di risorse FullBright solo Vanilla per Minecraft Java Edition.
+,6DhmSgBX,,Questo pacchetto di risorse trasforma il disco musicale di Tears nel tema dell'inseguimento 1x1 di Crazyblox!
+,fXewKVb8,,"Modalità oscura per l'interfaccia utente di Minecraft Java Edition! Caratterizzato da design moderni ed eleganti, 0 utilizzo dell'intelligenza artificiale, finora 4 ore di duro lavoro e un'interfaccia utente a tema scuro!"
+,D3xTiD7a,,Questo pacchetto di risorse rinnova la vecchia tonalità di colore ametista e rende ametista tutti gli oggetti Netherite
+,nR9Re808,,Questa è l'interfaccia panoramica principale che ho realizzato per il mio pacchetto mod.
+,M6MPBhar,,Cambia la struttura dei mattoni inferiori in modo che siano simili ai mattoni di pietra.
+,MUqQgnt8,,Pacchetto risorse per il pacchetto dati Minegenics che trasforma i modelli di lupo in gatti mewgenics
+,GnsCrSSZ,,Aggiunge la texture Cabbit sul coniglio marrone
+,RMgJktQl,,Un pacchetto di risorse per il mio mod / datapack Tutti gli articoli
+,QJGQQXWC,,Componente aggiuntivo non ufficiale che inserisce oltre 300 Digimon diversi nel cobblemon (solo come sprite Vpet poiché non posso creare modelli per tutti)
+,7Wv07xUx,,Ispirato al fiore degli occhi del giardino pallido.
+,7Wr4wcAi,,Pacchetto texture Quello è grigio
+,7JL9Ospa,,"Un semplice pacchetto di risorse PvP con texture, armi, oggetti e animazioni personalizzate"
+,7G89h6nX,,Un pacchetto texture spada unico e speciale che aggiunge nuove texture e spade più piccole per i pvpers.
+,7En7GMTk,,Questo pacchetto di risorse trasforma il supporto dell'armatura in legno di bambù (bastoncini)
+,75OAYOvD,,Un pacchetto di risorse che rende il grande carro trainato da cavalli in stile vaniglia di Icy's Better Horses!
+,74kjbWcc,,"Ricolora in rosso tutto ciò che riguarda la brezza: il mob della brezza (corpo, occhi, strato del vento), l'asta della brezza, l'uovo di generazione, l'oggetto e il proiettile con carica del vento, l'icona dell'effetto Carica del vento e le particelle della raffica. Il motivo a guglia e il frammento, la pittura a vento e il vento a condotto sono"
+,6ylJPBq2,,"Una modalità oscura per Applied Energistics 2 e i suoi componenti aggiuntivi, che ricolora schermate, blocchi e parti con un elegante tema ardesia."
+,l2nl8HQJ,,Questo pacchetto di risorse migliora i secchi fornendo loro modelli 3D raffinati.
+,dzo7g60I,,Questo è un pacchetto di supporto che converte le texture Lootr Mod per abbinarle al fantastico Excalibur ResourcePack.

@@ -46,7 +46,7 @@ name,modrinth,curseforge,description
 ,nX8FKH9H,749689,哥特中世纪RPG字体
 ,4Tjpn35e,1007509,默认的木材纹理有些无聊且重复。你觉得需要改变吗？
 ,nkIDbx5j,580481,[ 1.13 - 1.19 ] 一个真实且非常连贯的透明玻璃！
-,LBcosBrl,356831,"Not only a retexture, but a texturepack that contains additional blocks, items and biome varieties.  "
+,LBcosBrl,356831,Not only a retexture, but a texturepack that contains additional blocks, items and biome varieties.  
 ,VBRCYdWr,567347,提供具有原版风格的殖民地小屋、方块和物品。
 ,zQHARVIr,455845,STONEBORN是一个简单而独特的UI改造，灵感来自奇幻媒体。
 ,xldhKzjO,927966,是否觉得第九代的精灵太丑且看起来匆忙？这里有一个修复方案！
@@ -321,7 +321,7 @@ name,modrinth,curseforge,description
 ,OrWwrISO,366938,移除所有物品附魔光效
 ,DWUyH6Mk,1096470,16x分辨率资源包，为Ashen 16x与Appleskin添加兼容性
 ,BULmW8dH,697994,Drown的工具调整资源包旨在使原版及模组工具外观更统一并增添多样性
-,Rspf9Ia2,492872,在"酿造台"界面内提供游戏内酿造指南
+,Rspf9Ia2,492872,在酿造台界面内提供游戏内酿造指南
 ,Y7dBqGlW,663524,从零打造的风格化LabPBR材质包
 ,MnivJnH2,1096459,16x小型材质包，为Ashen 16x与高级下界合金添加基础兼容性
 ,4YkvO5Rp,682643,为Minecraft带来清新又熟悉的16x16像素风外观
@@ -417,7 +417,7 @@ name,modrinth,curseforge,description
 ,85Qf7nOT,974032,Modernized textures f或the Storage Drawers Mod
 ,J4cajZTT,850907,Realistic 和modern but still committed to vanilla textures!
 ,wGj3AMfS,979783,Aether icons f或Xaero's Minimap
-,r0TLtRDs,1002854,"Revamp your Minecraft trading experience 使用our market-inspired interface: vibrant red awnings, rustic wooden 结构s, 和authentic charm!"
+,r0TLtRDs,1002854,Revamp your Minecraft trading experience 使用our market-inspired interface: vibrant red awnings, rustic wooden 结构s, 和authentic charm!
 ,1ocOEl1h,1102018,A Green Themed 16x PvP Texturepack
 ,wJgNb2w8,871203,RPG Inspired 生物s!
 ,L85p0yMA,905855,A container GUI replacement mod th在hopes to match menu to every one of Minecraft's colourful interactable 方块s.
@@ -426,7 +426,7 @@ name,modrinth,curseforge,description
 ,78PcooxF,1089178,A Fresh Animations Add-on f或Better Horses!
 ,zeox1uzK,1253055,You dont find crosshairs odd? This 资源 pack fixes this problem 由making crosshair attacks better!
 ,g4bSYbrU,1241234,Recreates Sun 和the Moon in 3D 和is compatible 使用mods th在add sky features.
-,oUuaUFjT,1051529,"This texture gives makeover to all Minecraft swords making swords 更多美丽的和modern, making them take up less of your screen, in other words, this is gre在texture f或you to use in pvp"
+,oUuaUFjT,1051529,This texture gives makeover to all Minecraft swords making swords 更多美丽的和modern, making them take up less of your screen, in other words, this is gre在texture f或you to use in pvp
 ,A57yBY4O,914315,Official 资源pack f或Prominence's 自定义UI.
 ,vz2hVVZC,856606,An addon th在bridges FreshLX's Fresh Animations 使用my Barely Default. This is best Minecraft experience you can have
 ,UoLAbzII,1238490,A Minecraft 资源 pack th在添加3D food models 和eating animations!
@@ -442,10 +442,10 @@ name,modrinth,curseforge,description
 ,9wrMXul2,970498,Shiny PBR textures f或your machinery!
 ,qznifDTe,380413,This 资源 pack 添加a 3D lantern 和torch 到你的hand!
 ,QTqrHaYC,865903,添加一个Darkmode f或the Create Mod Forge/Fabric
-,nvZcjWQN,1089090,"A retexture of mod, Farmer's Delight. Adapted 和made to run alongside Excalibur 资源 pack 由Maffhew."
-,dOV2wnYX,891816,"Textures of 物品, 方块s 和gui in 32x32 extension f或Applied Energistics 2"
+,nvZcjWQN,1089090,A retexture of mod, Farmer's Delight. Adapted 和made to run alongside Excalibur 资源 pack 由Maffhew.
+,dOV2wnYX,891816,Textures of 物品, 方块s 和gui in 32x32 extension f或Applied Energistics 2
 ,iQRsGaVM,635356,No Pumpkin Blur [beta 1.6.6 - 26.2]
-,Gf5qKi6y,1153733,"Clean UI, dense grass, 和自定义sky color."
+,Gf5qKi6y,1153733,Clean UI, dense grass, 和自定义sky color.
 ,ah15eUSk,821727,Just typical 资源 pack th在tries to be faithful 到原始的style of 游戏 在times
 ,uUTTKXJ8,1008488,A Purple Themed PvP Texturepack
 ,g6UiPfKR,905076,Its add Missing 生物s 和Modded 生物s Icons to Xaero's Maps.
@@ -453,12 +453,12 @@ name,modrinth,curseforge,description
 ,l9VrawNM,694653,Give skeletons physics!
 ,v56DDppn,1092434,Get your dopamine rush 和replace boring hit sounds 使用the iconic hitmarker sound (hitmarker not included)
 ,IZyRn6LS,897371,Fresh Animations Compatibility 使用Mobs Refreshed.
-,dkLpFBWR,1057128,"修复issue in 原始的pack, where 附魔 levels above maximum don't have textures"
+,dkLpFBWR,1057128,修复issue in 原始的pack, where 附魔 levels above maximum don't have textures
 ,D9KAZQwX,1082383,Now cows will look much 更多realistic!
-,lY5JwdOp,1348936,"A Vanilla friendly 资源pack, which makes Furnaces 在Minecraft中 更多detailed, smoother 和actually 3D!"
+,lY5JwdOp,1348936,A Vanilla friendly 资源pack, which makes Furnaces 在Minecraft中 更多detailed, smoother 和actually 3D!
 ,K2Q9LnPH,939603,添加c在pokemon to cobblemon. Requires Cobblemon.
-,EwJHG2NA,618200,"Better 盔甲s, knight 盔甲s!"
-,F0xSze0F,872063,"A Resource Pack Th在Makes Minecraft's Iconic Square Moon Into A Circle! It manages to keep same colors, 和almost same texture, as regular moon, just like Enhanced Sun! And it even includes moon phases!"
+,EwJHG2NA,618200,Better 盔甲s, knight 盔甲s!
+,F0xSze0F,872063,A Resource Pack Th在Makes Minecraft's Iconic Square Moon Into A Circle! It manages to keep same colors, 和almost same texture, as regular moon, just like Enhanced Sun! And it even includes moon phases!
 ,iDUHM8rt,1031790,Makes Programmer Art compatible 使用Fresh Animations! (With Extension Pack Support!)
 ,NmEGeLB5,1093200,
 ,Sb5mtr2w,1245351,A Minecraft 资源 pack th在添加3D bucket models!
@@ -470,7 +470,7 @@ name,modrinth,curseforge,description
 ,8d8M3Qoz,461745,Make your 世界s feel much lively 和much fuller!
 ,doORjuN5,455882,A Realistic PBR Texture Pack F或Minecraft Java Edition
 ,Aik1ReoK,1021263,
-,dJ0i9p1N,783566,"A modded GUI compatibility add-on f或Stoneborn, which 添加support f或over 250 mods."
+,dJ0i9p1N,783566,A modded GUI compatibility add-on f或Stoneborn, which 添加support f或over 250 mods.
 ,fbTZG6SB,1056380,This pack 添加stylized 3d planets to Ad Astra mod!
 ,ja3KYkgc,1131006,A Knight Quest compatibility pack f或Epic Fight.
 ,M7KG4X7U,506496,Giving diversity to particles
@@ -485,37 +485,37 @@ name,modrinth,curseforge,description
 ,ctcDyQTJ,988824,Want 方块s to just break 没有particles? Me too
 ,gUPVFYEV,966855,Unofficial spanish translation f或the Better Archeology mod. 包括all slangs/variations.
 ,RVuHApuv,1379694,更新textures of TFC Ambiental.
-,ZddTMHhl,1241218,"Glowing 矿石s in vanilla Minecraft th在don't require any mods, not even OptiFine 或Continuity, 和work 使用Sodium!"
+,ZddTMHhl,1241218,Glowing 矿石s in vanilla Minecraft th在don't require any mods, not even OptiFine 或Continuity, 和work 使用Sodium!
 ,UrO57mt2,739747,Farmer's Delight theme f或Advancement Plaques.
 ,VuMFO1Oz,1085053,Backport of 1.21.2 (24w33a) Redstone Torch
-,GFYCh249,1085471,"A datapack f或Cobblemon th在添加pokemon 没有an official model, 在a high standard :)"
-,lewweaHO,1076084,"Do you want 更多immersive, 更多interesting, 更多colourful GUIs 和HUD? Than this pack is f或you!"
+,GFYCh249,1085471,A datapack f或Cobblemon th在添加pokemon 没有an official model, 在a high standard :)
+,lewweaHO,1076084,Do you want 更多immersive, 更多interesting, 更多colourful GUIs 和HUD? Than this pack is f或you!
 ,J0bGM0Lw,965614,Makes Lootr chests have Prominence's art style.
 ,c7TYY6zY,1092506,Clear glass 使用cotinuity/optifine
 ,66pREOkb,966846,Unofficial spanish translation f或the Minecells mod. 包括all slangs/variations.
 ,CKt3TjWO,898415,this is pvp pack 和also support pack f或chaos trader datapack 和chaos apple datapack. it can be use as simple pvp pack 和as addon texture pack version are 从1.16-latest
 ,e2vOvRqb,391818,Cartoon 和色彩缤纷的look in 8x8!
 ,9MIstW3S,377388,M矿石 pleasing 到eye!
-,fnWiZtPh,964706,"添加更多zombie variations, compatible 使用Fresh Animations"
+,fnWiZtPh,964706,添加更多zombie variations, compatible 使用Fresh Animations
 ,gpB2hGsz,846301,Brings back 旧的alpha fog!
 ,wmps0BbU,1102010,A Purple Themed 16x PvP Texturepack
-,PvorqFZK,433396,"This modpack was created to replace MUSIC only on minecraft, f或a 更好的playing experience. Lets face it minecraft music can get boring 和some music can be annoying. 包括music 从the Stargate Series, music 从Free Stock Music!"
+,PvorqFZK,433396,This modpack was created to replace MUSIC only on minecraft, f或a 更好的playing experience. Lets face it minecraft music can get boring 和some music can be annoying. 包括music 从the Stargate Series, music 从Free Stock Music!
 ,KLw2nTFF,974895,PBR 资源 pack f或The Aether Mod
 ,vUbGnkNv,1000607,A pack th在revamps Minecraft's Bosses!
 ,Q1DELmr6,916842,A pack th在makes AL's Skeletons Revamped compatible 使用Fresh Animations 由Fresh_LX!
-,kNBBebkY,1080098,"make leaves in fast graphic setting looks better, also work on fancy graphic"
+,kNBBebkY,1080098,make leaves in fast graphic setting looks better, also work on fancy graphic
 ,UTpAK1X9,885626,This pack 移除the pumpkin blur 和lowers fire overlay
-,DaTwFRHK,389212,"Add-on f或UltimaCraft, which 添加bushy leaves 和falling leaves animation"
-,aXfyrEe6,1137133,"A ressource pack th在changes gravel, blackstone, magma 方块 和nether 矿石 textures to netherrack to mine easily netherite/ancient debris in lava."
+,DaTwFRHK,389212,Add-on f或UltimaCraft, which 添加bushy leaves 和falling leaves animation
+,aXfyrEe6,1137133,A ressource pack th在changes gravel, blackstone, magma 方块 和nether 矿石 textures to netherrack to mine easily netherite/ancient debris in lava.
 ,WcfyE2qJ,535560,
 ,q07DQAXj,1081907,The PVP Crosshair texture was developed especially f或Minecraft 玩家s looking to improve their performance in PvP combat
-,29CObK6J,870121,"Coven is 资源 pack 使用full PBR support, Parallax, 和does not require Optifine! It is recommended to use Iris."
+,29CObK6J,870121,Coven is 资源 pack 使用full PBR support, Parallax, 和does not require Optifine! It is recommended to use Iris.
 ,7GSwMeoa,965613,移除those annoying scarecrows th在spawn every few 方块s.
 ,71ctNY6u,373804,PBR add-on f或UltimaCraft. 添加Optifine shader support f或textures using LabPBR format.
 ,8earkiWo,1111895,Transform your Minecraft experience 使用Full Brightness!
-,wJkMxmyK,563837,"Vanilla+ 使用QOL enhancements, tweaks 和bug fixes"
+,wJkMxmyK,563837,Vanilla+ 使用QOL enhancements, tweaks 和bug fixes
 ,cTm36Ih9,695817,A 方块y model f或the go在horn 物品
-,Pb23xuCB,1063734,"3D Farm is visually stunning texture pack f或Minecraft th在transforms various plants into beautifully detailed 3D models, enhancing your agricultural 和gardening experience."
+,Pb23xuCB,1063734,3D Farm is visually stunning texture pack f或Minecraft th在transforms various plants into beautifully detailed 3D models, enhancing your agricultural 和gardening experience.
 ,gFIgesW5,627317,Making Bare Bones 更多玩家-friendly (e.g. leafier leaves).
 ,rm3plbH7,566827,White 和clear GUI
 ,iC3aDZwb,957963,修复issues when combining Epic Fight 使用Iron's Spells 'n Spellbooks 盔甲.
@@ -528,7 +528,7 @@ name,modrinth,curseforge,description
 ,UuvUPWUV,1239428,The Sacred Script • A family of font designs 使用distinct traits 和an ever-growing suite of customization options.
 ,DTmKqdgc,367438,A 资源pack dedicated to bringing Minecraft alive through animations in 方块s 和物品s!
 ,NLiFCR9U,640876,Add working wheels to Minecarts!
-,F2D7CupJ,947373,"Free HD, realistic 资源 pack 在256x 使用PBR shader support. (Java conversion of JG RTX.)"
+,F2D7CupJ,947373,Free HD, realistic 资源 pack 在256x 使用PBR shader support. (Java conversion of JG RTX.)
 ,qNrmtXAJ,976493,Remove all fog in 游戏.
 ,Hg9I7jyY,229788,Reloaded version of one of most realistic 资源packs - LB Photo Realism
 ,wRGAqH6L,1114805,A pack th在remodels some of Let's Do 物品 models to look 更多like their sprites.
@@ -577,254 +577,448 @@ name,modrinth,curseforge,description
 ,yhG3oUCc,896714,将不死图腾替换为一块手表。
 ,FA4ebMMU,1079595,这个资源包会把小写字母替换成较小的大写字母版本，就像一些服务器上看到的那样。🫐
 ,bt01VSR0,1056358,让你手中的工具更小。
-,is0RBTVN,,
-,ph649bBE,,
-,NDGtLHNa,,
-,n3D4BPgL,,
-,XBG9JHVh,,
-,uZZV7Tow,,
-,oLKN3EWY,,
-,gH7TFo2A,,
-,hPtgdgNu,,
-,ibOaAENO,,
-,V3zcYDgz,,
-,AaM5cwkX,,
-,cuWlzYoH,,
-,yyMnYm0Q,,
-,1qzjVkSR,,
-,RcwZYnbI,,
-,Yqk2E6wC,,
-,OQotiLg6,,
-,nwVERkWN,,
-,aNcOVoD7,,
-,m2mK3Z3d,,
-,cN9v6xiN,,
-,iBxN1sfm,,
-,rPDBpCF0,,
-,BLwBv2rg,,
-,IlHHmhrK,,
-,Wmk95CwO,,
-,csn1eTSJ,,
-,2g98CyLv,,
-,BVKGsyHg,,
-,jDGGUJ9V,,
-,xkAfvZEL,,
-,oTtN62qR,,
-,sMjHrV4H,,
-,VZyrKf1C,,
-,lNxb0JQx,,
-,RXi11d74,,
-,oReQ3Y40,,
-,OAZ2ru9k,,
-,olAppR5s,,
-,80dGXrFf,,
-,Hm8zyOJi,,
-,hdzfPqHk,,
-,T0Rh5WD5,,
-,VO7LQTcJ,,
-,35i8L4dq,,
-,3m9Mk7s6,,
-,gD7O10lb,,
-,ZMrb9fWk,,
-,uXfAnX2B,,
-,g19jp0eQ,,
-,EH6mCYRo,,
-,qoL4kNxC,,
-,KyEMkwIH,,
-,578VPQc9,,
-,x4eURsGc,,
-,y95H0S2A,,
-,P2eIjmVZ,,
-,loikNIFr,,
-,ZN2T1gTR,,
-,awdH6xxw,,
-,TvR6BXI7,,
-,3ZMrMl9P,,
-,rIrpTtSn,,
-,6KCxQJ9v,,
-,pC9elrcj,,
-,vzELPpoO,,
-,EP7Vl0S6,,
-,ySlXLEXF,,
-,8QxHDIm7,,
-,gNO8sNNX,,
-,p2srASIy,,
+,is0RBTVN,,精心策划的香草风格资源包重新编译，针对现代性能引擎进行了优化，具有发光的矿石、逼真的天体和增强的视觉保真度，而不牺牲经典的 Minecraft 精髓。通过
+,ph649bBE,,获得最佳体验让 Minecraft 看起来像地下城 II
+,NDGtLHNa,,⚔️ Mega PvP — 终极香草+体验 欢迎来到 Mega PvP，这是一个性能友好的资源包，旨在提升您的 PvP 战斗并清理您的 Minecraft 界面，同时保持经典的香草感觉！无论您是否正在紧抓 BedWars，
+,n3D4BPgL,,将 Pokémon Black&White 中的音乐添加到 Cobblemon 战斗
+,XBG9JHVh,,为 Hypixel Skyblock 授予 Enchant Books 自定义纹理的资源包。
+,uZZV7Tow,,一种字体设计，采用熟悉的暴徒面孔和形状作为角色，非常适合万圣节主题。
+,oLKN3EWY,,我所有项目的通用资源包
+,gH7TFo2A,,OreUI 和美学融为一体！等等...我很黑？？？
+,hPtgdgNu,,16x 包，旨在为原版《我的世界》提供干净、高清晰度的外观，同时又不牺牲其原始灵魂。历时三年多建成。
+,ibOaAENO,,一些插件专注于我的 Sammy Purple Pack 的 Hypixel Skyblock！
+,V3zcYDgz,,纹理针对几乎所有 PvP 游戏模式进行了优化
+,AaM5cwkX,,我制作了自己的 4k 高分辨率包。
+,cuWlzYoH,,适用于每个场景和每个版本的新十字线！
+,yyMnYm0Q,,使 PvP 物品变得像黑水晶和小物品一样黑暗的材质包。还要感谢 RealPangi 提供的一些纹理。
+,1qzjVkSR,,资源包，与配套数据包一起使用版本 1.21 中引入的绘画变体功能向 Minecraft 添加额外的绘画
+,RcwZYnbI,,现代版 Soartex Fanver
+,Yqk2E6wC,,Absolute Pack 是专门为优化您在 Minerite 服务器上的游戏体验而设计的自定义资源包。
+,OQotiLg6,,对原版中的大量纹理进行了修改，以适应Minecraft中的PVP小游戏。包括带有 PVP 轮廓的常用方块、PVP 匕首、透明 UI 等。
+,nwVERkWN,,Fabric 1.21-1.21.11 和 26.1-26.3 的服务器端业力：和平游戏提高业力，杀死业力降低业力，具有能力、秘密上升点和事件。
+,aNcOVoD7,,基于 VNR 的 PBR 纹理包，旨在为普通 16x 纹理提供物理属性和视差细节。
+,m2mK3Z3d,,BPV 使您的游戏玩法变得更好，非常适合所有类型的 PvP 或 Vanilla 玩家，它减少了图腾弹出和盾牌阻挡等视图浪费
+,cN9v6xiN,,为 Minecraft 模组 BlockFront 提供带自订字型的繁体中文
+,iBxN1sfm,,为 Minecraft 模组 BlockFront 提供带自定义字体的简体中文
+,rPDBpCF0,,为口袋妖怪添加自定义改造和动画/自定义动作！
+,BLwBv2rg,,资源包添加了为公会成员制作或请求的自定义帽子和物品供服务器和个人使用
+,IlHHmhrK,,只为基于 Minecraft Dungeons 的 Illagers 添加盔甲纹理（与 Illager Invasion 兼容）。
+,Wmk95CwO,,该资源包将末影人变为末影女。关键词： 末影女孩、女性、女人、末影人
+,csn1eTSJ,,通过 MTR mod 将 Sotetsu 12000 系列添加到 Minecraft
+,2g98CyLv,,一个资源包，将矿石的旧纹理添加到深板岩和石头中。对于铜和下界金来说，这是适合旧矿石氛围的定制纹理！
+,BVKGsyHg,,对 DragN 的牲畜大修和 DragN 的宠物大修的生物纹理进行个性化调整！
+,jDGGUJ9V,,添加家具、科技、食品和杂项方块和物品。
+,xkAfvZEL,,2026 年 4 月起旧项目卡通包的官方继承者
+,oTtN62qR,,Quack Pack Beta 是一个有趣且简单的资源包，旨在为您的游戏带来新鲜的外观，同时保持原始的感觉。它会改变纹理和细节，使一切看起来更加独特、流畅且玩起来更有趣。该包仍处于测试阶段，所以我
+,sMjHrV4H,,BastiGHG 和 Projekt Ori 风格的 Craft Attack 13 纹理包，其中包含自定义天空、覆盖层、手提箱和钢笔。
+,VZyrKf1C,,BastiGHG 风格的纹理包和 ZickZackV5 的 200 万金红宝石版，其中包含自定义天空、叠加层、图腾等。
+,lNxb0JQx,,BastiGHG 风格的纹理包和 ZickZackV4 的 150 万黑色版，其中包含自定义天空、叠加层、图腾等。
+,RXi11d74,,BastiGHG 和 ZickZack V4 风格的纹理包，其中包含自定义天空、叠加层、图腾等。
+,oReQ3Y40,,BastiGHG 和 ZickZackV5 风格的纹理包，其中包含自定义天空、叠加层、图腾等。
+,OAZ2ru9k,,这个纹理包使我的世界的每个纹理都是用 MS Paint 制作的更糟糕的版本。这个包并不完整，只要我愿意，我就会更新新的纹理:)
+,olAppR5s,,高品质 3D 矛，建模细致。
+,80dGXrFf,,将 Create 的附加组件翻译为俄语 / Переводит аддоны для Create на Русский язык
+,Hm8zyOJi,,矿石现在会发光，看起来像元素周期表中的化学元素，并且在矿井中变得更加明显
+,hdzfPqHk,,将《Tiny Takeover》更新中的婴儿模型替换为更美观的模型。需要 EMF 和 ETF。 1.21.1 还需要 Tiny Takeover Backport
+,T0Rh5WD5,,资源包添加了多个定制帽子、装饰品和武器
+,VO7LQTcJ,,详细的玩家动画和面部表情。
+,35i8L4dq,,这个资源包是随意拼凑在一起的:)
+,3m9Mk7s6,,Vanilla+ 资源包彻底改变了游戏的资产，为您的 Vanilla 体验增添独特的风味！
+,gD7O10lb,,这个项目添加了 Lapeacè meme 声音的编辑版本，每当你打破青金石
+,ZMrb9fWk,,TARDIS 插件的纹理和声音资源包
+,uXfAnX2B,,添加来自 Helicity Roblox
+,g19jp0eQ,,的嗡嗡声龙卷风声音由 Mochiikus 制作的材质包，将众多其他包中的某些元素组合在一起，使其成为我自己的材质包！
+,EH6mCYRo,,绝对令人愉快 ›<:̠̄>
+,qoL4kNxC,,最大的 Cobblemon 插件包，为每个神奇宝贝提供模型、生成和动画。
+,KyEMkwIH,,用于修改影响框架的模板资源包。
+,578VPQc9,,最大的 Cobblemon 插件包旨在提供模型和更多 Mon Spawns，以便我们最终能够完全完成 dex！
+,x4eURsGc,,该资源包使红石电路更容易查看。
+,y95H0S2A,,添加 Blue Archive 毛绒玩具作为不朽图腾的模型替代品
+,P2eIjmVZ,,Antibang 独特资源再现的集合，彻底改变了 GUI、字体等。
+,loikNIFr,,焕然一新的质感，带来清新的触感
+,ZN2T1gTR,,让地面更接地气
+,awdH6xxw,,除土路外，每个草地方块都有更快更好的草地。旨在与 Voxy 一起使用。
+,TvR6BXI7,,透明界面是一个资源包，旨在通过将传统菜单和图形用户界面 (GUI) 转换为干净、透明的面板来提高游戏中的可视性。
+,3ZMrMl9P,,一个使用户界面简约且透明的资源包。
+,rIrpTtSn,,以我的风格重新制作 Minecraft 物品的资源包
+,6KCxQJ9v,,通过在各种块和物品上添加新的纹理和小细节来增强原版体验。
+,pC9elrcj,,V4C2.0 即将推出；3 即将在 CurseForge 上推出 PMC。让你的苹果看起来像毛茸茸的：3 我在 2025 年制作的资源包，并在 2026 年重新制作它：D
+,vzELPpoO,,针对 PvP 和日常生存的干净默认编辑，提供更好的可视性、低火力和最小的干扰，同时保持原版《我的世界》的风格。
+,EP7Vl0S6,,圣龙的概念变体
+,ySlXLEXF,,当有人死亡时播放凋灵生成声音，如不稳定的 SMP
+,8QxHDIm7,,这使得混凝土和 Teracota 更加充满活力
+,gNO8sNNX,,这使得斑驳的森林看起来就像拖车一样！推荐使用预告片外观并使用实时纹理编辑器
+,p2srASIy,,制作该纹理包向 Minecraft 添加了名称相关的纹理/模型，允许进行大量自定义。拥有定制物品、生物、盔甲和鞘翅
 ,QI0EmgZ1,,
-,yeUpxlTl,,
-,YJKiDLqH,,
-,LvTRP69S,,
-,UK3WHIaj,,
-,3hIOSy87,,
-,8KFdcxdj,,
-,kKVwsfeS,,
-,k79JoCCw,,
-,z4qGyu7p,,
-,7xHJ85ho,,
-,PCvNjFRq,,
-,4ow1n4UF,,
-,vX11WV19,,
-,oeoUP3ti,,
-,RvpNnZKx,,
-,nsObL4oX,,
-,P2BGK8zu,,
-,Pg4m1C0i,,
-,tII5F49c,,
-,CThyIKdq,,
-,IX81jffo,,
-,f341ijBH,,
-,dZ8FM2jK,,
-,S4p05uD4,,
-,nBNbamGr,,
-,MRpYQBym,,
-,tCsck07I,,
-,a1auqPdF,,
-,laWRmndL,,
-,b7vKOE1w,,
-,q5CmPCpO,,
-,B6iy11le,,
-,r6rzpkhM,,
-,CP013X1a,,
-,waQANUqg,,
-,TAcMMMRZ,,
-,Q840KNA0,,
-,NBvf6Tk2,,
-,djfW1pYp,,
-,KVzSURrA,,
-,yto4dgjY,,
-,yzFMTGAV,,
-,vFEpEBME,,
-,poDwCFvX,,
-,6KKv3iJ5,,
-,bwEaqd3l,,
-,ea4jxMKB,,
-,6haGlPtg,,
-,x4yjQY6P,,
-,12yovzkI,,
-,O0CqNWMM,,
-,RRpEcnHl,,
-,CYyl3CC9,,
-,ImpHRB4Z,,
-,ZOzycZmz,,
-,pLkkusbi,,
-,KvneBtwe,,
-,9SaBFOho,,
-,kHYQoinZ,,
-,JPbjZKvV,,
-,PfTiQIcD,,
-,rJtRDwLv,,
-,nbaOz6Jx,,
-,qo6zSWaA,,
-,z0gCLSWq,,
-,33fXrs2U,,
-,eM1OcfEW,,
-,mVRutNb7,,
-,xxQ8ZJm9,,
-,raUkxdxM,,
-,oxbpEyvs,,
-,hHmAXG3o,,
-,rVDQ91pg,,
-,ecr4rN6P,,
-,ziYVPhBm,,
-,AAEldIAg,,
-,uS6Plzla,,
-,hd41kSAg,,
-,AB2GXxL8,,
-,G9uWxCFK,,
-,kQwwy8Xm,,
-,tQcVpRdt,,
-,pyczYR2a,,
-,coDHNQwQ,,
-,JpPGhbQo,,
-,OONJLRcC,,
-,bL5OpC35,,
-,G4IjeX9S,,
-,uuB8ZKq4,,
-,lz7CcKuw,,
-,WndMkOZQ,,
-,2wsM2P2a,,
-,JcuuE93b,,
-,XsxtcieJ,,
-,3gTG2QTO,,
-,Rg1nw8IW,,
-,xnajgDJ6,,
-,1K4g4JF8,,
-,qq5aqMhW,,
-,HRkT4pDh,,
-,QXnT1E0h,,
-,fuD84CAZ,,
-,DoJhSsmP,,
-,EWOZUM4s,,
-,EqnfK2ON,,
-,C9VNcsEd,,
-,ySnOGF2V,,
-,XYqssoXQ,,
-,ZxGUgACz,,
-,DW6jsmyg,,
-,z2UBNPeQ,,
-,1DIgfMtK,,
-,92GvgAvY,,
-,Y5C8x7ji,,
-,Fk70ZNYZ,,
-,ZPQGlRJT,,
-,91OMUAmL,,
-,7DTKBXvr,,
-,1RjZbDXo,,
-,vfdRUgFD,,
-,JUWtYEMI,,
-,tNAkwkok,,
-,EKRteTyJ,,
-,rqasGr35,,
-,elQ6Q907,,
-,Va3BanZa,,
-,5DF3hBIs,,
-,ARGDWSQq,,
-,YLcccJCk,,
-,lIDAJAby,,
-,SpgcWKWY,,
-,60QZU8Md,,
-,vtFYGarZ,,
-,xk007MaS,,
-,7OFEgDS3,,
-,u4iPx1Dr,,
-,odZZdRCE,,
-,O2zhH8n8,,
-,8Ly9MKJa,,
-,TAIMVZCL,,
-,BJoffwm5,,
-,ubCG349l,,
-,nphazg3u,,
-,5vRvzDPO,,
-,b8PVSzJC,,
-,tPtjib62,,
-,khMbd0K1,,
-,chI5vWhB,,
-,PgpTtNoI,,
-,TC6XISro,,
-,fR0AN6tJ,,
-,UinPYBF7,,
-,CmEN0T1m,,
-,ajENsjSi,,
-,i05p3PCW,,
-,SEt2q8cl,,
-,sA6eDnQN,,
-,uBBepXuH,,
-,OhzX8kDf,,
-,P4Y2W7Ny,,
-,seu4hXOx,,
-,6gN7YVi7,,
-,NVBMhec4,,
-,G5rf50k2,,
-,kdch0Jxf,,
-,mbndKTrW,,
-,p6lVqTvA,,
-,7WGFjJcv,,
-,lctgpCsu,,
-,I1HDemew,,
-,dIyWZMgP,,
-,23O9JVMV,,
-,Nyfj98b5,,
-,srJbhHkf,,
-,X4S78Ho4,,
+,yeUpxlTl,,这是一个空心骑士资源包，可以将剑更改为钉子，鞘翅更改为帝王之翼，绿宝石更改为地理等等。
+,YJKiDLqH,,DrPepper 牛奶桶真的很酷
+,LvTRP69S,,黑客苹果。一个看起来像黑客苹果但不会做任何事情的苹果，所以它是基本的垃圾
+,UK3WHIaj,,在其桶内显示蝾螈变种（无需模组）
+,3hIOSy87,,使釉面陶瓦发光以提高可见度。 （需要 OptiFine/连续性）
+,8KFdcxdj,,一旦所有作物完全生长，就会为它们添加花朵。
+,kKVwsfeS,,使矿石发光以提高可见度 - Bare Bones 版本。 （需要 OptiFine/连续性）
+,k79JoCCw,,使矿石发光以提高可见度。 （需要 OptiFine/连续性）
+,z4qGyu7p,,使火势更低且透明！
+,7xHJ85ho,,降低护盾会降低第一人称视角中的护盾，让您在游戏时获得更好的视野。非常适合 PvP 和一般游戏玩法，因为它可以让您的屏幕更加清晰。
+,PCvNjFRq,,为许多物品提供 3D 模型，同时尝试保持原版风格。
+,4ow1n4UF,,深红森林全景 - 视觉振动着色器
+,vX11WV19,,这个项目的目的是让香草盔甲模型覆盖更少的皮肤，但它不是传统的最小盔甲，它实际上有一个主题：短上衣和头饰！与野火的女性性别模组最佳搭配
+,oeoUP3ti,,猫耳心形、鱼饥饿棒等等！
+,RvpNnZKx,,兔耳心形、胡萝卜饥饿棒等等！
+,nsObL4oX,,从字面上看，还没人怎么做这个
+,P2BGK8zu,,该资源包旨在用专门绘制的 2D 版本替换 3D 库存块纹理
+,Pg4m1C0i,,针对 java 1.21.1/1.21 重新设计了书架！它包括四种不同的变体。 Cottagecore 主题舒适书架为您
+,tII5F49c,,这是 Punchy! 之间的兼容性资源包！以及添加 3D 书籍的各种资源包和模组
+,CThyIKdq,,FullBright 代表无雨无雪。 （官方）
+,IX81jffo,,这是看起来很漂亮的 Minecraft Mace 资源包
+,f341ijBH,,这是看起来很漂亮的三叉戟资源包
+,dZ8FM2jK,,这是看起来很漂亮的 Minecraft 剑资源包
+,S4p05uD4,,这是看起来很漂亮的 Minecraft 铲子资源包
+,nBNbamGr,,这是一个看起来很漂亮的剪切资源包
+,MRpYQBym,,这是我们的 SMP 附带的数据包和纹理。
+,tCsck07I,,添加根据游戏不同区域提供效果的遗物
+,a1auqPdF,,一个带有一小块面团的插件。与各种神奇宝贝战斗，找到将他进化成由各种鹅卵石创造者设计的各种与食物相关的神奇宝贝所需的食谱！
+,laWRmndL,,此数据包和资源包通过将 Pigstep 音乐切换到 Alan Becker 和 Scott Buckley 的 AvM（动画 VS Minecraft）版本来重新混合。
+,b7vKOE1w,,使 Tinkhammer 可以用作镐，再加上一些调整
+,q5CmPCpO,,Custom Fonts 添加自定义字体并且仅俄语
+,B6iy11le,,《我的世界》的黄金时段柔和的天空：蓬松的新云、发光的太阳、具有所有 8 个相位的坑坑洼洼的月亮，以及蓝色颗粒状粉雪。 16x，适用于 1.15 至 1.21。
+,r6rzpkhM,,一款轻量级 PvP 和 FPS 包，具有​​微小的地面火焰、无颗粒、平滑的单色块和静音的爆炸声。图腾保持原样。
+,CP013X1a,,该资源包使工具变得更小
+,waQANUqg,,修改任务日志库存按钮以适应独特的黑暗风格。
+,TAcMMMRZ,,无火 想在 PvP 期间获得更清晰的视野吗？该资源包消除了火焰视觉效果，因此您在燃烧时可以更轻松地看到周围环境和对手。特点 消除火焰视觉效果 PvP 期间能见度更高 视觉障碍更少
+,Q840KNA0,,该资源包完全消除了末影水晶和重生锚产生的爆炸粒子。
+,NBvf6Tk2,,Rose Thorn Pack 是我个人对 ZedZ0r 的 100K Pack 的改造和重制。最初的 100K Pack 尚未公开发布，因此我决定用我自己的风格、自定义纹理和视觉改进来重新创建和改造它。我联系了 ZedZ0r
+,djfW1pYp,,Small Tools 使 Minecraft 工具变得更小，呈现干净、紧凑的外观，同时保留其原始功能。
+,KVzSURrA,,Moonlit Clouds 是一款 Minecraft 天空资源包，可将您的天空转变成美丽的月光氛围、梦幻般的云彩和宁静的夜间美感。 🌙☁️
+,yto4dgjY,,使用 Rainbow Glint 为您的 Minecraft 物品赋予多彩的新外观！该资源包添加了充满活力的彩虹式附魔闪光，使附魔物品看起来独特且引人注目。非常适合 PvP、生存和喜欢色彩缤纷设计的玩家。
+,yzFMTGAV,,该包专注于保持纹理简单且易于识别，同时支持广泛的修改内容。它包含许多流行的 Minecraft 模组和库的资源资产，使视觉风格在玩
+,vFEpEBME,,时保持更加一致。认为苦力怕已经很危险了吗？当你看不到或听不到他们时尝试与他们战斗。
+,poDwCFvX,,生存音乐在每个生物群系和下界中仅播放 C418 的 Volume Beta 曲目。
+,6KKv3iJ5,,使持有的蜘蛛网更小，同时保持原始块纹理不变。
+,bwEaqd3l,,这个项目消除了游戏中的南瓜模糊，所以想象一下你的朋友在你的头上施加了绑定南瓜的诅咒，那么这个材质包就消除了它！
+,ea4jxMKB,,此附加组件允许您在使用 Faithful-64x 资源包时使用红石显示器。 这个附加包允许您在使用faithful-64x资源包的同时使用红石显示。一个熟悉的小星形不死图腾。
+,6haGlPtg,,Clangor mods 非官方插件。这个插件添加了一些逼真的声音效果并且令人满意。
+,x4yjQY6P,,将风吹山丘重新纹理化，使其看起来像《我的世界地下城》中的风吹山峰。
+,12yovzkI,,根据其所在的生物群落，将雪层变成沙子、红沙或砾石，同时保持大多数生物群落的雪纹理。
+,O0CqNWMM,,香草不死图腾，眼睛异色——一只粉色，一只青色。由 S1mplyAyaz 制作
+,RRpEcnHl,,从您的 Minecraft 游戏中移除字符串以进行构建！
+,CYyl3CC9,,干净、扁平的 UI 和更改的 PVP 纹理以及新鲜的体验。
+,ImpHRB4Z,,BastiGHG 和 ZickZack V6 风格的纹理包，其中包含动画热栏、自定义覆盖、图腾模型等。
+,ZOzycZmz,,添加了 26.3 Wilderness Bound 关键艺术的自定义全景叠加！
+,pLkkusbi,,适用于 SMP 和 Diamond SMP 游戏模式的 Minecraft 资源包。
+,KvneBtwe,,现在的xp栏看起来很无聊吗？你想让它变得更有趣吗？你可能需要这个包！改变旧的无聊的xp栏变得丰富多彩并且还带有动画
+,9SaBFOho,,当工具的剩余耐久度低于 10% 时，该材质包会在工具周围添加红色轮廓。
+,kHYQoinZ,,Sanrio 毛绒玩具添加了一些 sanrio 角色 (CIT PACK)
+,JPbjZKvV,,Sanrio plushies add some of sanrio characters (CIT PACK)
+,PfTiQIcD,,添加了我的小马驹的 6 个新毛绒玩具
+,rJtRDwLv,,米苏猫图腾是每个MC版本的我的猫的图腾。
+,nbaOz6Jx,,一个资源包，使所有门都有木板变体。
+,qo6zSWaA,,用更逼真、更细致的南瓜给你的 Minecraft 世界带来舒适的秋天和怪异的万圣节气氛！ 🎃🍂
+,z0gCLSWq,,该资源包为所有受感染的块添加了新的动画模型。
+,33fXrs2U,,在屠杀模式下将宇宙之剑的纹理更改为彩虹。 （仅适用于 Re:Avaritia 1.20.1。）
+,eM1OcfEW,,MC PvP 玩家很少与其他生物互动......我通过从流行的模因制作这个很酷的猫图腾来解决这个问题！
+,mVRutNb7,,通过饱和来改变香草的纹理。非常适合着色器
+,xxQ8ZJm9,,这会让你的水冷却器。
+,raUkxdxM,,这会让你的草变得凉爽。
+,oxbpEyvs,,曼波图腾将不朽图腾转变为曼波主题图腾，灵感源自乌玛娘：漂亮德比。在 2D、3D、Blocky、毛绒 Mambo 设计之间进行选择
+,hHmAXG3o,,将《我的世界》僵尸变成《典型五胞胎》中的中野五姐妹！
+,rVDQ91pg,,将所有默认的 Minecraft 游戏内文本、聊天和菜单转换为干净的小型大写字体。
+,ecr4rN6P,,一个纹理包，可将 Minecraft 的默认灰色 GUI 更改为粉色。
+,ziYVPhBm,,这会让你的天空变得凉爽。
+,AAEldIAg,,这个包的重点是为没有复活节彩蛋的模组带来复活节彩蛋！
+,uS6Plzla,,此资源包添加了苦力怕图腾
+,hd41kSAg,,只是一个资源包，可以用香肠替换 PatPat Mod 的默认手！
+,AB2GXxL8,,这是一个 PVP 材质包，它会让你的大部分盔甲变成绿色，但为了我对瓜的热爱，我必须给它命名，并将它旁边的大部分东西变成瓜
+,G9uWxCFK,,为 DeNoise 带来动态、预告片般的生物动画！将干净、无噪音的生物纹理重新映射到 Fresh Animations 的自定义面部和身体模型上。
+,kQwwy8Xm,,Voidedge 16x — 简单。干净的。竞争的。 Voidedge 是一款 Minecraft PvP 资源包，专为喜欢简单纹理、干净风格和流畅游戏体验的玩家而设计。这个包背后的想法是让事情变得简单。
+,tQcVpRdt,,一个轻量级的兼容性补丁，将 DeNoise 的干净、无噪音美感带到了 Villager News 标志性的低多边形面孔上！
+,pyczYR2a,,PhoenixPVP 添加了自定义纹理和视觉效果，以增强您的 Minecraft PvP 体验。还有一些生活质量的东西，以获得最佳的游戏体验。
+,coDHNQwQ,,所有剑现在都是武士刀！纹理是我做的！
+,JpPGhbQo,,适用于 Minecraft 交通铁路的 TGV IRIS 320 插件。
+,OONJLRcC,,一个附加包，使主包的分辨率加倍
+,bL5OpC35,,将各种 JoJo 的奇妙冒险主题内容添加到我的世界。
+,G4IjeX9S,,我的世界的 Ithkuil 翻译。
+,uuB8ZKq4,,厌倦了我的世界 Java 中不朽图腾的默认纹理，所以我在这里使用我的世界 Java 资源包中的梦想纹理我的世界不死图腾！
+,lz7CcKuw,,适用于各种 PVP 的干净包
+,WndMkOZQ,,PandaTotem - 干净的熊猫风格图腾重新纹理。由 S1mplyAyaz 制作。
+,2wsM2P2a,,干净、轻量级的 1.8.x 资源包，针对 PvP、BedWars 和 Duels 进行了优化，旨在提高您的表现和战斗可见性。
+,JcuuE93b,,Vanilla But Fabulous Better 是对默认 Minecraft 外观的明确升级。该包通过添加完全动态连接的纹理、3D 块改进、自定义实体变体和更流畅的物品模型，为游戏注入了新的活力没有 Сrosshair Hud - 从 Minecraft 中删除十字准线和攻击重装指示器
+,XsxtcieJ,,所有默认的游戏声音都被 shulker bleh 声音取代（又名 shulker/ambiant1.ogg）
+,3gTG2QTO,,SpectraEvents 的官方资源包，提供由 SpectraEvents 支持的服务器使用的 3D 模型、纹理和视觉资源。
+,Rg1nw8IW,,万圣节专用水晶PVP材质包！
+,xnajgDJ6,,该项目为我的世界添加了 Yuno Gasai 主题
+,1K4g4JF8,,BEST PACK RED EDITION 是一款 Minecraft 材质包，旨在为您的游戏带来清新、干净且充满活力的外观。享受增强的视觉效果、时尚的纹理和流畅的游戏体验。
+,qq5aqMhW,,适用于 Minecraft：Java 版的干净、原版友好的盾牌纹理调整。
+,HRkT4pDh,,这个纹理包重新设计了 Minecraft 的 HUD，包括红心、饥饿、盔甲、XP 栏和热栏，其风格与我的风格一致
+,QXnT1E0h,,受新的 Minecraft 26.3 地图设计启发，赋予 Minecraft 的纸张和地图物品匹配、有凝聚力的外观和纹理！
+,fuD84CAZ,,乌克兰主题定制 HUD
+,DoJhSsmP,,你有没有想过 ddonuts 火现在你可以！！！
+,EWOZUM4s,,使所有香草矿石散发出光芒。
+,EqnfK2ON,,Living Immersive Vanilla 模组包所需的材质包。
+,C9VNcsEd,,使用 Fiwo 玩《我的世界》，Fiwo 是一种易于理解且不易误读的构建语言。几乎每个字符串都已翻译。
+,ySnOGF2V,,新西兰人会说《我的世界》Java 名称：Roast Chook、Hoki、Biscuits、Kete、Chilly Bins 和 Dinghies，以及 NZ 拼写。微妙，稍微超过顶部。只有名称，没有纹理。
+,XYqssoXQ,,友好的爬行者与新鲜的动画支持
+,ZxGUgACz,,将风能爆发力减少到 40%，这样在 PvP 中，爆炸云就不会挡住你的视线。轻量级，香草风格，1.21+。
+,DW6jsmyg,,"Shrinks wind charge bursts to 40% so the boom cloud stops blocking your view in PvP. Lightweight, vanilla-style, 1.21+."
+,z2UBNPeQ,,创建：受创伤的火焰使火焰燃烧者受到创伤...
+,1DIgfMtK,,为 Ivy 提供了重新设计的外观，以适应中世纪的模组包。
+,92GvgAvY,,把画改成FC手机卡
+,Y5C8x7ji,,这会将图腾改造成 64X 纹理
+,Fk70ZNYZ,,制作图腾 SuperMJ767 的皮肤，当你弹出图腾时，它会播放“MJ 能找到它吗？超级搜索”，只要你死了，它就会说“MJ 找到了它！” （我还添加了自定义飞溅）
+,ZPQGlRJT,,一个简单的 16x 资源包，通过为所有矿石添加明亮的轮廓（包括为古代碎片添加蓝色轮廓以获得更好的可见性）来提高采矿可见性
+,91OMUAmL,,一个简单的 16x 资源包，将确保您再也不会掉进或被困在粉雪中
+,7DTKBXvr,,用 10 个随机的花园侏儒变体取代铜傀儡，并配有自定义音频和 Excalibur 风格的纹理。
+,1RjZbDXo,,将金苹果变成小麦的资源包
+,vfdRUgFD,,地下城 2 /准系统扭曲典狱长重新设计
+,JUWtYEMI,,一系列最小/不引人注目的盔甲纹理，可以更多地展示您的皮肤，同时仍然保持盔甲的美感。材质包还将所有装饰彻底改造为定制装甲设计！
+,tNAkwkok,,Minecraft 的 JR 车站广告歌！
+,EKRteTyJ,,将 deltarune 的冰球破碎声音替换为冰冲击法术音效
+,rqasGr35,,该资源包使游戏中的剑更小，因此不会覆盖一半屏幕
+,elQ6Q907,,一个简单的纹理包，比冒险更好！这会将猪排的外观更改为 Minecraft 更高版本的外观。
+,Va3BanZa,,来自 MBCMechachu 的 Xaero 小地图的 Cobblemon 图标。
+,5DF3hBIs,,对 Cobblemon 界面资源包的 Mod 支持
+,ARGDWSQq,,最新版本 Radical Cobblemon Trainers mod 的资源包。
+,YLcccJCk,,一个资源包，可将我的世界声音更改为来自各种口袋妖怪游戏的口袋妖怪游戏内音乐！
+,lIDAJAby,,一个资源包，为没有任何动画的 Cobblemon 模型添加简单的空闲动画。
+,SpgcWKWY,,使鹅卵石矿石发光。织物和锻造。
+,60QZU8Md,,添加了与 Cobblemon 1.4 版一起使用的原创 Pokemon 对战音乐！
+,vtFYGarZ,,给你真正的《Cobblemon》中神奇宝贝的感觉！
+,xk007MaS,,用神奇宝贝音乐覆盖原版音乐光盘的资源包。
+,7OFEgDS3,,所有 Cobblemon 1.6 Poké 棒的 3D 模型
+,u4iPx1Dr,,添加 Minecraft 图标以及新鲜动画 Xaero 的小地图和世界地图
+,odZZdRCE,,一直想和 AllTheMons 一起玩超级对决吗？嗯，这就是您一直在等待的版本！描述中包含更多信息。
+,O2zhH8n8,,草更蓬松了！有高、矮或原始 X 风格版本可供选择，以及三者的混合版本，以实现视觉效果和性能的最佳平衡。在 Patreon 上获取完整版本！
+,8Ly9MKJa,,满足您所有的捕捉需求！享受口袋妖怪游戏中反映您探索的生物群落的多条轨道！
+,TAIMVZCL,,以 Fresh Animations 的风格为玩家制作动画。 FA 官方扩展。
+,BJoffwm5,,重做 Comforts 模组的纹理，使其看起来忠实于现代 Minecraft
+,ubCG349l,,该附加组件添加了尚未建模的神奇宝贝，并为鹅卵石中的一些神奇宝贝重新设置了动画
+,nphazg3u,,探险家(探险家)指南针结构汉化材质包，可以让您的旅途更加愉快₍˄·͈༝·͈˄*₎◞ ̑̑
+,5vRvzDPO,,一个 Cobblemon 资源包，使 Hisui Bias Starters 看起来像他们的最终进化
+,b8PVSzJC,,DiEn 制作的 Cobblemon 数据包。
+,tPtjib62,,您最喜欢的盔甲装饰现在显示在您的库存中！适用于 Vanilla 1.21.5+ ⚔️
+,khMbd0K1,,Hypixel Skyblock 最受欢迎的资源包。现已适用于 1.21.11 和 26.x！
+,chI5vWhB,,该插件通过新的壁纸插件系统将第 3 代到第 9 代的各种壁纸添加到 Cobblemon。
+,PgpTtNoI,,让我的世界作物 3D
+,TC6XISro,,为您带来官方改版的 Eeveelutions，现在比以往更加生动且更具表现力。
+,fR0AN6tJ,,为 Cobblemon 添加多个壁纸，包括来自游戏、社区和纸牌游戏的壁纸！
+,UinPYBF7,,用更真实的新声音风格改变了 Minecraft 的声音。
+,CmEN0T1m,,精致的花盆，具有香草友好的设计和更多品种
+,ajENsjSi,,该资源包包括 1-8 代主要系列 Pokémon 游戏中大多数可玩角色的定制帽子和玩家皮肤，非常适合角色扮演服务器或与朋友一起玩！
+,i05p3PCW,,对旧的下界岩纹理进行着色，使其更容易查看。
+,SEt2q8cl,,添加了 43 种村民可以发出的额外声音！保持香草的感觉，同时让村庄更加热闹。
+,sA6eDnQN,,适用于 Polytone 或 OptiFine 的微型夜视资源包
+,uBBepXuH,,为各种物品纹理制作动画
+,OhzX8kDf,,一个材质包，为可食用和可饮用的物品添加精灵动画。
+,P4Y2W7Ny,,使德罗迪的灾厄者与新鲜动画兼容！
+,seu4hXOx,,将 [Let's Do] Beachparty 贝壳变成 3D！
+,6gN7YVi7,,魔法书封面的新面貌
+,NVBMhec4,,Hyper Punchy 是针对 Punchy
+,G5rf50k2,,的动画功能将用户界面修改为简洁而微妙的高清风格，涵盖所有普通 UI 元素以及许多有用的客户端 mod。
+,kdch0Jxf,,多人游戏和生存友好型香草枪支数据包，从 1.17 开始有许多版本，添加了 50 多种枪支和 4 种手榴弹，全部带有自定义模型和声音！
+,mbndKTrW,,不喜欢 Cobblemon 的简单二维平顶帽？ - 好吧，我可能正好有你需要的东西！
+,p6lVqTvA,,为 Hypixel 服务器构建的资源包，可对所有 SkyBlock、Bedwars 等进行纹理处理！
+,7WGFjJcv,,为 Cobblemon 添加额外标记，并改进一些已有的标记！
+,lctgpCsu,,为新鲜动画的生物添加各种额外细节。 FA 官方扩展。
+,I1HDemew,,Spunky Insaan 的定制 PvP 纹理包，旨在增强您的 Minecraft PvP 和 SMP 体验。
+,dIyWZMgP,,添加中间没有条纹的连接玻璃
+,23O9JVMV,,以 Fresh Animations 的风格对非生物实体进行动画处理。 FA 官方扩展。
+,Nyfj98b5,,使用连续性模组连接类似路径的块
+,srJbhHkf,,精致的背包，但创意十足！
+,X4S78Ho4,,为 Minecraft 添加 3D 灯笼，并与 Punchy 兼容的握持效果
+,NfszI0rL,,Stellarity 资源包。包含所有物品的纹理，以及一些其他改进以增加沉浸感。
+,TvWmhogr,,Minecraft 不朽图腾，但以 Ycn 皮肤代替！
+,puv572Yb,,Minecraft 不朽图腾，但以 Wemzies 的皮肤代替！
+,NShVP5Cn,,Minecraft 不朽图腾，但以 xSpleeF 的皮肤代替！
+,bfx4YWAA,,这个材质包使你的图形用户界面变成绿色，并为某些项目添加动画
+,d1ai0jG2,,中文本地化4TheBrokenScript
+,iSDqZQbE,,用于 Bedwars 的纹理包，针对 Twerion Bedwars 进行了优化。
+,VpAHTcnp,,更好的暴徒，采用更暗的、手工制作的设计和 ZenoCraft 的新鲜视觉标识
+,h1VZfZYb,,通过添加新的生物、方块和全新的海洋首领来改善 Minecraft 海洋和河流生态系统的数据包。新的海洋生物包括逆戟鲸、鲨鱼、鲟鱼、水母、鲶鱼和金枪鱼
+,9RbVleNe,,这是我的第一个包。我稍微改变了下界合金盔甲的纹理，给它一点蓝色，因为我喜欢蓝色。 cpvp包
+,a4m4CJZu,,经典粘土士兵模组的重新设计，但采用数据包形式！
+,gx2HeuWD,,程序员艺术的努力延续，涵盖 1.13-1.21+ 的资产
+,V6r1i9E0,,Smooth8x 是一个 8x8 Minecraft 纹理包，可以提高 V-RAM 使用率，甚至提高低端 PC 的 FPS。对于想要以新方式体验 Minecraft 的人来说，它也是一个材质包。
+,kTZ8PIEt,,极简 UI 变化！
+,yVNHxuYk,,一个精彩的资源包，具有简单的纹理和新的 3D 模型
+,T9hqZOJH,,将物品框制作成物品槽
+,WUq4Lff9,,Lasting Legacy 模组包中使用的资源
+,8BxNWOVt,,插件添加具有独特机制的自定义武器和工具：武士刀、镰刀、大剑、凿子、弓、矛、锚、飞刀和盾牌。
+,iR7IweC2,,曾经想有机会尝试 Bliss SMP 吗？
+,kVoY9J15,,您的世界需要更多风格吗？将你的傀儡换成安全机器。以时尚的方式保护您和您的物品。
+,4VFOmWQu,,包含基座引擎插件所需的所有资源：基座模型、菜单和工具提示艺术。需要基座引擎插件才能工作。
+,cwOiwI9x,,非常受诅咒的资源包，带有各种有趣的声音。
+,pznjsRpL,,GateHouse(Minecolonies) 和 Caravan(Minecolonies Caravans) 的 Minecolonies Refresh 风格包。
+,7rWJ0OPH,,这个资源包用快餐代替了普通食物
+,4yqWD4Qr,,该资源包用 3D 花朵取代了通常的 2D 花朵
+,1I5uGD0q,,令人叹为观止的高清逼真天空，旨在通过令人惊叹的昼夜循环来提升您的 Minecraft 氛围。
+,wpLqd0xF,,低调的盾牌纹理可提高可视性和 PvP 游戏玩法。
+,oAJ1yijO,,将 Minecraft 用户界面转变为时尚的深色主题，呵护您的眼睛
+,v7n1ZsFg,,向后移植纹理以增强 ViaBackwards 体验
+,lYp6oiT3,,这个 Cobblemon 插件添加或恢复没有动画或不在游戏中的模型，并且没有其他插件作为一个（有时）
+,zowFcuEX,,“美味物品”资源包的一个版本，可与“保留我的物品”模组正常配合，为食物和其他消耗品添加进食动画
+,tkUFMI9h,,以四宫辉夜为主题的自定义用户界面大修。
+,Ju3tb4df,,Minecraft 1.16.2-26.4.1 动画赤壁辉夜不死图腾
+,GTf4s4Fw,,Even Better Enchanted Books 是一个资源包，为魔法书的每个附魔提供了更好、独特的纹理 - 全部采用干净的香草风格。
+,XyU8dexv,,Minecraft 1.16.2-26.4.1 的动画《赤壁》亚丝娜不死图腾
+,2lVuIt5Y,,超干净的 8 倍极简纹理，专为实现最大 FPS 和轻松流畅而设计。
+,k13zNOEi,,该材质包用新的 Minecraft 绘画替换了潜在的绘画，或者只是提高了现有绘画的分辨率。
+,gYA1yat2,,为完全生长的农作物添加花朵
+,jO2ajNmZ,,Minecraft 资源包可让游戏中的一切变得更加响亮。
+,95GWtET1,,对于 PvP 和迷你游戏，例如：BedWars、SkyWars、Survival Games、The Bridge、Duel。
+,bAO2sCFV,,使图腾尺寸更小、更低，以实现更好的 PvP。
+,CJ92zqXH,,类似着色器的 Minecraft 资源包：5K 自定义天空、大气照明、阴影和高清水 — 无需繁重的着色器。
+,SEoBxKl3,,为原版《我的世界》添加更透明的玻璃。
+,vMEPkDDU,,添加伯克岛龙和蛋的小地图图标，并支持各种插件。
+,so8eswEe,,为各种 Minecraft 物品和方块添加眨眼动画，同时保持原版风格。
+,6YnyDI0w,,该项目增加了柏林 S Bahn 著名的 BR481 和 483
+,WYz1F6TR,,旨在更新 1.14 之前剩余纹理的包！
+,fgTdengM,,使用 Bright Plus 资源包在 Minecraft 中获得完全亮度。
+,bImyXJtk,,藤蔓上随机添加青色花朵！
+,KVKxVFF1,,向藤蔓随机添加黄色花朵！
+,IkDzy9pY,,向藤蔓随机添加蓝色花朵！
+,ePECpmWo,,向藤蔓随机添加红色花朵！
+,PcDjkBmq,,为藤蔓增添五彩缤纷的花朵！
+,dFZW2Ujb,,藤蔓上随机添加紫色花朵！
+,eVLlfxG8,,在藤蔓上随机添加桃橙色花朵！
+,2UogqCRP,,给藤蔓随机添加粉红色的花朵！
+,86VFJxsY,,为落叶添加秋天颜色的叶子变化！
+,mXgQghQa,,逼真的 Minecraft 资源包
+,989hkeoE,,为花盆和所有盆栽花卉添加随机旋转
+,It1UKgih,,随机旋转的灯笼！
+,Z5UMErsn,,此资源包恢复了 Minecraft 26.1 Snapshot 7 中的小僵尸、小尸壳和小溺水者的模型和纹理。为藤蔓添加几种不同颜色的花朵！
+,ea6JALo0,,对普通纹理的 PBR 支持
+,YGhWrDyj,,使生存和打boss变得更加困难。
+,zgUTp0cx,,Pixel Perfection Fidelity 2.0 的 GUI
+,R78MLYYh,,基于 Pixel Perfection GUI 的经典外观，最初由 XSSheep 开发。增强的新 Pixel Perfect GUI！
+,s1h6xKZX,,这是一个简单的资源包，用啤酒杯代替了图腾
+,lT0ZShjz,,64x 逼真的忠实风格纹理，支持 PBR
+,3eJtEgQ1,,材质包专注于风格化的香草，但仍然通过物品、生物和图形用户界面给游戏的外观带来不同的感觉。
+,qVHKXQkK,,起源 mod 的数据包端口。
+,vwzQX3Uy,,使用 Paint 3D 创建的自定义 512x512 PvP 资源包，旨在为您的游戏提供干净的外观并提高整体性能。
+,GxioaMsJ,,用 8 种新的炮声取代默认的爆炸声
+,6MkxGV0l,,为羊添加超逼真的眼睛..
+,Wo2emE6s,,将标题屏幕上的“Java 版”精灵更改为当前掉落物的名称！
+,GSXni6HL,,海洋核心而不是海洋之心..
+,Z1p3OSSQ,,适用于原版《我的世界》的旋转 Nylium。
+,NK3EBini,,让萤火虫变圆，有点..
+,pc5qdJGU,,为原版《我的世界》重新设计了铜。
+,urI9ZBAf,,将快乐恶魂的名称更改为恶魂。
+,PbHLCt6N,,为一些植物添加不同的花盆。
+,rqztYLqT,,添加一个小灰色外星人作为不死图腾。
+,uq1le6wB,,添加像素艺术自定义天空。来自 XSSheep 的 Pixel Perfection。
+,vZuc3vdZ,,香草《我的世界》的圆形太阳和月亮。
+,Ip0tzMWu,,此TexturePack 为1.20+，但与1.21 兼容。它还没有完成，这个材质包更像是带有 Gold City 东西的 Vanilla+，我目前正在接受不和谐的“weissucks”建议。
+,a5anTwj0,,添加一个可爱的小蝾螈图腾。 3.0版本出来了..
+,Ryr0MfjG,,Adds a cute little axolotl totem. version 3.0 out..
+,9aMolZYe,,我的世界无镜玻璃资源包。
+,vG2qdzbn,,我的世界简约玻璃资源包。
+,Aocdq9Pw,,重命名原版工具和武器以解锁 100 多种自定义模型 - 大刀、武士刀、镰刀等。无需模组或数据包。
+,rgycA1d8,,Minecraft 无边玻璃资源包。
+,tWo5ozuf,,Minecraft 32x 字体资源包。
+,2yjoUWVJ,,Minecraft 现代透明 GUI 资源包。
+,frGHdTp1,,在您的游戏中添加各种神奇宝贝主题的帽子和武器！
+,c6vpnADq,,由 Neythox 创建的定制 3D 下界传送门框架，在保留原始纹理和颜色的同时增加了深度和细节。
+,TvOutGsR,,干净而优质的午夜主题纹理包，具有深黑色 GUI、白色星星设计、自定义 PvP 纹理、流畅的动画和微妙的视觉效果。
+,FR9sTljN,,原始 Minecraft 风格的全物品 3D 资源包！
+,bLpy3pNK,,矛锤和 Cpvp 材质包，《我的世界》附魔台周围的主题。白色
+,B8a9Yvbv,,适合 PvP 和 PvE 游戏风格。梅根·福克斯 Smp 包
+,5SGHsOFX,,GlassUI 用半透明磨砂玻璃取代了经典的灰色面板：柔和的光线边缘、微妙的反射、圆角。菜单和库存后面的世界仍然可见，因此界面感觉更轻松，而不妨碍。
+,1sSGrZAl,,干净、低火且适合 FPS 的水晶 PvP 资源包，适用于 1.21.x。
+,rFNrrosm,,该项目从泥土家庭（草地、农田等）中夺走鹅卵石
+,BkXs8juT,,重新调整所有树脂块的纹理，使其更加平滑！
+,8Su3Umf1,,旨在重新掌握所有声音、粒子和纹理（不是实际的体积云）
+,GFteLIgi,,它链接到我的 AbyssSMP 插件来查看游戏中的武器。
+,k3PL9Gs8,,该资源包可以让您更轻松地查看农作物是否已完全生长！ （使用自定义裁剪纹理：o）
+,fdrXXTte,,从现代版本向后移植语言
+,p4GaFiBb,,阿美美猫麦当劳的定制图腾设计。
+,8Y65mkiQ,,下雪而不是下雨，地面上有冰碎片，逼真的雪傀儡和南瓜上的圣诞老人帽子。
+,aVShu3hQ,,添加了 Netflix 电视剧《希尔达》中的鹿狐。该项目正处于非常早期的开发阶段，大部分都已损坏。
+,GUCVEcwk,,用于 PVP 的干净 CPvP 材质包
+,bgrKjA1M,,给你不朽图腾彩虹眼睛！
+,d5F8o6DD,,抢劫插件的资源包
+,kQXFuauQ,,这只是另一个 PVP 包，但有一些你通常不会想到的奇怪物品，比如末影珍珠和末影之眼
+,PLocwkGF,,Connected_PBR为机械动力：创意传动模组添加了PBR效果 Connected_PBR为Minecraft mod Connected添加了PBR效果。
+,qsRwflSM,,该包为 Laser 的 Fakemon 包中的 Typecast 物种添加了龙、战斗、飞行、地面、幽灵、岩石和钢铁形态的视觉差异。每种形状都有规则且闪亮的纹理。如果没有这个包，这些类型看起来就像普通类型
+,r1rUUN3P,,剑被缩短，更适合 PvP。
+,jfvQWTlz,,将马变成猫猴吉特！
+,tsbjcggC,,高 FPS 简化的方块和矿石、冰川工具/剑、低火/盾牌、小图腾和自定义十字准线
+,VyGNCDGt,,用扭曲的 s̶p̶o̶o̶n̶ 铲子挖掘。
+,ixrooYA4,,Frostbite PvP [16x] — 圣诞版是一款竞争激烈、简洁的 Minecraft Java 26.3 资源包，围绕冬季和节日视觉效果进行设计。
+,JLn7F4Uj,,美丽的冬季主题 Minecraft 材质包，带有白雪皑皑的极光主题氛围和舒适的天空。
+,80LX6i4k,,将火药改为黑火药，并与补充品配合使用，计划将黑火药筒更换为 TNT。
+,fq03ctJO,,使矿石更容易区分
+,zZWXrh2z,,一个资源包，可将村民变成您最喜欢的小马！
+,bysAtce7,,txt for minectaft 从 1.21 到 26.3 使您的 Cpvp 屏幕更加清晰可见！
+,feeZDsRM,,替换“Edition”图形，使其显示 Rust Edition。对于那些希望标题屏幕显示“Rust Edition”而不是“Java Edition”或其他内容的人。日出或地平线或椋鸟。
+,1Q0piPds,,这是我为床战制作的材质包。我制作的一些东西是武器、工具、火药和金苹果。 （不是由ai制作的）（我的第一个材质包）
+,shV76TxJ,,AdventureZ、Oblivion 和 Untamed 等模组的更新动画。
+,vM4Bwlf8,,该资源包将所有马甲毯子更改为黑色，除了下界合金变为白色。
+,pXayQp6r,,干净、高对比度的 16x PvP 资源包。鲜明的色彩、可读的项目和全面的地形检修。
+,dNQFROjc,,NekoECO修改了Neo ECO AE Extension的中文语言包！
+,Rp1DT2ZB,,👽 Green Aliens 是一个有趣的轻量级资源包，可将 Minecraft 的默认玩家皮肤变成绿色外星人！适用于 Minecraft 1.21 及更高版本，无需任何模组，并且完全是客户端，并非所有玩家都会变成绿色外星人，很快就会修复。
+,rL1D9Yhh,,地下城和酒馆钥匙的 3D 模型
+,cKTme7Zw,,这是 AdamixGaming、Jerpix 和 NotGatoz 制作的 F1 2021 船只资源包
+,aWfrF5y8,,带有城堡、树和紫水晶的黑暗哥特式库存 GUI
+,am9DdEkH,,“谁喜欢蜜蜂 - stimulvibe”
+,8dKlaT5q,,干净简约的黑色和灰色热栏纹理包。
+,qlJOruu0,,AppleSkin 的干净蓝色饱和度叠加层，旨在匹配蓝色 PvP 纹理包。 💙
+,YPu7LWvG,,它为难以发现的方块添加了轮廓，通过改变工具的视觉效果和集中纹理来改善 PVP 所需的一些齿轮的纹理，并为蜘蛛网和粉状雪增加更好的可见性。改变视觉颜色，适合床战
+,Vv6MqPzj,,一个 PVP 材质包，旨在提供简单的体验以及最棒的体验;) - 由 Nakre3
+,AdQz8uPA,,制作该纹理包将投掷圆盘纹理更改为 OG 纹理。
+,CxBtc0qK,,如果你喜欢粉色，它是你最好的选择
+,B8eCfOC4,,将公理中的红色图标设为蓝色！
+,8vv0SEOx,,改变 Minecraft 中太阳的外观！该资源包为阳光增添了时尚的太阳镜，让您的 Minecraft 世界变得更加有趣。由 TBMH40 创建。
+,U6p33CU0,,《Astral Strike》具有定制风格的武器、重新设计的盔甲、独特的物品纹理和充满活力的视觉细节，为您的游戏带来干净而独特的外观。
+,roIL6GNT,,韩语快照
+,oHKuItcI,,这是梅尔斯特罗伊的大锤，他用它来砸碎劳斯莱斯车窗。
+,8DuTiLyD,,AppleSkin 的干净红色饱和度叠加层，旨在匹配红色 PvP 纹理包。 ♥️
+,i5FfY6y3,,金胡萝卜，但它们是红色的！
+,q7ZYMpSr,,将 PBR 材质添加到纹理！真的很闪亮。
+,7l5gWSpJ,,我的小马驹永远在你身边
+,dltMkVm0,,这款粉红色的《我的世界》材质包赋予游戏可爱多彩的外观。它将方块、物品、武器和盔甲变成不同深浅的粉红色。非常适合喜欢粉色的玩家！
+,vpXpCtPg,,Java版の日本语を、统合版のような、なめらかで読みやすい表示に。Java版的基岩风格平滑日语字体。
+,kzh0LXXB,,Minecraft 中的每个字母（包括 ASCII 和中文）均采用双色调底纹，并带有干净的粗体文本。
+,fzAPxBw5,,将太阳和月亮的大小调整为原始大小的 50%。
+,N6Ed32AR,,用于更清晰海洋探索的轻量级资源包。它消除了水下屏幕覆盖色调
+,gaGsARYT,,红石信号（MC 26.3，Mizols 出品）：以清晰的白色数字和从红色 (1) 到黄色 (8) 到绿色 (15) 的交通灯颜色渐变显示红石灰尘上的精确信号强度 (1–15)。
+,DCFdcMQi,,更好的粒子是一个干净、注重实用的 Minecraft：Java 版资源包，旨在最大限度地提高快节奏 PvP 和 PvE 遭遇中的战斗反馈清晰度。
+,JZwIG3hN,,Minecraft 主菜单的自定义全景图。用全新的外观替换默认的标题屏幕背景。作者：NotHeartYT。
+,k7LlCqtC,,!!感谢楚祖梅!!我已经做到了，即使穿着盔甲，你的皮肤仍然可见。
+,fPiYqgG3,,2D 块图标，可见度较低...视认性をかなぐり舍てた2Dのブロックaikon
+,Rxn37Ny3,,食物 HUD 数据包，可以显示食物可以提供的饥饿度和饱和度。
+,gOd9nOmV,,这是我自己的全亮纹理包
+,1tthiUyo,,IllagerBlabber mod 的非官方资源包端口，可为 Vanilla Minecraft 中的掠夺者、唤魔者和维护者提供声音。
+,2nFGnZ3Z,,该资源包添加了带有自定义声音的勇利图腾。勇利出​​自动漫《少女最后的旅行》。
+,E8ghiY6L,,枪穆！！！我保证你会感到惊讶。
+,VEMmgiIf,,在物品和武器上添加 HK 纹理（未完成）请告诉我们您是否喜欢我们包中的 bigan
+,kSpZutVY,,这添加了类似于操作和其他内容的 3D 工具，这是改进的经典工具的 3D 版本。
+,SO9tEBuX,,充满活力、高饱和度的 PvP 资源包，包含重新设计的 PvP 物品、绿色钻石、深色图腾、更光滑的水晶、蓝色下界传送门以及更多视觉改进！
+,lTP9YhR7,,PvP 和生存的低火力。
+,JTw5UrzR,,ScalperTCG 资源包，包含 71 个集合和 12500 多张卡片
+,sIxBbSVg,,ScalperTCG 资源包，包含 71 个集合和 12500 多张卡片
+,eJsDnekl,,将三叉戟重命名为“Mjolnir”，它就变成了雷神之锤：库存、持有和投掷。需要 EMF、ETF 和 CIT Resewn。
+,8y7YtRhK,,该包可以改善您的 PVP 体验，例如使您的库存和热栏透明，使其更容易看到。添加对食物和烟花等的描述...该包仍在开发中，因此预计会有变化。
+,XO2ESi0J,,一个简单的纹理包，使十字准线变得完美 |通过基佐夫 |
+,8JokPmAa,,适用于 Minecraft Java 版的纯原版 FullBright 资源包。
+,6DhmSgBX,,此资源包使《Tears》音乐光盘变成了 Crazyblox 1x1 追逐主题！
+,fXewKVb8,,Minecraft Java 版 UI 的深色模式！具有现代时尚的设计，0 AI 使用，到目前为止 4 小时的努力，以及黑暗主题的 UI！
+,D3xTiD7a,,此资源包改进了旧的紫水晶色调，并使所有下界合金物品变成紫水晶
+,nR9Re808,,这是为我自己的整合包制作的全景图主界面 这是我为自己的模组包制作的全景图主界面。
+,M6MPBhar,,将下界砖的纹理更改为与石砖相似。
+,MUqQgnt8,,Minegenics 数据包的资源包，可将狼模型更改为 mewgenics 猫
+,GnsCrSSZ,,在棕色兔子上添加 Cabbit 纹理
+,RMgJktQl,,我的所有物品 Mod / 数据包的资源包
+,QJGQQXWC,,非官方插件，将超过 300 个不同的数码宝贝插入到鹅卵石中（仅作为 Vpet 精灵，因为我无法为它们全部制作模型）
+,7Wv07xUx,,灵感来自苍白花园中的眼花。
+,7Wr4wcAi,,材质包 那是灰色的
+,7JL9Ospa,,一个简单的 PvP 资源包，具有自定义纹理、武器、物品和动画
+,7G89h6nX,,独特且特殊的剑纹理包，为 pv 玩家添加新的纹理和更小的剑。
+,7En7GMTk,,该资源包将盔甲架变成竹木（棍）
+,75OAYOvD,,一个资源包，可以制作 Icy's Better Horses 香草风格的大型马车！
+,74kjbWcc,,将所有与微风相关的东西重新着色为红色：微风生物（身体、眼睛、风层）、微风棒、刷怪蛋、风荷电物品和射弹、风荷电效果图标和阵风粒子。阵风图案和碎片、风画和导管风是
+,6ylJPBq2,,Applied Energistics 2 及其插件的深色模式，将屏幕、块和部件重新着色为时尚的石板主题。
+,l2nl8HQJ,,该资源包通过为桶提供精致的 3D 模型来增强桶的功能。
+,dzo7g60I,,这是一个支持包，可转换 Lootr Mod 纹理以匹配令人敬畏的 Excalibur 资源包。
 XeKr方纹,rq4lDGdf,338808,增加了更多方形纹理和方块状态显示，无需OptiFine!
 XeKr红石显示,4ueVo9s5,310448,红石线能源级别显示/红石方块激活状态显示/带方向方块方向指示/经验球经验值值显示/树叶连接到原木显示/作物状态显示增强
 动画世界,50dA9Sha,453763,让你的游戏像宣传片动画一样! 需要Mod Entity Model Features
