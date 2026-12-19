@@ -1,246 +1,414 @@
 name,modrinth,curseforge,description
-,Q1vvjJYV,322506,"Pakiet shaderów dla gry Minecraft: Java Edition. Jest jasno, kolorowo i niepowtarzalnie."
-,dEAKT8y9,345953,"Pakiet shaderów, który sprawia, że ​​jest to tak proste, jak to możliwe, ale nadal dodaje dynamiczne cienie i zachowuje oryginalne renderowanie w jak największym stopniu."
-,PYhc7nNa,338898,"Shadery zaprojektowane tak, aby idealnie łączyć naturę i fantazję."
-,UaS8ROxa,602290,"Niezwykle lekki, z cieniami i odbiciami."
-,R6NEzAwj,385587,"Zmień wygląd gry Minecraft dzięki wyjątkowej jakości, szczegółowości i wydajności."
+,Q1vvjJYV,322506,Pakiet shaderów dla gry Minecraft: Java Edition. Jest jasno, kolorowo i niepowtarzalnie.
+,dEAKT8y9,345953,Pakiet shaderów, który sprawia, że ​​jest to tak proste, jak to możliwe, ale nadal dodaje dynamiczne cienie i zachowuje oryginalne renderowanie w jak największym stopniu.
+,PYhc7nNa,338898,Shadery zaprojektowane tak, aby idealnie łączyć naturę i fantazję.
+,UaS8ROxa,602290,Niezwykle lekki, z cieniami i odbiciami.
+,R6NEzAwj,385587,Zmień wygląd gry Minecraft dzięki wyjątkowej jakości, szczegółowości i wydajności.
 ,ygChbn8J,855381,Szybki i wysokiej jakości pakiet shaderów z realistyczną grafiką i atmosferą PBR.
-,BS9T99lD,832754,"Prosty moduł cieniujący Java dla Minecrafta, który stara się zachować waniliową estetykę, dodając opcjonalne cienie, kolorowe oświetlenie i śledzenie promieni."
-,71EyVfCn,486209,"Moduł cieniujący, który dodaje realizmu i świetnego wyglądu Minecraftowi."
+,BS9T99lD,832754,Prosty moduł cieniujący Java dla Minecrafta, który stara się zachować waniliową estetykę, dodając opcjonalne cienie, kolorowe oświetlenie i śledzenie promieni.
+,71EyVfCn,486209,Moduł cieniujący, który dodaje realizmu i świetnego wyglądu Minecraftowi.
 ,EpQFjzrQ,678384,Wydajny pakiet shaderów w stylu fantasy z kolorowym oświetleniem i oszałamiającymi efektami wizualnymi.
-,sclYVqbt,759541,"Pakiet shaderów, który zwiększa wrażenia dzięki konfigurowalnym ustawieniom i pięknym symulacjom oświetlenia."
+,sclYVqbt,759541,Pakiet shaderów, który zwiększa wrażenia dzięki konfigurowalnym ustawieniom i pięknym symulacjom oświetlenia.
 ,ZvitaqQh,449652,Pakiet shaderów oparty na starszym shaderze Chocapic13.
 ,Xl42lc6c,669144,Minimalistyczny i wydajny pakiet shaderów do śledzenia promieni.
-,ZvMtQlho,610844,"Dobrze działający pakiet shaderów w stylu fantasy, kładący nacisk na zróżnicowanie i dostosowywanie scen."
-,LMIZZNxZ,534748,"Pakiet shaderów zaprojektowany tak, aby oddać styl anulowanego pakietu graficznego Super Duper i innych popularnych tytułów Minecraft."
-,xEItlMn3,326302,"Uchwyć esencję starszych shaderów, aby uzyskać stylizowany i nowoczesny wygląd Minecrafta."
+,ZvMtQlho,610844,Dobrze działający pakiet shaderów w stylu fantasy, kładący nacisk na zróżnicowanie i dostosowywanie scen.
+,LMIZZNxZ,534748,Pakiet shaderów zaprojektowany tak, aby oddać styl anulowanego pakietu graficznego Super Duper i innych popularnych tytułów Minecraft.
+,xEItlMn3,326302,Uchwyć esencję starszych shaderów, aby uzyskać stylizowany i nowoczesny wygląd Minecrafta.
 ,y0Lb3GNS,544096,
 ,sC1oZTSS,920167,Lekki i przyjazny dla gier pakiet shaderów!
 ,UDDa70lE,363825,Ten pakiet shaderów jest po prostu luźną remake'iem mojego starego SEUS Mod bez użycia żadnego jego kodu.
-,WX4iF5Cj,467280,"Bardzo lekki pakiet cieni, ale wciąż wygląda wspaniale na swój sposób."
-,Y8161YLz,322270,"Wysokiej jakości, realistyczny, ale także stylizowany pakiet shaderów."
-,EPsIYDj1,322360,"Pakiet shaderów, który nadaje grze Minecraft nowoczesny wygląd, zachowując jednocześnie jej oryginalny wygląd."
-,HVnmMxH1,627557,"Zachowanie elementów Minecrafta z wyjątkową jakością, szczegółowością i wydajnością."
-,izsIPI7a,431203,"Celem MakeUp jest zapewnienie najlepszego stosunku jakości do wydajności, budując moduł cieniujący, który może dostosować się do zasobów każdego użytkownika."
-,RphJSnEs,406081,"Wysoce konfigurowalny pakiet shaderów. Jeśli kochasz efekty specjalne, ten pakiet shaderów jest dla Ciebie!"
-,EQWX2WiO,618217,"Stylizowany pakiet cieniowania Iris o tematyce horroru, który można w dużym stopniu dostosowywać i który jest wydajny."
-,iHC8BZn4,1040578,"Atmosferyczny, wysoce konfigurowalny pakiet shaderów horroru, następca Insanity Shader."
+,WX4iF5Cj,467280,Bardzo lekki pakiet cieni, ale wciąż wygląda wspaniale na swój sposób.
+,Y8161YLz,322270,Wysokiej jakości, realistyczny, ale także stylizowany pakiet shaderów.
+,EPsIYDj1,322360,Pakiet shaderów, który nadaje grze Minecraft nowoczesny wygląd, zachowując jednocześnie jej oryginalny wygląd.
+,HVnmMxH1,627557,Zachowanie elementów Minecrafta z wyjątkową jakością, szczegółowością i wydajnością.
+,izsIPI7a,431203,Celem MakeUp jest zapewnienie najlepszego stosunku jakości do wydajności, budując moduł cieniujący, który może dostosować się do zasobów każdego użytkownika.
+,RphJSnEs,406081,Wysoce konfigurowalny pakiet shaderów. Jeśli kochasz efekty specjalne, ten pakiet shaderów jest dla Ciebie!
+,EQWX2WiO,618217,Stylizowany pakiet cieniowania Iris o tematyce horroru, który można w dużym stopniu dostosowywać i który jest wydajny.
+,iHC8BZn4,1040578,Atmosferyczny, wysoce konfigurowalny pakiet shaderów horroru, następca Insanity Shader.
 ,6uJCfiCH,921717,Straszna zmodyfikowana wersja uzupełniających shaderów.
 ,by2i3tnt,1093481,Dodano efekt aparatu na ciele.
-,w8N6pbsN,758336,"OPAL Shaders to pakiet shaderów Minecraft Java Edition oparty na Shaderach BSL stworzonych przez Capta Tatsu. Został zaprojektowany tak, aby łączyć fantastyczną atmosferę z naturalnymi kolorami i kontrastami, zachowując jednocześnie wierność oryginalnemu stylowi Minecrafta."
+,w8N6pbsN,758336,OPAL Shaders to pakiet shaderów Minecraft Java Edition oparty na Shaderach BSL stworzonych przez Capta Tatsu. Został zaprojektowany tak, aby łączyć fantastyczną atmosferę z naturalnymi kolorami i kontrastami, zachowując jednocześnie wierność oryginalnemu stylowi Minecrafta.
 ,pgzM6RBY,1085570,Pakiet shaderów dla gry Minecraft: Java Edition. Jest nastawiony na oryginalną estetykę.
-,BkTdFBUU,813185,"Piękny, wydajny zestaw cieni do pastelowych kolorów z wieloma ustawieniami kolorów."
-,CiFGzRV9,969143,"Pakiet shaderów stworzony, by ulepszyć grafikę gry, zachowując waniliowy styl."
+,BkTdFBUU,813185,Piękny, wydajny zestaw cieni do pastelowych kolorów z wieloma ustawieniami kolorów.
+,CiFGzRV9,969143,Pakiet shaderów stworzony, by ulepszyć grafikę gry, zachowując waniliowy styl.
 ,fMpu8QDi,273654,
 ,YU49BElv,676136,Prosty shader vanilla plus z odbiciami w przestrzeni ekranu! W wersji alfa!
-,sAZ9WsJP,1159841,"Mroczne, napięte shadery, które połaskoczą twoje nerwy."
+,sAZ9WsJP,1159841,Mroczne, napięte shadery, które połaskoczą twoje nerwy.
 ,e2fAZfFz,1016013,Zapomnij o nudnym wyglądzie waniliowych skrzyń — teraz zyskasz bardziej realistyczne tekstury!
-,BUxf36AP,1113130,"Shaderpack o malarskiej estetyce dla osób, które chcą naprawdę grać. Przyjazny dla oczu i komputera!"
+,BUxf36AP,1113130,Shaderpack o malarskiej estetyce dla osób, które chcą naprawdę grać. Przyjazny dla oczu i komputera!
 ,4kHmJd4i,508365,Wydajny shaderpack ze świetną bezcieniową oprawą i obsługą PBR.
-,yhuqxlbn,1038016,"Bardzo waniliowy, wydajny shader z aktywnym skalowaniem/filtrowaniem tekstur i opcjonalnymi cieniami. Subtelnie ulepszony waniliowy klimat z możliwością konfiguracji."
-,Ah4Q0Hhi,1112674,"Shader sprawiający, że Minecraft renderuje świat wyłącznie znakami ASCII!"
+,yhuqxlbn,1038016,Bardzo waniliowy, wydajny shader z aktywnym skalowaniem/filtrowaniem tekstur i opcjonalnymi cieniami. Subtelnie ulepszony waniliowy klimat z możliwością konfiguracji.
+,Ah4Q0Hhi,1112674,Shader sprawiający, że Minecraft renderuje świat wyłącznie znakami ASCII!
 ,XaonJnsc,1167228,Retro shader dodający artefakty CRT oraz VCR/VHS.
-,LTvf5Tji,1155908,"Edycja shaderów MakeUp - Ultra Fast, wysoce konfigurowalna, piękna i szybka!"
-,lLqFfGNs,1110131,"Pakiet shaderów skupiony na rozgrywce, w półrealistycznym stylu."
+,LTvf5Tji,1155908,Edycja shaderów MakeUp - Ultra Fast, wysoce konfigurowalna, piękna i szybka!
+,lLqFfGNs,1110131,Pakiet shaderów skupiony na rozgrywce, w półrealistycznym stylu.
 ,1BZ68dI8,1092607,Shader łączący wysoką wydajność z nowymi funkcjami i szerokim zakresem stylów!
-,bNFqrJXS,996289,"Prosty, ale bardzo dobry pakiet motion blur o niskim wpływie na wydajność, ulepszający waniliowe wrażenia!"
+,bNFqrJXS,996289,Prosty, ale bardzo dobry pakiet motion blur o niskim wpływie na wydajność, ulepszający waniliowe wrażenia!
 ,7eXucZxq,331780,Waniliowy Minecraft z odrobiną dodatków!
 ,D5k8BTVz,883885,Poprawia oprawę wizualną bez przeszkadzania w rozgrywce.
 ,BWnGghPW,1058040,Dodaje shader efektów telewizora VHS i nie tylko.
-,tLyAc6iV,1086316,"Stylizowany shader, który nadaje grze retro wygląd!"
-,Kqx96bgP,914435,"Energy Shaders dla Java. Waniliowy shaderpack Minecrafta, który zwiększa żywiołowość i estetykę gry, nadając jej zupełnie nowy styl. Nie wymaga Optifine/Iris!"
-,hgAKxFQg,1078762,"Oparty na Complimentary Unbound, pięknie kolorowy shader Vanilla+, który poprawia wygląd gry, zachowując dobrą wydajność i waniliowy klimat."
+,tLyAc6iV,1086316,Stylizowany shader, który nadaje grze retro wygląd!
+,Kqx96bgP,914435,Energy Shaders dla Java. Waniliowy shaderpack Minecrafta, który zwiększa żywiołowość i estetykę gry, nadając jej zupełnie nowy styl. Nie wymaga Optifine/Iris!
+,hgAKxFQg,1078762,Oparty na Complimentary Unbound, pięknie kolorowy shader Vanilla+, który poprawia wygląd gry, zachowując dobrą wydajność i waniliowy klimat.
 ,5aFJgbak,1091924,Dodaje Motion Blur w Minecraft.
 ,HpOC6pyc,665460,Shadery stworzone z myślą o pięknie.
 ,SvynK6FG,1109406,Zamienia świat w zimę.
-,TH4ZChbH,,
-,Ex07lTtc,,
-,4NqVZgit,,
+,TH4ZChbH,,"Miękkie światło słoneczne, czysta woda i ciepłe noce. Pakiet cieni Iris dla światów, które już kochasz."
+,Ex07lTtc,,"Lekki, przyjazny dla wydajności pakiet shaderów zawierający realistyczną wodę, żywe promienie boskie i ręczne błyskawice emisyjne, starannie zoptymalizowany, aby zapewnić 60 klatek na sekundę na urządzeniach z niższej półki i układach IGPU."
+,4NqVZgit,,"Nadaj Minecraftowi świeży wygląd dzięki ulepszonemu oświetleniu i atmosferze, zachowując jednocześnie jego klasyczny, waniliowy charakter!"
 ,Q1ICdkzj,,
 ,l6di6hYz,,
-,8g4QdJbB,,
-,bXCmt4WM,,
-,Ida6ckCG,,
-,M0BPI7hI,,
-,yFimxtNu,,
+,8g4QdJbB,,"Ten projekt jest inspirowany modułem cieniującym Eclipse, IterationRP i modułem cieniującym HSPE. Shader działa dobrze na telefonach komórkowych."
+,bXCmt4WM,,🇬🇧 Przekształć swój świat Minecrafta dzięki wciągającemu oświetleniu i nastrojowej grafice. 🇷🇺 Преобрази свой мир Minecraft z помощью реалистичного освещения i атмосферной gry.
+,Ida6ckCG,,"Lekki, półrealistyczny pakiet cieni z kinową mgłą, gładkimi gradientami nieba, okrągłym słońcem i księżycem oraz opcjonalnym rozmyciem ruchu. Zawiera menu ustawień w grze."
+,M0BPI7hI,,"Shader inspirowany grafiką promocyjną Mojanga. Gładkie detale, cienie, podkreślenia krawędzi, bloki liści gumy balonowej i wiele więcej!"
+,yFimxtNu,,moduł cieniujący dla miłośników deszczu na komputerach z niższej półki
 ,kNFcEjhS,,
-,i4HaUoDk,,
-,v0ls167y,,
+,i4HaUoDk,,SimplifyShaderPack — jest to moduł cieniujący. Dziękuję za pobranie XD
+,v0ls167y,,"Inspirowany anime pakiet cieni Iris z ilustrowanymi niebami, delikatnymi pastelowymi kolorami, konturami i cieniami światła słonecznego."
 ,vG5QtNwT,,
-,VUMmIDj7,,
-,b6eOhxbm,,
-,ufTCN3P7,,
-,T9AnY83f,,
-,UuwCHIS3,,
-,r0nZtcNz,,
-,E3OFlt83,,
-,EJ1dyMxD,,
-,GWRThy8E,,
-,wrmFZVdg,,
-,iK4iV8VO,,
-,itGx8EqQ,,
-,pcMKaDsV,,
-,XeTLx0Ts,,
-,Y2J6yRI1,,
-,99fE9cOJ,,
-,aE6ouBYi,,
+,VUMmIDj7,,Ten moduł cieniujący Minecraft dodaje niestandardowe kontury do każdego moba!
+,b6eOhxbm,,Prosty i lekki moduł cieniujący przeznaczony dla słabych urządzeń
+,ufTCN3P7,,"Jedyny moduł cieniujący, jakiego będziesz potrzebować!"
+,T9AnY83f,,"Światło, ale nie tylko światło, pozwala cieszyć się zaawansowanym renderowaniem bez opóźnień."
+,UuwCHIS3,,"Lekkie jak światło, piękne jak obraz. Spraw, abyś miał zarówno wysoki FPS, jak i dobrą jakość obrazu."
+,r0nZtcNz,,Shader w fazie rozwoju z globalnym śledzeniem promieni i kilkoma interesującymi funkcjami.
+,E3OFlt83,,"Lekki moduł cieniujący Minecraft dla graczy, którzy chcą lepszej grafiki bez konieczności posiadania sprzętu z najwyższej półki."
+,EJ1dyMxD,,Mello to moduł cieniujący o wysokiej wydajności i świetnej grafice.
+,GWRThy8E,,"Wysokiej jakości, realistyczny pakiet cieni z lekką stylizowaną krawędzią."
+,wrmFZVdg,,"Przekształcaj swoje światy Minecrafta za pomocą odblaskowej wody, miękkich cieni, atmosferycznego nieba i falujących liści. Wybierz swój wygląd dzięki konfigurowalnym profilom jakości."
+,iK4iV8VO,,"Lekki moduł cieniujący stworzony dla sprzętu z niższej półki, nawet starszych procesorów graficznych, takich jak seria NVIDIA GeForce GT. .SuperMeltedMatter.Lekki.LowEnd.SaveTF2"
+,itGx8EqQ,,"Brisa Lite to lekki moduł cieniujący Minecraft skupiający się na płynnej wydajności, żywym oświetleniu, miękkich cieniach i pięknej grafice bez utraty FPS."
+,pcMKaDsV,,"Zaawansowany moduł cieniujący ray tracing (PT+SSRT,GI) z dynamiczną pogodą i efektami przetwarzania końcowego. 高级着色器,支持光线追踪(PT路径追踪+SSGI),动态天气、多层云和许多高级后期处理效果"
+,XeTLx0Ts,,"Skoncentrowany na wydajności moduł cieniujący Minecrafta z ulepszonym oświetleniem, atmosferyczną mgłą, rozkwitem, grafiką wody i cieniami, zaprojektowany z myślą o sprzęcie z niższej półki."
+,Y2J6yRI1,,Shader stworzony po prostu dla zabawy i hobby
+,99fE9cOJ,,"Eksperymentalny moduł cieniujący, który zniekształca świat szumem, tworząc surrealistyczny i klimatyczny efekt wizualny. Kompatybilny z Iris i OptiFine."
+,aE6ouBYi,,Lekki pakiet shaderów Temporal Anti-Aliasing.
 ,HIReN4tM,,
-,WWnqhWeH,,
-,ZMDDXGl0,,
-,g8XFxSeP,,
-,cOY8vlyQ,,
-,JMcDg496,,
-,WwzQD0SU,,
-,2cw8yKvY,,
-,pWeVnXDz,,
-,1I3dfiuC,,
-,W5bzJMwc,,
-,pH4riL7j,,
-,fIae0ZD5,,
-,9rdRg62O,,
-,JrocOsNB,,
-,uKUzCNsg,,
+,WWnqhWeH,,"Ciepłe, słabe światło słoneczne przed cichym cieniem, miękkimi chmurami wolumetrycznymi i ciemną wodą odbijającą brzeg. Odroczony pakiet cieni dla Iris o spokojnym, kinowym wyglądzie."
+,ZMDDXGl0,,"Widelec miniaturowego modułu cieniującego Minecraft autorstwa Mateusa A. Kreucha, z dużą warstwą rozszerzenia wizualnego."
+,g8XFxSeP,,"To kolorowe, nostalgiczne klimaty z mieszanką estetyki vintage i ponadczasowego stylu retro"
+,cOY8vlyQ,,Shader z kilkoma cieniami! Zabarwienie!
+,JMcDg496,,Ten projekt doprowadzi Cię do wymiotów!
+,WwzQD0SU,,"Płynny moduł cieniujący, który można uruchomić na dowolnym systemie"
+,2cw8yKvY,,Ten moduł cieniujący jest przeznaczony dla komputerów o niskiej wydajności lub po prostu jeśli potrzebujesz prostego modułu cieniującego.
+,pWeVnXDz,,"Światło i cień ulepsza Minecrafta o ulepszone oświetlenie bloków i nieba, cienie oparte na mapach cieni, okluzję przewodu pokarmowego, wsparcie materiałowe LabPBR i atmosferyczne efekty wizualne."
+,1I3dfiuC,,Doruk's Shader Plus to moduł cieniujący premium oparty na Mellow.
+,W5bzJMwc,,"Jest to lekki pakiet cieniujący, który sprawia, że ​​Minecraft wygląda niesamowicie i zapewnia kompatybilność z urządzeniami mobilnymi."
+,pH4riL7j,,"mój własny mały moduł cieniujący, który jest bardzo dziwny, lol"
+,fIae0ZD5,,"PlusM1 to pakiet cieni przeznaczony dla graczy poszukujących nowoczesnych wrażeń graficznych bez poświęcania istoty i tożsamości wizualnej Minecrafta. Łączy w sobie dynamiczne cienie, wciągające oświetlenie atmosferyczne i płynne efekty pogodowe."
+,9rdRg62O,,60-100 FPS na Intel HD - nie jest potrzebny procesor graficzny! Lite moduł cieniujący z God Rays i Dark Caves
+,JrocOsNB,,"Shaderpack dla Minecraft Java, dodaje jasne światło i cienie"
+,uKUzCNsg,,Wygładzanie (SMAA) i wyostrzanie dla wanilii lub irysa
 ,WTBaGxsU,,
 ,cdZAl3l6,,
-,HSeYKX4p,,
-,crTs8oka,,
-,oAeXD5jG,,
-,HkMe13oU,,
-,UqY4RQhr,,
-,JH3s1XBW,,
-,4j2IMXWX,,
-,R9p5LgWC,,
-,FASazh1z,,
+,HSeYKX4p,,Ten moduł cieniujący po prostu dodaje kilka kolorów i cieni charakterystycznych dla bloków. Został stworzony do pracy w minimalnych konfiguracjach.
+,crTs8oka,,Dodanie lekkich shaderów przy zachowaniu wydajności.
+,oAeXD5jG,,"Cóż, strasznie się nudziłam, więc zrobiłam ultraszybką edycję makijażu, więc wyglądało to jak Kane i Lynch albo wtv"
+,HkMe13oU,,"Ultimate Fusion Shaders to pakiet shaderów Minecraft Java Edition zaprojektowany, aby przekształcić grę w piękne niebo, realistyczne oświetlenie, dynamiczne chmury, odbijającą wodę i wciągające efekty atmosferyczne. Zawiera świecące wschody i zachody słońca, szczegóły"
+,UqY4RQhr,,"WINDOWS Prosty, lekki moduł cieniujący dla tych, którzy chcą świetnej grafiki, zachowując jednocześnie liczbę klatek na sekundę."
+,JH3s1XBW,,"MACOS Prosty, lekki shader dla tych, którzy chcą świetnej grafiki, zachowując jednocześnie liczbę klatek na sekundę."
+,4j2IMXWX,,Zamień waniliowy świecący moduł cieniujący na zoptymalizowany i ładniejszy imo
+,R9p5LgWC,,Dodaje działający interfejs klienta 2008
+,FASazh1z,,"Shadery Nivora charakteryzują się zrównoważonymi kolorami, delikatniejszym światłem słonecznym, delikatnym kwitnieniem i piękną atmosferą inspirowaną wanilią bez nadmiernych efektów wizualnych."
 ,GXne9Rh0,,
-,9Rg9KKDK,,
-,yFRLQ6nx,,
-,8d8lkScD,,
-,dti7mEIx,,
+,9Rg9KKDK,,"Ciepłe, stylizowane oświetlenie oparte na zintegrowanej grafice"
+,yFRLQ6nx,,To jest moduł cieniujący Minecraft Java Edition w wersji 26.2. Ten moduł cieniujący jest kompatybilny z Iris w wersji 1.11.1. Ten moduł cieniujący dodaje realistyczne światła i cienie oraz kwitnienie do Minecrafta.
+,8d8lkScD,,Odwraca wszystkie kolory na przeciwieństwa.
+,dti7mEIx,,Umożliwia projekcję panini zamiast domyślnej projekcji prostoliniowej Minecrafta przy bardzo niskim koszcie wydajności
 ,pC9mvjo2,,
-,z9uzFtZT,,
-,SkEg5Q6H,,
-,4X4NFRB3,,
-,whtMJjFZ,,
-,rigq3TbB,,
-,tDNoLyAo,,
-,o3z6MbSg,,
-,yHwtds5X,,
-,a7BJsHow,,
-,nXx7itrW,,
-,Xng19eSP,,
-,SQvhCttl,,
-,bWgFkY1H,,
+,z9uzFtZT,,"Sprawia, że ​​ekran staje się pomarańczowy, podobnie jak ustawienia na telefonach i komputerach"
+,SkEg5Q6H,,Wślizgnij się pod nieustannie przetaczającą się kulę dyskotekową z tym czarującym blaskiem.
+,4X4NFRB3,,"Inspirowany anime pakiet cieni do gry Minecraft, zawierający wyraźne kontury bloków w technologii cel-shading, puszyste chmury i świecące rudy. Nadaje grze żywą, przytulną estetykę z eleganckim i satysfakcjonującym schematem wyboru bloków"
+,whtMJjFZ,,"Ciepłe kolory Lite, cienie słońca, kołysające się rośliny oraz woda i lawa o prawdziwej powierzchni. Cięższy niż Lite, nadal dobrze na normalnym komputerze PC."
+,rigq3TbB,,"Pakiet cieni, który sprawia, że ​​wszystko staje się oślepiającą pustką."
+,tDNoLyAo,,"Lekkie shadery, które działają na starych i nowych komputerach PC, ale wyglądają niezwykle realistycznie: czysta woda, prawdziwe nocne niebo, marzycielski koniec, miękkie cienie. 5 ustawień wstępnych od Potato do Ultra. Iris i OptiFine, 1.21+."
+,o3z6MbSg,,"Ultralekki moduł cieniujący stworzony z myślą o maksymalnej liczbie klatek na sekundę na urządzeniach z niższej półki. Dodaje miękkie oświetlenie i delikatne fale wody, zachowując nietkniętą wodę waniliową. Współpracuje z Iris i OptiFine, od 1.19 do 26.3."
+,yHwtds5X,,"Własny i fajny moduł cieniujący Minecraft, który ulepszy Twój świat"
+,a7BJsHow,,"Filmowy...Żywy, żywy, jasny, kolorowy..."
+,nXx7itrW,,Poza Minecraftem. W Rzeczywistość
+,Xng19eSP,,Proste shadery Minecrafta dla urządzeń z niższej półki
+,SQvhCttl,,"Realistyczne oświetlenie i nastrojowa grafika, starannie zoptymalizowane pod kątem płynnego działania."
+,bWgFkY1H,,"Tętniący życiem moduł cieniujący Minecrafta z animowaną przyrodą, dynamicznymi latarniami i łańcuchami, świecącymi portalami, nastrojowym oświetleniem, efektami wodnymi i szerokimi możliwościami dostosowywania."
 ,b8176M1z,,
-,y4W832kH,,
-,quyQHxX7,,
-,cp1mknH2,,
-,HgWVd3hC,,
-,DoODk4HD,,
-,dJEvIEin,,
-,8Pp5Mitp,,
-,dECMsfLq,,
-,j4zLgsSj,,
-,F02G3fXw,,
-,GboFX9a3,,
-,ioPkf1jI,,
-,iSAqbF7x,,
-,L5dehyse,,
-,qpA3SxtS,,
-,F03D4KFh,,
-,V2DYYxvS,,
-,1L9qsAbm,,
-,ZZVgotgI,,
-,frac8sks,,
-,Rn5nNhVt,,
+,y4W832kH,,"Pakiet cieni dla Iris z fizycznym niebem, miękkimi cieniami, chmurami wolumetrycznymi i czystą wodą, z waniliową jasnością w jaskiniach i w nocy."
+,quyQHxX7,,"Realistyczny, profesjonalny moduł cieniujący premium Minecraft"
+,cp1mknH2,,Lekki rozjaśniający moduł cieniujący do Crystal PvP.
+,HgWVd3hC,,"Ten pakiet cieni może przekroczyć limity komputerów klasy low-end, ponieważ zapewnia wysoką liczbę klatek na sekundę, ale także zapewnia oszałamiającą grafikę. Efekty wizualne można w pełni konfigurować w ustawieniach modułu cieniującego. Cieszyć się!"
+,DoODk4HD,,"Moduł cieniujący, który poprawia styl Minecrafta zamiast go zastępować"
+,dJEvIEin,,"Lekki pakiet cieni z pięknym oświetleniem, miękkimi cieniami, żywym niebem i realistyczną wodą, zoptymalizowany dla komputerów z niższej i średniej półki."
+,8Pp5Mitp,,"EarthShade EarthShade to nowoczesny, realistyczny pakiet shaderów dla iris/optifine, który ma bardzo dobry świat, dolny i końcowy są wciąż w toku (nadal występują błędy wizualne, proszę o wsparcie mojego projektu)"
+,dECMsfLq,,Pakiet cieni pozwalający uzyskać oświetlenie w stylu ligi rakietowej!
+,j4zLgsSj,,"Lekki, marzycielski pakiet shaderów dla komputerów z niższej półki i zintegrowanej grafiki. Miękkie światło, zamglone niebo, delikatna atmosfera i wysoka liczba klatek na sekundę — bez ray tracingu, bez wzdęć, po prostu gładka, marzycielska wanilia+ grafika."
+,F02G3fXw,,"Moduł cieniujący, który próbuje odtworzyć efekt „Stylu głębi” widoczny w edycjach TikTok."
+,GboFX9a3,,"Ultralekki pakiet shaderów dla komputerów z niższej półki, z falującymi liśćmi, zoptymalizowaną wydajnością i zerowym opóźnieniem."
+,ioPkf1jI,,"Promienie słoneczne, miękkie kolorowe cienie, falująca woda i rośliny, dynamiczne niebo i filmowy rozkwit — pakiet cieni, który sprawia, że ​​Minecraft wygląda niesamowicie."
+,iSAqbF7x,,Shader fantasy Minecraft z ładną grafiką i działa dobrze.
+,L5dehyse,,"Shader tak dobry, że twój komputer go nie obsłuży. Albo załaduj to naprawdę"
+,qpA3SxtS,,Wysokowydajny moduł cieniujący wywodzący się z Mellow. Obsługuj kompilacje z niższej i wyższej półki. Działa nawet na zintegrowanej grafice!
+,F03D4KFh,,"Prawie waniliowe shadery z realistycznym oświetleniem: cienie słońca i księżyca, ciepłe światło latarki z miękkimi cieniami, podświetlenie (oświetlenie krawędziowe) i cieniowanie narożników. OptiFine i Iris; Minecraft 1.16.5–26.3."
+,V2DYYxvS,,"Dobrze działający, bardzo konfigurowalny moduł cieniujący inspirowany fałszywym śledzeniem promieni/RTX Bedrock."
+,1L9qsAbm,,"Lekki pakiet cieni do Minecrafta, który symuluje Protanopię, Deuteranopię, Tritanopię i Achromatopsję w czasie rzeczywistym."
+,ZZVgotgI,,Więc Vanilla - mały moduł cieniujący dla waniliowego Minecrafta
+,frac8sks,,"Cieniowanie o mglistym i ciepłym wyglądzie. Wykorzystuje nowe funkcje dodane przez Iris, aby uzyskać efekty wcześniej niemożliwe do osiągnięcia."
+,Rn5nNhVt,,"Pakiet kinowych shaderów o wysokiej wydajności, zawierający realistyczne chmury proceduralne, gładkie fale wody i żywe kolory zoptymalizowane pod kątem płynnej rozgrywki."
 ,ZQ2ILXE5,,
-,69WtIL3W,,
-,j5OKSjVO,,
+,69WtIL3W,,"Ciepły, nostalgiczny pakiet cieni, dzięki któremu każde popołudnie w Minecraft będzie jak wspomnienie. Złote światło, delikatna mgiełka, dryfujące boskie promienie, pomalowane chmury i czysta, żywa woda."
+,j5OKSjVO,,"Zmienia Minecraft w drukowany komiks: rastrowe kropki, stonowane kolory, kontury atramentu i niebo Ben-Day."
 ,YBxHE85X,,
-,1x0tnMFF,,
-,fjTCryQj,,
-,8riXSAMP,,
-,y5vfr9HA,,
-,QtsvJBsT,,
-,94NeFeu4,,
-,CNDxwBeO,,
+,1x0tnMFF,,"Filmowy, ale lekki moduł cieniujący skupiający się na pięknym oświetleniu, atmosferycznym niebie i wciągającym świecie."
+,fjTCryQj,,"Lekki, stylizowany pakiet cieni z miękkim oświetleniem, bogatymi cieniami i atmosferycznym niebem, stworzony z myślą o wydajności."
+,8riXSAMP,,Ten moduł cieniujący dodaje oświetlenie do gry i zapewnia dobre wrażenia świetlne graczom o niskiej wydajności komputery.
+,y5vfr9HA,,"Realistyczny pakiet cieni dla Iris: niebo oparte na fizyce, chmury wolumetryczne, szczegółowa woda, deszcz z kałużami i kroplami, miękkie cienie, kolorowe światło blokowe i zorza polarna."
+,QtsvJBsT,,"Żywy moduł cieniujący ze świecącymi chmurami, kolorowym oświetleniem i ulepszoną atmosferą."
+,94NeFeu4,,Zoptymalizowana wersja SalicylicShaders z lepszymi chmurami i cieniami.
+,CNDxwBeO,,ładny moduł cieniujący dla irysa Minecrafta
 ,vU3ltJcl,,
-,grDZyCea,,
-,xRdgoveU,,
+,grDZyCea,,"WarmToon: ciepłe, kreskówkowe shadery dla OptiFine i Iris. Minecraft tak, jak wygląda na zwiastunach: miękkie złote światło, delikatne cienie i przytulne, ciepłe kolory."
+,xRdgoveU,,"Moduł cieniujący rysuje dwa paski, górny i dolny, dokładnie tak jak film."
 ,Bw9ayJxa,,
-,wzS9q73B,,
-,nshTeIRo,,
-,YyPJLm6m,,
-,cOGguazG,,
-,y2DJU4H3,,
-,S3qxPklg,,
-,wZuaoPKt,,
-,tc4vX1kU,,
-,PPtMEiLU,,
+,wzS9q73B,,"Wizja ciemnego echa: rozszerzające się pierścienie światła omiatają czarny świat i ujawniają kontury bloków. 37 kolorów, 7 profili, 100-stopniowe suwaki, jeden tani karnet. Тёмное эхо-зрение: расходящиеся волны света подсвечивают контуры блоков в темноте. 37 dni, 7 miesięcy"
+,nshTeIRo,,"Miniaturowy widelec do shaderów. Dodanie obsługi Blooma, kolorowego oświetlenia, emisji, promieni słonecznych i Voxy."
+,YyPJLm6m,,"Realistyczny pakiet cieniujący waniliowy + skupiający się na spokojnym, ciepłym oświetleniu, naturalnym niebie, miękkich cieniach i wciągającej wodzie."
+,cOGguazG,,"Prosty moduł cieniujący, który zwiększa intensywność, dodaje prosty cień i jest wydajny"
+,y2DJU4H3,,Każdy efekt jest dostrojony pod kątem głębi i realizmu.
+,S3qxPklg,,"Zbudowany jako oczyszczona, jaśniejsza i bardziej naturalnie wyglądająca rozwidlenie shaderów Body Camera."
+,wZuaoPKt,,"Lekki, jednoprzebiegowy pakiet modułów cieniujących Minecraft skupiający się na odbiciach w stylu PBR i reakcji materiału"
+,tc4vX1kU,,"Skoncentrowany na wydajności, konfigurowalny pakiet shaderów, obecnie zablokowany w predefiniowanym stylu „Realistyczny”."
+,PPtMEiLU,,"Ciepły pakiet cieni w kreskówkowym stylu dla Iris: żywa woda, kolorowe niebo, Nether zabarwiony przez każdy biom i Kres zamieniony w przestrzeń kosmiczną z planetą Ziemią, galaktyką, promami kosmicznymi i astronautą."
 ,FXpJpBF6,,
-,uh5zMOHB,,
-,PccXNiQo,,
-,woNcvB9X,,
-,T3DBNJDQ,,
-,UfByrKDb,,
-,prStxnfl,,
-,Sg9Xk4th,,
-,sp1FliB0,,
-,wlMXrWqB,,
-,wbbGdolS,,
-,JS0DDk1D,,
-,elg5yc8k,,
-,OLiD3cNr,,
-,jbA7c5LN,,
-,eyZ7qEt5,,
-,MDCHjtuJ,,
+,uh5zMOHB,,"Minimalistyczny moduł cieniujący, zaprojektowany tak, aby zachować oryginalny klimat Minecrafta"
+,PccXNiQo,,Dodaje retro statyczny szum i efekt usterki kamery monitorującej inspirowany grą Five Nights at Freddy's (FNAF).
+,woNcvB9X,,"Świat na krawędzi upadku: niesamowite przestrzenie graniczne wtapiają się w neonowe usterki, wypaczające się bloki i błyski. Wymazana rzeczywistość."
+,T3DBNJDQ,,"Ultralekki moduł cieniujący dla każdej wersji, ale jeszcze nie teraz. Czysta matematyka GPU zapewniająca stabilne 30 FPS na laptopach z niższej półki. 0% odpadów VRAM."
+,UfByrKDb,,"Ożyw swój świat Minecrafta dzięki żywemu oświetleniu inspirowanemu anime, dynamicznej pogodzie, realistycznej wodzie, atmosferycznej mgle i wciągającym efektom środowiskowym."
+,prStxnfl,,"Dappled Shaders od Eptune to przekolorowany, jesienny rozwidlenie uzupełniających shaderów."
+,Sg9Xk4th,,"Ten pakiet cieni dodaje półrealistyczne chmury, bardzo dobre boże i zorze w śnieżnych biomach. A co najlepsze. Ziemniak mógłby to uruchomić!"
+,sp1FliB0,,"Lekki moduł cieniujący Minecraft z miękkim oświetleniem, realistyczną wodą, pięknym niebem i płynną wydajnością."
+,wlMXrWqB,,podstawowy moduł cieniujący zakodowany przez sztuczną inteligencję autorstwa Yt:@AmiChoiGame
+,wbbGdolS,,Shader z czarną dziurą i gwiazdami z kosmosu
+,JS0DDk1D,,Ten projekt zawiera wiele rozwiązań antyaliasingowych.
+,elg5yc8k,,"niezwykle lekki moduł cieniujący, który dodaje bardzo gęstą mgłę i umożliwia usunięcie tej mgły za pomocą źródeł światła"
+,OLiD3cNr,,Minecraft poprzez skamieniały bursztyn.
+,jbA7c5LN,,"Ciemny, klimatyczny shader dla Ciebie"
+,eyZ7qEt5,,"Sunlit Shaders to mroczniejszy, kinowy pakiet cieni do gry Minecraft, zawierający miękkie cienie, ciepłe światło słoneczne, świecące zachody słońca, odbijającą wodę, animowane liście, chmury, kwiaty i ulepszone oświetlenie."
+,MDCHjtuJ,,"Sprawia, że ​​Księżyc renderuje się przed Słońcem, dzięki czemu zaćmienia stają się możliwe dzięki pakietom danych. Obsługuje Voxy. Opcjonalny przełącznik projekcji Panini, który jest domyślnie wyłączony."
 ,4c91isIL,,
-,b3S7fxCy,,
-,meyJP1eJ,,
-,kmwfVOoi,,
-,W3QK7DQz,,
-,l6Uqs2fS,,
-,Q6RQF9Oa,,
-,BrRak9pu,,
-,rinvvngy,,
-,DiGQENDV,,
-,yY9oI7oz,,
-,6NnvPzWJ,,
-,Gdq9dXUk,,
-,z8EjLYqN,,
-,chKtnjkM,,
-,McUqXQ0J,,
-,yhXP52S3,,
-,VP9picRm,,
-,PgdT4v4a,,
-,xJNabPID,,
-,s8ZCVd1a,,
-,LypdYQ63,,
-,OT1P0oHO,,
-,bvDpxd8c,,
-,EQs4Ewl7,,
-,hNGQT69K,,
-,68DAChCV,,
-,a8nz2nHG,,
-,2euhaJq5,,
-,2jvH1Rcl,,
-,5FTpbyBl,,
-,gGrRQIse,,
-,MVFwE4xD,,
-,XuGx9Ezb,,
-,IsJZJfNT,,
-,kih5VmNo,,
-,jiOSfcba,,
+,b3S7fxCy,,Ten moduł cieniujący zwiększa jasność gry.
+,meyJP1eJ,,Najbardziej realistyczna czarna dziura w Minecrafcie.
+,kmwfVOoi,,"[WIP] Pakiet shaderów rozgrywki oparty na uzupełniającym, przeprojektowanym obrazie, który zawiera kolorowe bloki światła z ostrymi cieniami"
+,W3QK7DQz,,"Renderowanie waniliowe, ale z TAA"
+,l6Uqs2fS,,Próba odtworzenia nowego „Vibrant Visuals” dla Iris.
+,Q6RQF9Oa,,Shader nastawiony na maksymalną prędkość przy zachowaniu dobrej grafiki. Skalowalne od komputerów z niższej do wyższej półki.
+,BrRak9pu,,"Czyste, wysokowydajne shadery dla nowoczesnego sprzętu"
+,rinvvngy,,"FullBright2 nazywa się teraz Clarity i usuwa wszystkie cienie i mgłę, dzięki czemu wszędzie widzisz wyraźnie i można go używać do kopania lub podróżowania nocą."
+,DiGQENDV,,Lux to wysokiej jakości pakiet shaderów Minecraft: Java Edition oparty na modułach cieniujących BSL kapitana Tatsu.
+,yY9oI7oz,,"Próba w miarę realistycznego shadera, który zachowuje przyzwoitą wydajność; dla Minecrafta Java."
+,6NnvPzWJ,,Lekki pakiet cieniujący zaprojektowany w celu uwydatnienia waniliowej estetyki.
+,Gdq9dXUk,,"Shadery bez modów i utraty FPS. Kompatybilność z 26.1-1.20.5 Vanilla, Sodium i innymi modami!"
+,z8EjLYqN,,"Bardzo zoptymalizowany pakiet shaderów dla MC: edycja Java, dostępny od 2012 roku! Działa na każdym sprzęcie i obsługuje każdą wersję MC od 1.7.10."
+,chKtnjkM,,Bardzo prosty i najlepszy moduł cieniujący dla Ciebie!
+,McUqXQ0J,,"Do bardzo szybkiego modułu cieniującego dla komputerów Potato dodano Just Colored Lighting i Dynamic Lights, z opcjonalnymi cieniami, skalowaniem tekstur i doskonałą obsługą PBR. Obsługiwane są także horyzonty Voxy i Distant."
+,yhXP52S3,,"Stosunkowo prosty moduł cieniujący dla Minecrafta, stworzony w celu emulacji wyglądu starych nagrań VHS."
+,VP9picRm,,Wydajny i żywy moduł cieniujący Minecraft.
+,PgdT4v4a,,"Glimmer to pakiet cieni do gry Minecraft zaprojektowany tak, aby był prosty i wydajny, przy jednoczesnym zachowaniu fizycznego i naturalnego wyglądu."
+,xJNabPID,,"Iris Shader, który daje latarkę!"
+,s8ZCVd1a,,Ulepszona wersja EclipseLite we współpracy z Gamerem Benem
+,LypdYQ63,,[WIP] Półrealistyczny pakiet cieni do Minecrafta z żywym stylem wizualnym.  Na podstawie Complementary Reimagined.
+,OT1P0oHO,,"Cienie, falująca woda i lawa"
+,bvDpxd8c,,Wysokiej jakości realistyczny pakiet cieni do gry Minecraft.
+,EQs4Ewl7,,"Allium, edycja uzupełniająca niezwiązana. Popchnij kreatywność do granic możliwości."
+,hNGQT69K,,"Czysty, żywy moduł cieniujący o dobrej wydajności!"
+,68DAChCV,,Świeży i przejrzysty pakiet cieni z motywem wiosennym.
+,a8nz2nHG,,Retrokomputery w Minecrafcie
+,2euhaJq5,,Lekki moduł cieniujący dla sprzętu z niższej półki — w stylu waniliowym
+,2jvH1Rcl,,"Poprawia wygląd waniliowego MC za pomocą cieni, odbić i nie tylko. Działa na każdym ziemniaku!"
+,5FTpbyBl,,"Prosty moduł cieniujący, którego celem jest imitacja wyglądu gier PSX."
+,gGrRQIse,,"Spraw, aby Twoja gra wyglądała jak zwiastun Minecrafta, ale z większą liczbą klatek na sekundę."
+,MVFwE4xD,,Wydajny moduł cieniujący inspirowany wanilią dla Minecraft Java
+,XuGx9Ezb,,"Pakiet cieniujący, którego celem jest zapewnienie jasności wszędzie, przy jednoczesnym zachowaniu estetyki gry."
+,IsJZJfNT,,Shader emulujący vintage i Lo-Fi.
+,kih5VmNo,,"Prosty pakiet cieni, którego celem jest odtworzenie stylu wizualnego Lethal Company."
+,jiOSfcba,,"BTB to moduł cieniujący, który emuluje wygląd starych gier 3D retro na PS1."
 ,2vBMeaEW,,
-,ZuJPfLHp,,
-,xM96NJmk,,
-,9gxVXUDr,,
-,m9mH4vjB,,
-,gxUihgVw,,
-,zf7q9mVY,,
-,7FjF4us6,,
-,3cdrsl5X,,
-,dzx2zisP,,
-,iZBu2k8u,,
-,RC7Z2EaZ,,
-,iCrp3Ew5,,
-,ZUcNZHzL,,
+,ZuJPfLHp,,"Przekształć Minecraft w magiczny świat fantasy pełen świecących nocnych świetlików, migoczących zorzy polarnej, żywego kinowego oświetlenia i dynamicznej pogody."
+,xM96NJmk,,"YoFPS to edycja Shaderów Chocapic13, która koncentruje się na jakości i wydajności."
+,9gxVXUDr,,"Kinowe shadery dla Minecraft Java z czarną i białą dziurą w End, nastrojowym oświetleniem, chmurami wolumetrycznymi, odbiciami wody i kinowym autofokusem."
+,m9mH4vjB,,"[WIP] Moduł cieniujący Minecrafta, który stara się uchwycić część piękna prawdziwego życia w połączeniu z wyjątkową atmosferą i blokowym pięknem gry Minecraft, którą wszyscy pokochaliśmy"
+,gxUihgVw,,"Sprawia, że ​​wykończenia zbroi świecą w ciemności. Nie potrzeba żadnych modów!"
+,zf7q9mVY,,"Pakiet cieniujący do śledzenia ścieżki dla moda vulkanite, lepszy niż pakiet demonstracyjny"
+,7FjF4us6,,"Moduł cieniujący w stylu waniliowym z kolorowymi światłami, wieloma funkcjami poprawiającymi jakość życia i ulepszeniami wizualnymi mającymi na celu najwyższą wydajność."
+,3cdrsl5X,,"PixelCraft Shaders to uzupełniająca edycja Shaderów, której celem jest replikowanie grafiki pikselowej. Każdy zrzut ekranu to nowe dzieło sztuki ożywione!"
+,dzx2zisP,,Vanilla+ Shader obsługujący Optifine i Iris Prawie nie wpływa na wydajność
+,iZBu2k8u,,"Stylizowana, jasna atmosfera fantasy"
+,RC7Z2EaZ,,Ten moduł cieniujący przekształci Twoją grę w piękną zimową krainę czarów.
+,iCrp3Ew5,,"Stylizowany moduł cieniujący fantasy zaprojektowany, aby ożywić Twój świat mc (prace w toku)"
+,ZUcNZHzL,,"Dodaje prosty suwak, który pozwala zmienić nasycenie"
+,Xjk5GVRr,,"Wanilia, odpowiednio oświetlona – wciśnięta do końca. Zaćmienie słońca i zorza co noc, zaćmienia, świecące rudy. 1.19.x-26.4.x!"
+,WsoFVMgc,,Stylizacja spotyka się z wydajnością
+,28H2irfC,,Lekki moduł cieniujący z realistycznym oświetleniem i miękkimi cieniami dla gry Minecraft.
+,ex3sx5Wn,,"Filmowe i wysoce konfigurowalne wrażenia wizualne dla gry Minecraft. Eksploruj nowe niebo, dynamiczne oświetlenie, chmury wolumetryczne i atmosfery planet bez potrzeby posiadania wysokiej klasy procesora graficznego."
+,SAiL7h1f,,"Lekki pakiet cieniujący z chmurami wolumetrycznymi, promieniami świetlnymi i miękkim, kinowym oświetleniem. Zbudowany tak, aby działał płynnie na urządzeniach z niższej półki i zapewniał duże możliwości dostosowywania. Alternatif yang lebih pendek: Miękkie, kinowe shadery z wolumetrycznymi chmurami i promieniami świetlnymi. Wykonane, aby"
+,o8xggQ8S,,Shader w stylu retro dla Minecrafta!
+,H0NzCzIx,,"Edycja Trace - Radianced! moduł cieniujący. Dodaje opcje chmury w stylu waniliowym, nową wodę pikseli, więcej stylów i mnóstwo dodatkowych suwaków."
+,W2roaN8R,,"Promienna wersja Ulepszeń Meeka. Edycja Trace - Radianced! moduł cieniujący. Dodaje opcje chmury w stylu waniliowym, nową wodę pikseli, więcej stylów i mnóstwo dodatkowych suwaków."
+,vRmou5uM,,"Shadery wizualne kierują się jedną prostą filozofią: piękna grafika, płynna wydajność i wciągające wrażenia z gry Minecraft dla każdego."
+,t6fe7kkn,,"Lekki moduł cieniujący Vanilla+ charakteryzujący się wyraźnymi odbiciami blokowymi, żywym niebem i atmosferycznymi wymiarami"
+,2cKvwlEZ,,"Staram się, aby pogoda w Minecrafcie wyglądała pięknie."
+,fVElstMy,,"Shader oparty na oryginalnym stylu, który może dodać kontury obiektom gry i nadać grafice bardziej kreskówkowy"
+,ckTKAs2b,,"Shader, który będzie próbował stworzyć mistyczną atmosferę, wciąż w fazie rozwoju."
+,oUtFVqSY,,Osobista prosta modyfikacja Sundial Lite.
+,GQzMXmzH,,"Lekki, wierny waniliowym pakiet cieni z miękkimi chmurami, czystą wodą, ciepłym oświetleniem blokowym i wysoką liczbą klatek na sekundę."
+,IKa4ktHZ,,"Pakiet, który dodaje konturu wszystkiemu!"
+,EGLiNMH2,,"Rift Shaders to ultralekki pakiet shaderów, który dodaje podstawowe funkcje shaderów. Jakieś efekty, trochę cieni, wiesz?"
+,AZUZhdiB,,"Moduł cieniujący, który sprawia, że ​​chmury są białe, a wszystko inne czarne"
+,CGMMa4Ji,,"Cienie o lekkim, deszczowym zapachu."
+,PFPUNiJp,,Pakiet zasobów o tematyce śnieżnej i zimowej!
+,qTyRpMMN,,Parhelion to półrealistyczny moduł cieniujący fantasy z globalnym oświetleniem.
+,ZqKbFLAg,,"Pakiet cieni w stylu fantasy, który zamienia Minecraft w magiczny świat: świecące zorze polarne, mgławice, spadające gwiazdy, zaczarowana woda i ciepłe, żywe światło. Obsługuje Iris, Oculus i OptiFine."
+,TxpEaMDk,,Aktualizacja wizualna i wydajnościowa do wersji ComplementaryUnbound.
+,NRNJNS9V,,Ulepszenie wyglądu i wydajności do wersji Complementary Reimagined.
+,CEkE0ksb,,"Klimatyczny pakiet cieni do gry Minecraft z kinowym oświetleniem, głębokimi cieniami, odbijającą wodę, delikatną mgłą i ciemnymi, nastrojowymi nocami."
+,BG3xXXpg,,"Prosty i lekki moduł cieniujący przeznaczony dla komputerów z niższej półki, zapewniający lepsze oświetlenie, cienie i efekty wizualne, przy jednoczesnym zachowaniu płynnej wydajności."
+,Ke5GgIX9,,"Wysokiej klasy moduł cieniujący Minecraft z realistycznym oświetleniem, cieniami, odbiciami, chmurami wolumetrycznymi i kinową grafiką."
+,82h7iXMB,,"Wysokiej jakości moduł cieniujący Minecraft skupiający się na oszałamiającej grafice, realistycznym oświetleniu, szczegółowych cieniach, pięknych odbiciach wody i wciągającej atmosferze."
+,lQS5G5xC,,"Płaski, betonowy pakiet zasobów"
+,8qpb0TzT,,"Shadery Vanilla+, które działają na ziemniaku i sięgają aż do oświetlenia opartego na ścieżce. Żywe niebo, pory roku, fale brzegowe i czarna dziura na Końcu."
+,N1BIOvQX,,Powrót ulubieńca z dawnych czasów! Lekki i szybki! Przerobiono i przeniesiono z ulepszonej wersji domyślnej.
+,OzlXkXyM,,Dodaj przezroczystość do brył!
+,1KNMo6Id,,TrueLightFX to niestandardowy moduł cieniujący Minecraft oferujący szeroką gamę dostosowywalnych ustawień.
+,rbegsPUw,,Shader zorientowany na realizm z wieloma ustawieniami.
+,ERzpKqiQ,,Bardziej fajny i ziemniaczany moduł cieniujący!
+,IncNSyyi,,"Bardzo lekki pakiet shaderów dla Minecrafta, zaprojektowany do działania na słabszym sprzęcie."
+,4vvEmj8p,,Prosty moduł cieniujący Minecraft skupiający się na realistycznym renderowaniu wody i subtelnych ulepszeniach wizualnych.
+,OCmyF3Cs,,"Mglisty, mglisty moduł cieniujący dla przytulnych, kinowych światów: miękka mgła, fazy księżyca z rzadkimi Krwawymi Księżycami, woda, deszcz i kałuże w porze dnia oraz pełen burz End."
+,IRyEg0Sb,,Pakiet cieni stworzony dla pakietów modów horroru
+,wWS77kEk,,Prosty moduł cieniujący Minecraft dla urządzeń o niskiej specyfikacji
+,dxoTuov8,,"Shadery dla Minecraft Java 26.3 i 26.4 bez modów: falujące liście i trawa, złote zachody słońca, niebieskie światło księżyca, ciepłe światło pochodni, blask i miękkie cienie. Pakiet zasobów plus mały pakiet danych. Bez Iris, bez OptiFine, bez modułu ładującego."
+,gwFCxJ4E,,"Pakiet, w którym wszystkie tekstury są animowane i poruszają się!"
+,JKmV3P8J,,Zrób Minecrafta czarno-białego
+,2gKiWP6Y,,Trwałe echa ramki i artefakty na wyświetlaczu.
+,VXl7q2GF,,Oświetlenie przypominające RTX z wolumetryczną wodą i chmurami.
+,iQ7o7wlG,,Filmowy czarno-biały moduł cieniujący.
+,oTF1LJqm,,Zniekształcenie tekstury przez obiektyw typu rybie oko poprzez promieniowe wypaczenie współrzędnych UV.
+,LvtQEwjR,,"Przytulny pakiet cieni, miękkie światło, nastrojowe niebo, żywa woda."
+,ijajuutw,,Moduł cieniujący zniekształcenia ekranu z animowanym przekrzywieniem i subtelnymi drganiami aparatu.
+,JDDPVSQl,,"Ciepła, przytulna atmosfera i podnoszące na duchu cienie."
+,hYmXv4lM,,"Tworzy falisty, pikselowany efekt zniekształcenia w stylu CRT."
+,U0N3AeVX,,"Shadery VOYA to shadery oferujące realistyczny i ciepły styl wizualny; bazują one na shaderach Voyagera, które od dawna nie otrzymywały aktualizacji."
+,2cbOUuF5,,"Równowaga jakości, wydajności i kompatybilności"
+,xxW7JsXp,,Popraw waniliową grafikę bez wysiłku.
+,oVImi9BV,,Lekki moduł cieniujący zapewniający realistyczne oświetlenie i lepszą grafikę.
+,qCur2p1Q,,"Dynamiczny, atmosferyczny moduł cieniujący Minecraft z kinowym niebem, chmurami wolumetrycznymi, wciągającym oświetleniem i reaktywną pogodą."
+,RI6Zer4m,,Dynamiczny moduł cieniujący efekty wizualne upojenia.
+,aKaN9eOI,,Eksperymentalne badanie inwersji głębi i skupienia percepcyjnego.
+,XJCVtujM,,Lekki holograficzny moduł cieniujący do przetwarzania końcowego.
+,nQxAiEqd,,"Ziarnista, zniekształcona, analogowa atmosfera spotyka się z lekkim modułem cieniującym stworzonym dla twórców treści."
+,41qDSipJ,,Czarujący wygląd dzięki płynnemu i prostemu śledzeniu ścieżki.
+,ceBS0tXc,,Animowane demoniczne zniekształcenie i moduł cieniujący zniekształcenia ekranu.
+,zoe0DSv0,,Artefakty kompresji datamosh w stylu MPEG.
+,3isTNWVr,,Przeklina twój pogląd! Przeklina siebie.
+,2BCViFO0,,Uszkodzenie wizualne i moduł cieniujący degradację wyświetlania.
+,WLkdXnId,,Wielomodowy moduł cieniujący symulujący ślepotę barw.
+,Cvgers35,,Moduł cieniujący zmieniający percepcję kolorów zmienną w czasie.
+,eiZKiQ2v,,"Moduł cieniujący, który sprawia, że ​​3D wygląda jak oldschoolowe kreskówki na kofeinie."
+,7D3l5SH1,,"Symuluje ślepotę za pomocą efektów szumu, pulsu i zniekształcenia światła."
+,85I8M36s,,Symuluje niestabilne artefakty podczas przesyłania strumieniowego w Internecie.
+,K6uGl6ZR,,Lekki rendering z efektami kreskówkowymi.
+,ZPlXpCUX,,"Przeklęty, pijany shader zniekształceń."
+,xhSIVWgz,,"Nastrojowe oświetlenie, niebo i naturalne krajobrazy."
+,6FPiJZxx,,Shader symulujący kamerę lotniczą inspirowany kamerą 360°.
+,hykOznvB,,"Mnoży ustawienie jasności 10x, co pozwala uzyskać pełną jasność. Wykorzystuje nowy moduł cieniujący Lightmap Core 1.21.2, co oznacza, że ​​działa z Sodium. Jak noktowizor"
+,RRCbhkMA,,Dodatek do gry Minecraft umożliwiający kolorowe błyski zaklęć.  Dla klientów waniliowych i modowanych.
+,1j3V3kVa,,nazwa pakietu shaderów całkowicie pusta/nic.
+,fHNNOQ6a,,"Lekki, świetnie wyglądający pakiet cieniujący dla Minecraft Java Edition zbudowany dla Iris + Sodium (tkanina / kołdra / NeoForge z Iris). WYPRODUKOWANO W WENEZUELI."
+,TvcJANtv,,Usuwa mgłę wodną i lawową: wyraźnie widać pod wodą i w lawie. Lądowa mgła pozostaje waniliowa.
+,zacn1giV,,"Jaskinie i bezksiężycowe noce są naprawdę ciemne: tam, gdzie nie dociera żadne światło, ekran staje się czarny."
+,cNblwJZb,,Stylizowany moduł cieniujący Minecrafta
+,89GpJL7z,,"Rozmycie ruchu kamery w grze Minecraft: płynne zakręty i sprinty, inaczej wygląda wanilia."
+,M7kILdHK,,"Shadery, które dodają przytulnej zimowej atmosfery z pięknym niebem"
+,OIp6Zoxz,,"Latarka na ciemne noce i jaskinie: stożek światła z Twojego punktu widzenia, waniliowy wygląd."
+,V4f1kKvr,,"Ciemny, oryginalny horror z pełzającą ciemnością, migoczącym światłem pochodni, ręcznym światłem i krwistoczerwonym niebem Endu."
+,Ohjuf7He,,"Pakiet cieni obejmujący śledzenie promieni, śledzenie ścieżki i wiele więcej"
+,1ax2oxa6,,"Atmosferyczne shadery z estetycznymi klimatami i fantastycznym, półrealistycznym motywem."
+,xahkWQyz,,"macOs Shaders to konfigurowalny pakiet shaderów zaprojektowany na bazie Apple Silicon, dodający stylizowane oświetlenie, chmury, wodę, cienie i efekty deszczu za pośrednictwem Iris."
+,IQy44w7p,,Pakiet cieni naśladujący wygląd starszych wersji gry Minecraft na konsole
+,azn8A7p2,,"Lekki, realistyczny pakiet cieni z żywym niebem i własnym wyglądem dla Overworld, Nether i End. Stworzony, aby działać szybko na komputerach średniej klasy."
+,ljy94DaY,,"NightOwlShader to lekki moduł cieniujący o delikatnych pastelowych kolorach, delikatnych cieniach i wyraźnych krawędziach pikseli. Noce są celowo rozjaśniane, więc jest to wygodny wybór dla graczy, którzy większość czasu spędzają po zmroku."
+,zurYLfeu,,"Niestandardowe, łagodne/lekkie shadery przypominające wanilię, a jednocześnie utrzymujące świat w czystości, stworzone dla użytkowników IGPU {sprawdź opis, aby uzyskać więcej informacji}"
+,ZJch1z6v,,"VeluneShaders przekształca Minecrafta dzięki oszałamiającej kinowej grafice, realistycznemu oświetleniu i wciągającej atmosferze. Eksploruj zapierające dech w piersiach otoczenie, odblaskowe wody i zupełnie nowy kosmiczny wszechświat."
+,HDdyztjP,,Shadery Synthwave oparte na derative
+,obkLxTNx,,"Lekki, kolorowy pakiet modułów cieniujących dla Iris stworzony dla laptopów z niższej półki: miękkie cienie, realistyczne chmury, złote zachody słońca, promienie słoneczne, falujące rośliny i błyszcząca woda przy 20+ FPS na grafice Intel."
+,4b7H7lg6,,"Skoncentrowany pakiet cieni PvP z konfigurowalnymi podświetleniami graczy, mobów i strzałek, rozmyciem ruchu i pełną jasnością."
+,yffmEt61,,"Senny moduł cieniujący o tematyce kosmicznej z fioletowym niebem mgławicy, świecącymi łańcuchami, galaktycznym smokiem na Kresie i ognistym wirem Netheru. Zawiera prawdziwie kolorowe oświetlenie przez witraże, realistyczną wodę i deszcz. Współpracuje z Iris i Distant Horizons."
+,5eFgGFGB,,Shadery na komputer ziemniaczany i działają na dowolnym programie ładującym shadery i działają w każdym środowisku.
+,e2bX3jmj,,Stworzyłem te shadery dla mojego pakietu modów i chciałem podzielić się z wami moim projektem.
+,GSgyYvx1,,"Spring v1, wczesna praca z mojej serii wiosennych shaderów."
+,fsVVaXGR,,"Shadery ze świecącymi rudami, filmowymi promieniami boskimi i odbiciami."
+,qzmERWqF,,"realistyczny, lekki pakiet cieni do Iris/Oculus z niebem o wschodach i zachodach słońca, chmurami 3D, zorzą polarną i spokojną wodą, a także profile wydajności od Potato do High."
+,FRaUO87s,,"To shader PT z zmarszczkami, śladami piasku i śniegu oraz innymi fajnymi rzeczami. Mam nadzieję, że będziesz się dobrze bawić <3"
+,JfjxXS4P,,"Spraw, aby Minecraft wyglądał niesamowicie dzięki bardzo wysokiej liczbie klatek na sekundę! Ciesz się realistycznymi odbiciami wody, miękkimi chmurami i niesamowitym kosmicznym niebem Endu. Zbudowany, aby działać szybko i płynnie na laptopach z niższej półki i wysokiej klasy procesorach graficznych do gier. Pobierz już dziś i uaktualnij swoją grę!"
+,muic7zPf,,"Ten moduł cieniujący zapewnia bogaty, klasyczny chiński styl kinowy w stylu vintage z ciepłym żółtym blaskiem latarni i złotymi, bursztynowymi refleksami. Głębokie cienie jadeitu, delikatne rozproszenie kwiatów i autentyczne ziarno filmu odtwarzają sugestywny, malarski wygląd z epoki."
+,GJdZGlVs,,"REM Shader nadaje grze Minecraft miękki, oniryczny blask — ciepłe kwiaty, delikatne cienie i mgliste jesienne światło, które sprawiają, że każdy świat wydaje się na wpół zapomniany, jak przebudzenie ze snu. Przytulny, lekki i uspokajający. Autor: Autumn_Minecraft_2"
+,UfknXpUm,,Mglisty Horror Shader ze starym komputerem PC
+,3WegBpKN,,"BSS Shader to lekki moduł cieniujący, który zachowuje waniliowy wygląd."
+,t7odDsj8,,Te shadery działają również na Potato PC
+,vp12PjXh,,"Chcesz, żeby Twój świat MC wyglądał jak esej? pobierać!"
+,8gnNI4jG,,Konfiguracja shaderów dla TerraFirmaGreg
+,ljopZJld,,Wreszcie moduł cieniujący przyjazny dla wanilii!
+,TeC8YwYl,,"przekształca Minecraft w ponury świat fantasy, spowity gęstą mgłą i kinowym oświetleniem. Realistyczne cienie, wolumetryczne promienie światła i mokre powierzchnie tworzą niepowtarzalną atmosferę mrocznej fantazji."
+,ZgjTb2cR,,"Pakiet cieni Iris z realistyczną wodą, niebem biomów i kolorowym światłem lampy, stworzony dla moda Elementar."
+,GL8wUyMM,,"Filmowy pakiet cieni Iris z burzliwym niebem, odbijającą wodę, niestandardową atmosferą Netheru i Endu oraz ustawieniami Low–Ultra"
+,AUwcd6Cg,,"Aetheris to pakiet cieni do gry Minecraft, który ulepsza świat, mając na uwadze wydajność."
+,idQeTxXM,,"Waniliowy moduł cieniujący, który dodaje globalne oświetlenie, kolorowe światło i cienie"
+,lPC6zYYx,,Pakiet shaderów inspirowany Frutiger Aero dla Minecraft Java Edition.
+,iUfMj1OS,,"Mój pierwszy „w porządku” pakiet cieni dla Iris, z boskimi promieniami, rozkwitem, kolorowym światłem i nie tylko!"
+,pC34KLGt,,"Tree Shader zmienia Minecrafta dzięki pięknemu oświetleniu, żywym kolorom, realistycznej wodzie, oszałamiającym efektom podwodnym, dynamicznemu wiatrowi i zapierającemu dech w piersiach niebu – a wszystko to przy zachowaniu niepowtarzalnego uroku Minecrafta."
+,Rf2Zd5IW,,"w zasadzie lekki moduł cieniujący specjalnie dostosowany do urządzeń starszej generacji, zapewniający wspaniałą grafikę."
+,5vNgmyWr,,"Kosmiczny pakiet cieni: tytaniczna czarna dziura, magnetarowe słońce, rozbity księżyc, konstelacje, ognisty Nether i fioletowy End."
+,kf9xj80Y,,Realistyczny moduł cieniujący do śledzenia ścieżki fantasy dla Iris
+,kGan5aTw,,"Kinowe shadery dla Iris 1.21.1: alpenglow na szczytach, chmury wolumetryczne, boże promienie, żywa pogoda, szczegółowa woda i nocne niebo z rzadkimi wydarzeniami. 4 profile, ponad 160 opcji. Napisane od podstaw przez EasyCrashX."
+,jFGVTzz5,,"atrakcyjny system oświetlenia, który nie powoduje znaczącego spadku FPS"
+,ucaN18k9,,"Naturalne oświetlenie przestrzeni świata, szyby wolumetryczne i krystalicznie czysta woda dla Iris."
+,KW8pMora,,"Unikalne dynamiczne shadery obejmujące wszystkie cztery pory roku, z atmosferą zmieniającą się w zależności od pogody i pory dnia – od pięknych, spokojnych poranków po ciemne, straszne burze."
+,roTdzSEW,,Podczas gry w Minecrafta możesz mieć włączoną funkcję „Bad Apple” przez cały czas
+,sWwGGmjh,,"Sprawia, że ​​grafika Minecrafta bardziej przypomina tę z zwiastunów. Oryginalny moduł cieniujący to Miniature Shader firmy ukrech."
+,LuMJ38N8,,"BoundNight Shaders zmienia Minecrafta dzięki oszałamiającemu oświetleniu, pięknemu niebu, realistycznej wodzie i miękkim cieniom. Poczuj zupełnie nową atmosferę, zachowując jednocześnie oryginalny klimat Minecrafta."
+,IRNlXd55,,"Bogaty w funkcje pakiet cieniowania Iris z dwoma różnymi wyglądami chmur, mgły, wody i gradacją kolorów – a także mgłą na podstawie wysokości, chmurami wolumetrycznymi, substancjami żrącymi wodę, Dirty Lens i filtrem retro. Wykonane przez Chosentechies."
+,Glln9lMc,,Filmowy pakiet cieni Iris dla moda z pogranicza Dzikiego Zachodu
+,xt4sT0Xr,,"Realistyczny pakiet cieni dla Iris z chmurami wolumetrycznymi, kolorowym oświetleniem blokowym, cieniami dalekiego zasięgu, wodą w stylu oceanu i pełną obsługą Distant Horizons."
+,SbtjUZEK,,Stylizowany pakiet cieniujący o estetyce bloków pikseli.     像素方块的风格化光影
+,mKLLfec6,,"Shader dla niskich komputerów, który wciąż wygląda fajnie"
+,g6FMljBY,,"Bardzo lekki pakiet cieni dla tych, którzy chcą bardziej realistycznego doświadczenia z Minecraftem"
+,492RpZxW,,"Minimalny, wysokowydajny moduł cieniujący Skybox skupiający się wyłącznie na klimatycznym pięknie przy niemal zerowych kosztach wydajności."
+,HkIu7lnR,,"ALFA. Realistyczne moduły cieniujące z żywym niebem, chmurami rzucającymi cienie, ścianami mokrymi w deszczu i nadciągającymi burzami. Najlepiej przy ustawieniach domyślnych. Zweryfikowano tylko 1.21.11, spodziewaj się błędów."
+,IxwfjfCf,,"Pakiet shaderów Java Minecraft zawierający dynamiczne cienie, animowaną wodę i liście, efekty atmosferyczne oraz konfigurowalne profile jakości. Obecnie w fazie rozwoju."
+,7WYUzIn8,,"Miękki moduł cieniujący „waniliowy plus” dla Iris: kinowe oświetlenie, woda oparta na głębi z pianką i odbiciami, niestandardowe chmury, SSAO i wysokiej jakości profile dla komputerów PC z niższej i wyższej półki."
+,uRCTldl9,,"LD Shaders to piękny, przypominający fantazję moduł cieniujący, który dodaje do Minecrafta chmury, wodę i stylizowane środowiska! Można używać z shaderami Iris.  Obecnie dostępne tylko dla wersji 1.21.1, więcej wersji w przyszłości!"
+,3l9zwXHY,,"Ultralekki pakiet shaderów zoptymalizowany specjalnie dla słabych komputerów stacjonarnych i laptopów bez dedykowanej karty graficznej. Zapewnia płynność ponad 60 klatek na sekundę, oferując jednocześnie piękne, miękkie oświetlenie, realistyczne cienie, animowane liście i wizualizacje czystej wody."
+,UPMiWd7E,,"pakiet shaderów, który modyfikuje tylko wodę, chmury i cienie"
+,oLwRfs8C,,"Pikselowy moduł cieniujący oparty na żywych efektach wizualnych, renderach Mojang i unikalnej grafice opartej na pikselach"
+,BGBMtNZj,,"Krystalicznie czysta woda, ciepłe naturalne światło, miękkie chmury wolumetryczne i żywe niebo dla Iris i Oculus w dniu 1.20.1."
+,9vuE2Fwf,,"🕳️ BLACK HOLE SHADER Wprowadź moc czarnej dziury do Minecrafta! Doświadcz tajemniczego zjawiska kosmicznego dzięki temu wyjątkowemu modułowi cieniującemu, oferującemu oszałamiający efekt wizualny czarnej dziury. Przekształć swój świat Minecrafta w coś niezwykłego i odkryj"
+,9FLCO4C2,,"Pakiet cieni, który odtwarza starą estetykę Minecrafta na XBOX 360 lub PS3"
+,2DnD1DkE,,Lekki pakiet cieni stworzony dla serwera NexyMC Crafty Realms
+,JuRmCa1G,,"Tchnij nowe życie w Minecrafta dzięki realistycznej wodzie, dynamicznej mgle i zaawansowanym efektom kinowym."
+,evjZYbR7,,Lueur Shaders to pakiet shaderów dla mc 1.16.5-26.x
+,f5nKqzbX,,"Elumination Shader to wszechstronny, kinowy i realistyczny pakiet shaderów z charakterystycznym wyglądem, mapowaniem tonów ACES i ustawieniami graficznymi od Potato do Ultra. Dodaje także chmury wolumetryczne, odbicia wody SSR, obsługę Distant Horizons i wiele więcej. Wymaga irysa."
+,Ik0gPrFU,,"Dobra opcja dla tych, którzy lubią piękne i miniaturowe shadery z dobrą optymalizacją (nawet dla urządzeń mobilnych)"
+,lYTD4myG,,"AV Shader (Advanced Vanilla) to lekki pakiet modułów cieniujących Iris, stworzony w celu podniesienia domyślnej estetyki gry Minecraft dzięki nowoczesnemu oświetleniu, dynamicznej wizualizacji nieba i miękkim odbiciom wody. zoptymalizowany pod kątem wysokiej wydajności."
+,dZZDfQks,,Shader kompozytowy (CRT-NTSC) przeniesiony do Minecrafta
+,z4yLL3LD,,"Filmowy moduł cieniujący Iris dla Minecrafta z chmurami wolumetrycznymi, realistycznie animowaną wodą z odbiciami, promieniami Boga, kwiatem, okrągłym słońcem i księżycem oraz zielonym wymiarem końcowym zaćmienia słońca."
+,sCiq6Zj1,,Dolny moduł cieniujący wykonany na telefonie. Waniliowy styl dla słabego GPU i dobrego oświetlenia. Obecnie ma 6 kompatybilnych języków. Wysoce konfigurowalne.
+,4Ol4xRWO,,"ten moduł cieniujący jest kompatybilny z urządzeniami o niższym standardzie, takimi jak komputery stacjonarne lub telefony komórkowe z niższej półki"
+,INFUFNDB,,działający kojący pakiet cieni do Minecrafta
+,aUiuigOk,,"# W-Shader **W-Shader** to lekki, ale bogaty wizualnie pakiet cieni do gry Minecraft, zaprojektowany w celu zapewnienia płynnego oświetlenia, realistycznych odbić wody i kinowego ruchu bez utraty grywalności na różnych konfiguracjach sprzętowych. --- ## ✨ Kluczowa sprawa"
+,M1yUUE51,,"Realistyczna grafika z wysoce zoptymalizowanymi funkcjami, zaprojektowana tak, aby zachować lekkość i zapewnić płynną wydajność."
+,2oWFAOw9,,"Nowoczesny, wydajny pakiet cieniujący dla Iris, obejmujący kinowe oświetlenie, wodę bazującą na fizyce, dynamiczne cienie i wciągającą mgłę wolumetryczną."
+,dD5oq1V5,,"Pakiet cieniowania oparty na ray tracingu Voxel z GI, oświetleniem ReSTIR, prawdziwymi odbiciami, symulowanymi chmurami, wyglądem Bedrock RTX i trybem anime."
+,ZW1Ym8aw,,"Samar Shaders to niestandardowy, wydajny, realistyczny pakiet cieniujący stworzony specjalnie dla Minecraft Java Edition (obsługujący wersje 1.21.11 i 26.2 przy użyciu Fabric, Sodium i Iris). Wypełnia lukę pomiędzy najwyższej klasy immersją wizualną a zoptymalizowaną wydajnością."
+,gaF5E2Er,,"Umbra to moduł cieniujący z elementami realizmu, wprowadzający jednocześnie nowy charakter wizualny dla Minecrafta, atrakcyjny dla tych, którzy lubią eteryczne i nieziemskie krajobrazy."
+,bm7DEweK,,"spraw, aby Twój Minecraft był realistyczny, bez używania zbyt dużej liczby klatek na sekundę"
+,nEIVEFEF,,"Usuwa mgłę odległości w Nadświecie, Netherze i Kresie, zapewniając wyraźny widok. Nie potrzeba żadnych modów."
+,5taDo0oi,,"to pakiet cieniujący Iris dla gry Minecraft, zainspirowany tradycyjną chińską sztuką malowania tuszem. Wykorzystując technologię shaderów przetwarzania końcowego, przekształca grafikę gry w styl malowania tuszem w czasie rzeczywistym — charakteryzujący się naturalną gradacją odcieni atramentu i zróżnicowanym bru"
+,4A1AZFli,,"Dobrze działający, marzycielski, stylizowany pakiet cieni z kolorowym oświetleniem i fantazyjną grafiką."

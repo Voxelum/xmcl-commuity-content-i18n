@@ -1,11 +1,11 @@
 name,modrinth,curseforge,description
-,Q1vvjJYV,322506,"Pack de shaders pour Minecraft : Java Edition. C'est lumineux, coloré et unique."
+,Q1vvjJYV,322506,Pack de shaders pour Minecraft : Java Edition. C'est lumineux, coloré et unique.
 ,dEAKT8y9,345953,Un pack de shaders qui reste aussi simple que possible mais ajoute toujours des ombres dynamiques et préserve autant que possible le rendu original.
 ,PYhc7nNa,338898,Shaders conçus pour allier parfaitement nature et fantaisie.
-,UaS8ROxa,602290,"Extrêmement léger, avec des ombres et des reflets."
-,R6NEzAwj,385587,"Transformez l'apparence de Minecraft avec une qualité, des détails et des performances exceptionnels."
+,UaS8ROxa,602290,Extrêmement léger, avec des ombres et des reflets.
+,R6NEzAwj,385587,Transformez l'apparence de Minecraft avec une qualité, des détails et des performances exceptionnels.
 ,ygChbn8J,855381,Un pack de shaders rapide et de haute qualité avec des visuels réalistes et une atmosphère PBR.
-,BS9T99lD,832754,"Un simple shader Java pour Minecraft qui tente de conserver l'esthétique vanille tout en ajoutant des ombres, un éclairage coloré et un traçage de rayons en option."
+,BS9T99lD,832754,Un simple shader Java pour Minecraft qui tente de conserver l'esthétique vanille tout en ajoutant des ombres, un éclairage coloré et un traçage de rayons en option.
 ,71EyVfCn,486209,Un shader qui ajoute du réalisme et une superbe apparence à Minecraft.
 ,EpQFjzrQ,678384,Un pack de shaders de style fantastique hautes performances avec un éclairage coloré et des effets visuels époustouflants.
 ,sclYVqbt,759541,Un pack de shaders qui améliore l'expérience avec des paramètres personnalisables et de superbes simulations d'éclairage.
@@ -18,13 +18,13 @@ name,modrinth,curseforge,description
 ,sC1oZTSS,920167,Un pack de shaders léger et convivial !
 ,UDDa70lE,363825,Ce pack de shaders n'est fondamentalement qu'un remake libre de mon ancien mod SEUS sans utiliser aucun de son code.
 ,WX4iF5Cj,467280,Un pack de shaders très léger mais toujours magnifique à sa manière.
-,Y8161YLz,322270,"Un pack de shaders de haute qualité et réaliste, mais aussi stylisé."
+,Y8161YLz,322270,Un pack de shaders de haute qualité et réaliste, mais aussi stylisé.
 ,EPsIYDj1,322360,Un pack de shaders qui donne à Minecraft une refonte visuelle moderne tout en restant fidèle à son look original.
-,HVnmMxH1,627557,"Préserver les éléments de Minecraft avec une qualité, des détails et des performances exceptionnels."
-,izsIPI7a,431203,"MakeUp vise à fournir le meilleur rapport qualité/performance, en construisant un shader capable de s'adapter aux ressources de chacun."
-,RphJSnEs,406081,"Pack de shaders hautement personnalisable. Si vous aimez les effets spéciaux, ce pack de shaders est fait pour vous !"
-,EQWX2WiO,618217,"Un pack de shaders Iris stylisé sur le thème de l'horreur, hautement personnalisable et performant."
-,iHC8BZn4,1040578,"Pack de shader d'horreur atmosphérique et hautement personnalisable, le successeur d'Insanity Shader."
+,HVnmMxH1,627557,Préserver les éléments de Minecraft avec une qualité, des détails et des performances exceptionnels.
+,izsIPI7a,431203,MakeUp vise à fournir le meilleur rapport qualité/performance, en construisant un shader capable de s'adapter aux ressources de chacun.
+,RphJSnEs,406081,Pack de shaders hautement personnalisable. Si vous aimez les effets spéciaux, ce pack de shaders est fait pour vous !
+,EQWX2WiO,618217,Un pack de shaders Iris stylisé sur le thème de l'horreur, hautement personnalisable et performant.
+,iHC8BZn4,1040578,Pack de shader d'horreur atmosphérique et hautement personnalisable, le successeur d'Insanity Shader.
 ,6uJCfiCH,921717,Une horrible version modifiée de Complementary Shaders.
 ,by2i3tnt,1093481,Ajout d'un effet de caméra corporelle.
 ,w8N6pbsN,758336,OPAL Shaders est un pack de shaders Minecraft Java Edition basé sur les Shaders BSL créés par le Capt Tatsu. Il est conçu pour mélanger une atmosphère fantastique avec des couleurs et des contrastes naturels tout en restant fidèle au style original de Minecraft.
@@ -40,207 +40,375 @@ name,modrinth,curseforge,description
 ,yhuqxlbn,1038016,Un shader très vanilla et performant avec upscaling/filtrage de textures en direct et ombres optionnelles. Une ambiance vanilla subtilement améliorée et configurable.
 ,Ah4Q0Hhi,1112674,Un shader conçu pour faire rendre Minecraft uniquement avec des caractères ASCII !
 ,XaonJnsc,1167228,Shader au style rétro qui ajoute des artefacts CRT et VCR/VHS
-,LTvf5Tji,1155908,"Une édition de MakeUp - Ultra Fast shaders très personnalisable, belle et rapide !"
+,LTvf5Tji,1155908,Une édition de MakeUp - Ultra Fast shaders très personnalisable, belle et rapide !
 ,lLqFfGNs,1110131,Un shader pack axé gameplay au style semi-réaliste
-,1BZ68dI8,1092607,"Un shader qui combine hautes performances, nouvelles fonctionnalités et une grande variété de styles !"
-,bNFqrJXS,996289,"Un pack de flou de mouvement simple mais très bon, peu gourmand, qui améliore l'expérience vanilla !"
+,1BZ68dI8,1092607,Un shader qui combine hautes performances, nouvelles fonctionnalités et une grande variété de styles !
+,bNFqrJXS,996289,Un pack de flou de mouvement simple mais très bon, peu gourmand, qui améliore l'expérience vanilla !
 ,7eXucZxq,331780,Minecraft vanilla avec un petit plus !
 ,D5k8BTVz,883885,Améliore les visuels sans perturber le gameplay
 ,BWnGghPW,1058040,Ajoute un shader d'effets TV VHS et PLUS encore
 ,tLyAc6iV,1086316,Un shader stylisé visant à donner un look rétro à votre jeu !
-,Kqx96bgP,914435,"Energy Shaders pour Java. Un shaderpack Minecraft vanilla qui rend le jeu plus vibrant et esthétique, avec un tout nouveau style. Aucun OptiFine/Iris requis !"
-,hgAKxFQg,1078762,"Basé sur Complimentary Unbound, un magnifique shader Vanilla+ coloré conçu pour embellir le jeu tout en gardant de bonnes performances et une sensation vanilla."
+,Kqx96bgP,914435,Energy Shaders pour Java. Un shaderpack Minecraft vanilla qui rend le jeu plus vibrant et esthétique, avec un tout nouveau style. Aucun OptiFine/Iris requis !
+,hgAKxFQg,1078762,Basé sur Complimentary Unbound, un magnifique shader Vanilla+ coloré conçu pour embellir le jeu tout en gardant de bonnes performances et une sensation vanilla.
 ,5aFJgbak,1091924,Ajoute du flou de mouvement dans Minecraft
 ,HpOC6pyc,665460,Des shaders dédiés à la beauté.
 ,SvynK6FG,1109406,Transforme le monde en hiver
-,TH4ZChbH,,
-,Ex07lTtc,,
-,4NqVZgit,,
+,TH4ZChbH,,"Douce lumière du soleil, eau claire et nuits chaudes. Un pack de shaders Iris pour les mondes que vous aimez déjà."
+,Ex07lTtc,,"Un shaderpack léger et performant comprenant de l'eau réaliste, des rayons divins vibrants et des éclairs émissifs portables, soigneusement optimisé pour fournir 60 FPS sur les appareils bas de gamme et les IGPU."
+,4NqVZgit,,"Donnez à Minecraft un nouveau look avec un éclairage et une atmosphère améliorés, tout en préservant son aspect vanille classique !"
 ,Q1ICdkzj,,
 ,l6di6hYz,,
-,8g4QdJbB,,
-,bXCmt4WM,,
-,Ida6ckCG,,
-,M0BPI7hI,,
-,yFimxtNu,,
+,8g4QdJbB,,"Ce projet est inspiré du shader Eclipse, IterationRP et HSPE shader. Shader fonctionne bien sur les téléphones mobiles."
+,bXCmt4WM,,🇫🇷 Transformez votre monde Minecraft avec un éclairage immersif et des visuels atmosphériques. 🇷🇺 Préparez votre Minecraft avec des graphismes réalistes et atmosphériques.
+,Ida6ckCG,,"Un pack de shaders léger et semi-réaliste avec un brouillard cinématographique, des dégradés de ciel fluides, un soleil et une lune ronds et un flou de mouvement en option. Comprend un menu de paramètres dans le jeu."
+,M0BPI7hI,,"Shader inspiré de l'art promotionnel de Mojang. Détails lisses, ombres, rehauts de bords, blocs de feuilles de bubble-gum et bien plus encore !"
+,yFimxtNu,,un shader pour les amateurs de pluie sur PC bas de gamme
 ,kNFcEjhS,,
-,i4HaUoDk,,
-,v0ls167y,,
+,i4HaUoDk,,SimplifyShaderPack — c'est un shader. Merci d'avoir téléchargé XD
+,v0ls167y,,"Un shaderpack Iris inspiré de l'anime avec des ciels illustrés, des couleurs pastel douces, des contours et des ombres de soleil."
 ,vG5QtNwT,,
-,VUMmIDj7,,
-,b6eOhxbm,,
-,ufTCN3P7,,
-,T9AnY83f,,
-,UuwCHIS3,,
-,r0nZtcNz,,
-,E3OFlt83,,
-,EJ1dyMxD,,
-,GWRThy8E,,
-,wrmFZVdg,,
-,iK4iV8VO,,
-,itGx8EqQ,,
-,pcMKaDsV,,
-,XeTLx0Ts,,
-,Y2J6yRI1,,
-,99fE9cOJ,,
-,aE6ouBYi,,
+,VUMmIDj7,,Ce shader Minecraft ajoute des contours personnalisés à chaque foule !
+,b6eOhxbm,,Un shader simple et léger conçu pour les appareils faibles
+,ufTCN3P7,,Le seul shader dont vous aurez besoin !
+,T9AnY83f,,"Léger mais pas seulement léger, vous permet de profiter d'un rendu avancé sans décalage."
+,UuwCHIS3,,"Aussi léger que la lumière, aussi beau que la peinture. Assurez-vous d'avoir à la fois un FPS élevé et une bonne qualité d'image."
+,r0nZtcNz,,Un shader en développement avec un lancer de rayons global et quelques fonctionnalités intéressantes.
+,E3OFlt83,,Un shader Minecraft léger pour les joueurs qui souhaitent de meilleurs visuels sans exiger de matériel haut de gamme.
+,EJ1dyMxD,,Mello est un shader doté de hautes performances et de superbes visuels.
+,GWRThy8E,,Un shaderpack réaliste de haute qualité avec un léger bord stylisé.
+,wrmFZVdg,,"Transformez vos mondes Minecraft avec de l'eau réfléchissante, des ombres douces, des cieux atmosphériques et un feuillage ondulant. Choisissez votre look avec des profils de qualité personnalisables."
+,iK4iV8VO,,"Un shader léger conçu pour le matériel bas de gamme, même les GPU plus anciens comme la série NVIDIA GeForce GT. .SuperMeltedMatter.Lightweight.LowEnd.SaveTF2"
+,itGx8EqQ,,"Brisa Lite est un shader Minecraft léger axé sur des performances fluides, un éclairage vibrant, des ombres douces et de superbes visuels sans sacrifier les FPS."
+,pcMKaDsV,,"Shader avancé de traçage de rayons (PT + SSRT, GI) avec effets météorologiques et post-traitement dynamiques. 高级着色器，支持光线追踪(PT路径追踪+SSGI)、动态天气、多层云和许多高级后期处理效果"
+,XeTLx0Ts,,"Un shader Minecraft axé sur les performances avec un éclairage amélioré, un brouillard atmosphérique, une floraison, des visuels aquatiques et des ombres, conçu avec du matériel bas de gamme à l'esprit."
+,Y2J6yRI1,,Un shader créé simplement pour le plaisir et comme passe-temps
+,99fE9cOJ,,"Shader expérimental qui déforme le monde avec du bruit, créant un effet visuel surréaliste et atmosphérique. Compatible avec Iris et OptiFine."
+,aE6ouBYi,,Shaderpack anti-aliasing temporel léger.
 ,HIReN4tM,,
-,WWnqhWeH,,
-,ZMDDXGl0,,
-,g8XFxSeP,,
-,cOY8vlyQ,,
-,JMcDg496,,
-,WwzQD0SU,,
-,2cw8yKvY,,
-,pWeVnXDz,,
-,1I3dfiuC,,
-,W5bzJMwc,,
-,pH4riL7j,,
-,fIae0ZD5,,
-,9rdRg62O,,
-,JrocOsNB,,
-,uKUzCNsg,,
+,WWnqhWeH,,"Un soleil chaud et faible contre une ombre tranquille, des nuages ​​​​volumétriques doux et une eau sombre qui reflète le rivage. Un shaderpack différé pour Iris avec un look calme et cinématographique."
+,ZMDDXGl0,,"Fork de minecraft-miniature-shader par Mateus A. Kreuch, avec une grande couche d'extension visuelle."
+,g8XFxSeP,,C'est une ambiance colorée et nostalgique avec un mélange d'esthétique vintage et d'ambiance rétro intemporelle
+,cOY8vlyQ,,Un shader avec quelques ombres ! Couleurs!
+,JMcDg496,,Ce projet va vous faire vomir !
+,WwzQD0SU,,"Un Smooth Shader, qui peut fonctionner sur n'importe quel système"
+,2cw8yKvY,,Ce shader est destiné aux ordinateurs à faible performance ou simplement si vous voulez un simple shader.
+,pWeVnXDz,,"Light and Shadow améliore Minecraft avec un éclairage amélioré des blocs et du ciel, des ombres basées sur une carte d'ombre, une occlusion GI, un support matériel LabPBR et des effets visuels atmosphériques."
+,1I3dfiuC,,Doruk's Shader Plus est un shader premium basé sur Mellow.
+,W5bzJMwc,,Il s'agit d'un pack de shaders léger qui donne à Minecraft un aspect incroyable et garantit la compatibilité avec les appareils mobiles.
+,pH4riL7j,,mon propre petit shader qui est très bizarre mdr
+,fIae0ZD5,,"PlusM1 est un shaderpack conçu pour les joueurs recherchant une expérience graphique moderne sans sacrifier l'essence et l'identité visuelle de Minecraft. Il combine des ombres dynamiques, un éclairage d’ambiance immersif et des effets météorologiques fluides."
+,9rdRg62O,,60-100 FPS sur Intel HD – Aucun GPU requis ! Shader léger avec God Rays & Dark Caves
+,JrocOsNB,,"Shaderpack pour Minecraft Java, ajoute une lumière et des ombres vives"
+,uKUzCNsg,,Anti-aliasing (SMAA) et netteté pour vanille ou Iris
 ,WTBaGxsU,,
 ,cdZAl3l6,,
-,HSeYKX4p,,
-,crTs8oka,,
-,oAeXD5jG,,
-,HkMe13oU,,
-,UqY4RQhr,,
-,JH3s1XBW,,
-,4j2IMXWX,,
-,R9p5LgWC,,
-,FASazh1z,,
+,HSeYKX4p,,Ce shader ajoute juste quelques couleurs et ombres spécifiques aux blocs. Il est conçu pour fonctionner sur des configurations minimales.
+,crTs8oka,,Ajout de shaders légers tout en conservant les performances.
+,oAeXD5jG,,"Eh bien, je m'ennuyais à mourir, alors j'ai fait un montage de maquillage ultrarapide, donc ça ressemble à Kane et Lynch ou wtv"
+,HkMe13oU,,"Ultimate Fusion Shaders est un pack de shaders Minecraft Java Edition conçu pour transformer le jeu avec un ciel magnifique, un éclairage réaliste, des nuages ​​dynamiques, de l'eau réfléchissante et des effets atmosphériques immersifs. Avec des levers et couchers de soleil éclatants, détail"
+,UqY4RQhr,,"WINDOWS Un shader simple et léger pour ceux qui veulent de superbes visuels, tout en conservant les fps."
+,JH3s1XBW,,"MACOS Un shader simple et léger pour ceux qui veulent de superbes visuels, tout en conservant les fps."
+,4j2IMXWX,,Remplacez le shader brillant vanille par un shader optimisé et plus joli imo
+,R9p5LgWC,,Ajoute un hud client 2008 fonctionnel
+,FASazh1z,,"Nivora Shaders présentant des couleurs équilibrées, une lumière du soleil plus douce, une floraison douce et une belle atmosphère inspirée de la vanille sans effets visuels excessifs."
 ,GXne9Rh0,,
-,9Rg9KKDK,,
-,yFRLQ6nx,,
-,8d8lkScD,,
-,dti7mEIx,,
+,9Rg9KKDK,,Éclairage chaleureux et stylisé conçu pour fonctionner sur des graphiques intégrés
+,yFRLQ6nx,,Il s'agit d'un shader Minecraft Java Edition version 26.2. Ce shader est compatible avec Iris version 1.11.1. Ce shader ajoute des lumières et des ombres réalistes et une floraison à Minecraft.
+,8d8lkScD,,Inverse toutes les couleurs en opposés.
+,dti7mEIx,,Permet la projection panini plutôt que la projection rectiligne par défaut de Minecraft avec un coût de performance très faible
 ,pC9mvjo2,,
-,z9uzFtZT,,
-,SkEg5Q6H,,
-,4X4NFRB3,,
-,whtMJjFZ,,
-,rigq3TbB,,
-,tDNoLyAo,,
-,o3z6MbSg,,
-,yHwtds5X,,
-,a7BJsHow,,
-,nXx7itrW,,
-,Xng19eSP,,
-,SQvhCttl,,
-,bWgFkY1H,,
+,z9uzFtZT,,Rend l'écran orange comme les paramètres des téléphones et des ordinateurs
+,SkEg5Q6H,,Glissez-vous sous la boule disco qui crie en permanence avec ce reflet enchanteur.
+,4X4NFRB3,,"Un pack de shaders Minecraft inspiré de l'anime comprenant des contours de blocs nets en cel-shaded, des nuages ​​​​duveteux et des minerais brillants. Il donne au jeu une esthétique dynamique et confortable avec un contour de sélection de blocs élégant et satisfaisant"
+,whtMJjFZ,,"Couleurs chaudes Lite, ombres du soleil, plantes qui se balancent, eau et lave avec une vraie surface. Plus lourd que Lite, toujours bien sur un PC normal."
+,rigq3TbB,,Pack Shader qui fait de tout un vide aveuglant.
+,tDNoLyAo,,"Des shaders légers qui fonctionnent sur les anciens PC et les nouveaux PC mais qui semblent super réalistes : de l'eau claire, un vrai ciel nocturne, une fin de rêve, des ombres douces. 5 préréglages de Potato à Ultra. Iris et OptiFine, 1.21+."
+,o3z6MbSg,,"Un shader ultra-léger conçu pour un maximum de FPS sur les appareils bas de gamme. Ajoute un éclairage doux et de douces vagues d'eau tout en gardant l'eau de vanille intacte. Fonctionne avec Iris et OptiFine, 1.19 à 26.3."
+,yHwtds5X,,Un propre et cool Minecraft Shader pour améliorer votre monde
+,a7BJsHow,,"Cinématographique... Animé, vif, lumineux, coloré..."
+,nXx7itrW,,Au-delà de Minecraft. Dans la réalité
+,Xng19eSP,,Un simple Shaders Minecraft pour appareil bas de gamme
+,SQvhCttl,,"Éclairage réaliste et visuels atmosphériques, soigneusement optimisés pour des performances fluides."
+,bWgFkY1H,,"Un shader Minecraft dynamique avec une nature animée, des lanternes et des chaînes dynamiques, des portails lumineux, un éclairage d'ambiance, des effets d'eau et une personnalisation étendue."
 ,b8176M1z,,
-,y4W832kH,,
-,quyQHxX7,,
-,cp1mknH2,,
-,HgWVd3hC,,
-,DoODk4HD,,
-,dJEvIEin,,
-,8Pp5Mitp,,
-,dECMsfLq,,
-,j4zLgsSj,,
-,F02G3fXw,,
-,GboFX9a3,,
-,ioPkf1jI,,
-,iSAqbF7x,,
-,L5dehyse,,
-,qpA3SxtS,,
-,F03D4KFh,,
-,V2DYYxvS,,
-,1L9qsAbm,,
-,ZZVgotgI,,
-,frac8sks,,
-,Rn5nNhVt,,
+,y4W832kH,,"Un pack shader pour Iris avec un ciel physique, des ombres douces, des nuages ​​volumétriques et une eau claire, à la luminosité vanille dans les grottes et la nuit."
+,quyQHxX7,,"Un shader Minecraft réaliste, professionnel et haut de gamme"
+,cp1mknH2,,Un shader éclaircissant léger pour Crystal PvP.
+,HgWVd3hC,,Ce shaderpack peut aller au-delà des limites de votre PC bas de gamme car il offre des FPS élevés mais affiche également des visuels époustouflants. Les visuels sont entièrement configurables dans les paramètres du shaderpack. Apprécier!
+,DoODk4HD,,Un shader qui améliore le style de Minecraft au lieu de le remplacer
+,dJEvIEin,,"Un shaderpack léger avec un bel éclairage, des ombres douces, un ciel vibrant et une eau réaliste, optimisé pour les PC bas et milieu de gamme."
+,8Pp5Mitp,,"EarthShade EarthShade est un pack de shaders réaliste et moderne pour iris/optifine qui a un très bon overworld, le bas et la fin sont toujours en cours de travail (il y a encore des bugs visuels, veuillez soutenir mon projet)"
+,dECMsfLq,,Un shaderpack pour obtenir un éclairage de style Rocket League !
+,j4zLgsSj,,"Un shaderpack léger et de rêve pour les PC bas de gamme et les graphiques intégrés. Lumière douce, ciel brumeux, atmosphère douce et FPS élevés : pas de lancer de rayons, pas de ballonnement, juste des visuels vanille+ doux et rêveurs."
+,F02G3fXw,,Un shader qui tente de recréer l'effet 'Depth Style' observé dans les modifications TikTok.
+,GboFX9a3,,"Shaderpack ultra-léger pour PC bas de gamme avec feuillage ondulé, performances optimisées et zéro décalage."
+,ioPkf1jI,,"Godrays, ombres aux couleurs douces, eau et plantes ondulantes, ciels dynamiques et floraison filmique — un shaderpack qui donne à Minecraft un aspect incroyable."
+,iSAqbF7x,,Un shader Minecraft fantastique avec de jolis visuels et qui fonctionne bien.
+,L5dehyse,,Shader si bon que votre ordinateur ne peut pas le gérer. Ou chargez-le vraiment
+,qpA3SxtS,,Un shader plus performant dérivé de Mellow. Prend en charge les versions bas de gamme et haut de gamme. Fonctionne même avec des graphiques intégrés !
+,F03D4KFh,,"Shaders proches de la vanille avec un éclairage réaliste : ombres du soleil et de la lune, lumière chaude des torches avec des ombres douces, rétroéclairage (éclairage de bordure) et ombrage des coins. OptiFine et Iris ; Minecraft 1.16.5-26.3."
+,V2DYYxvS,,"Shader inspiré du Fake Ray Tracing/RTX Bedrock, très performant, très personnalisable."
+,1L9qsAbm,,"Un pack de shaders Minecraft léger qui simule la Protanopie, la Deutéranopie, la Tritanopie et l'Achromatopsie en temps réel."
+,ZZVgotgI,,Alors Vanille - un petit shader pour Minecraft Vanille
+,frac8sks,,Shader au look brumeux et chaleureux. Il exploite les nouvelles fonctionnalités ajoutées par Iris pour des effets auparavant impossibles à obtenir.
+,Rn5nNhVt,,"Un pack de shaders cinématographiques hautes performances comprenant des nuages ​​procéduraux réalistes, des vagues d'eau douces et des couleurs vives optimisées pour un gameplay fluide."
 ,ZQ2ILXE5,,
-,69WtIL3W,,
-,j5OKSjVO,,
+,69WtIL3W,,"Un shaderpack chaleureux et nostalgique qui fait de chaque après-midi Minecraft un souvenir. Lumière dorée, brume douce, rayons divins dérivants, nuages ​​​​peints et eau claire et vivante."
+,j5OKSjVO,,"Transforme Minecraft en bande dessinée imprimée : points d'encre en demi-teinte, couleurs sourdes, contours à l'encre et ciel Ben-Day."
 ,YBxHE85X,,
-,1x0tnMFF,,
-,fjTCryQj,,
-,8riXSAMP,,
-,y5vfr9HA,,
-,QtsvJBsT,,
-,94NeFeu4,,
-,CNDxwBeO,,
+,1x0tnMFF,,"Un shader cinématographique mais léger axé sur de magnifiques éclairages, des cieux atmosphériques et un monde immersif."
+,fjTCryQj,,"Un Shaderpack stylisé léger avec un éclairage doux, des ombres riches et un ciel atmosphérique, conçu pour la performance."
+,8riXSAMP,,Ce shader ajoute de l'éclairage au jeu et offre une bonne expérience d'éclairage aux joueurs disposant d'ordinateurs peu performants.
+,y5vfr9HA,,"Pack de shaders réalistes pour Iris : ciel basé sur la physique, nuages ​​volumétriques, eau détaillée, pluie avec flaques d'eau et gouttes, ombres douces, blocs de lumière colorés et aurores boréales."
+,QtsvJBsT,,"Un shader vibrant avec des nuages ​​brillants, un éclairage coloré et une atmosphère améliorée."
+,94NeFeu4,,Version optimisée de SalicylicShaders avec de meilleurs nuages ​​et ombres.
+,CNDxwBeO,,un joli shader pour minecraft iris
 ,vU3ltJcl,,
-,grDZyCea,,
-,xRdgoveU,,
+,grDZyCea,,"WarmToon : shaders chaleureux de style dessin animé pour OptiFine et Iris. Minecraft tel qu'il apparaît dans les bandes-annonces : une douce lumière dorée, des ombres douces et des couleurs chaudes et douillettes."
+,xRdgoveU,,"Le shader dessine deux barres, en haut et en bas, exactement comme un film."
 ,Bw9ayJxa,,
-,wzS9q73B,,
-,nshTeIRo,,
-,YyPJLm6m,,
-,cOGguazG,,
-,y2DJU4H3,,
-,S3qxPklg,,
-,wZuaoPKt,,
-,tc4vX1kU,,
-,PPtMEiLU,,
+,wzS9q73B,,"Vision en écho sombre : des anneaux de lumière en expansion balayent un monde noir et révèlent les contours des blocs. 37 couleurs, 7 profils, curseurs de 100 étapes, un pass bon marché. Il s'agit d'un problème : les contours des blocs sont bloqués dans le temps. 37 années, 7 profils"
+,nshTeIRo,,"Fourche Shader miniature. Ajout du support Bloom, Colored Lighting, émissif, Sunrays et Voxy."
+,YyPJLm6m,,"Un shaderpack vanille+ réaliste axé sur un éclairage calme et chaleureux, un ciel naturel, des ombres douces et une eau immersive."
+,cOGguazG,,"Un Shader simple qui augmente le dynamisme, ajoute une ombre simple et est performant"
+,y2DJU4H3,,Chaque effet est optimisé pour la profondeur et le réalisme.
+,S3qxPklg,,"Construit comme une fourchette de shaders de caméra corporelle nettoyée, plus lumineuse et plus naturelle."
+,wZuaoPKt,,Un pack de shaders Minecraft léger et en un seul passage axé sur les réflexions de style PBR et la réponse des matériaux
+,tc4vX1kU,,"Un shaderpack personnalisable axé sur les performances, actuellement verrouillé sur un style prédéfini 'Réaliste'."
+,PPtMEiLU,,"Un pack de shaders chaleureux style cartoon pour Iris : de l'eau vive, des cieux colorés, un Nether teinté par chaque biome, et une Fin transformée en espace avec la planète Terre, une galaxie, des navettes spatiales et un astronaute."
 ,FXpJpBF6,,
-,uh5zMOHB,,
-,PccXNiQo,,
-,woNcvB9X,,
-,T3DBNJDQ,,
-,UfByrKDb,,
-,prStxnfl,,
-,Sg9Xk4th,,
-,sp1FliB0,,
-,wlMXrWqB,,
-,wbbGdolS,,
-,JS0DDk1D,,
-,elg5yc8k,,
-,OLiD3cNr,,
-,jbA7c5LN,,
-,eyZ7qEt5,,
-,MDCHjtuJ,,
+,uh5zMOHB,,"Shader minimaliste, conçu pour conserver l'ambiance originale de Minecraft"
+,PccXNiQo,,Ajoute un bruit statique rétro et un effet de pépin de caméra de sécurité inspiré de Five Nights at Freddy's (FNAF).
+,woNcvB9X,,"Un monde au bord de l’effondrement : d’étranges espaces liminaires se fondent en pépins de néon, déformant des blocs et des flashs. Une réalité en train d'être effacée."
+,T3DBNJDQ,,Shader ultra-léger pour chaque version mais pas encore. Mathématiques GPU pures pour 30 FPS stables sur les ordinateurs portables bas de gamme. 0 % de gaspillage de VRAM.
+,UfByrKDb,,"Donnez vie à votre monde Minecraft avec un éclairage vibrant inspiré des dessins animés, une météo dynamique, de l'eau réaliste, un brouillard atmosphérique et des effets environnementaux immersifs."
+,prStxnfl,,Dappled Shaders d'Eptune est un fork de Shaders complémentaires recoloré sur le thème de l'automne.
+,Sg9Xk4th,,"Ce shaderpack ajoute des nuages ​​semi-réalistes, de très bons rayons de soleil, des aurores dans les biomes enneigés. Et le meilleur de tout. Une pomme de terre pourrait faire fonctionner ça !"
+,sp1FliB0,,"Un shader Minecraft léger avec un éclairage doux, une eau réaliste, un ciel magnifique et des performances fluides."
+,wlMXrWqB,,un Shader de base codé par IA par Yt:@AmiChoiGame
+,wbbGdolS,,Un shader avec un trou noir et des étoiles de l'espace
+,JS0DDk1D,,Ce projet comprend beaucoup d'anti-aliasing.
+,elg5yc8k,,un shader extrêmement léger qui ajoute un brouillard super dense et un moyen d'éliminer ledit brouillard avec des sources lumineuses
+,OLiD3cNr,,Minecraft à travers l'ambre fossilisé.
+,jbA7c5LN,,Un shader sombre et atmosphérique pour vous
+,eyZ7qEt5,,"Sunlit Shaders est un pack de shaders Minecraft plus sombre et cinématographique comprenant des ombres douces, une lumière chaude du soleil, des couchers de soleil éclatants, de l'eau réfléchissante, un feuillage animé, des nuages, une floraison et un éclairage amélioré."
+,MDCHjtuJ,,"Rend la Lune devant le Soleil afin que les éclipses deviennent possibles via des packs de données. Prend en charge Voxy. Option de projection Panini facultative, désactivée par défaut."
 ,4c91isIL,,
-,b3S7fxCy,,
-,meyJP1eJ,,
-,kmwfVOoi,,
-,W3QK7DQz,,
-,l6Uqs2fS,,
-,Q6RQF9Oa,,
-,BrRak9pu,,
-,rinvvngy,,
-,DiGQENDV,,
-,yY9oI7oz,,
-,6NnvPzWJ,,
-,Gdq9dXUk,,
-,z8EjLYqN,,
-,chKtnjkM,,
-,McUqXQ0J,,
-,yhXP52S3,,
-,VP9picRm,,
-,PgdT4v4a,,
-,xJNabPID,,
-,s8ZCVd1a,,
-,LypdYQ63,,
-,OT1P0oHO,,
-,bvDpxd8c,,
-,EQs4Ewl7,,
-,hNGQT69K,,
-,68DAChCV,,
-,a8nz2nHG,,
-,2euhaJq5,,
-,2jvH1Rcl,,
-,5FTpbyBl,,
-,gGrRQIse,,
-,MVFwE4xD,,
-,XuGx9Ezb,,
-,IsJZJfNT,,
-,kih5VmNo,,
-,jiOSfcba,,
+,b3S7fxCy,,Ce shader augmente la luminosité du jeu.
+,meyJP1eJ,,Le trou noir le plus réaliste de Minecraft.
+,kmwfVOoi,,[WIP] Un shaderpack de gameplay basé sur une réinvention complémentaire qui comporte des blocs de lumière colorés avec des ombres nettes
+,W3QK7DQz,,"Rendu vanille, mais avec TAA"
+,l6Uqs2fS,,Une tentative de recréer les nouveaux « Vibrant Visuals » pour Iris.
+,Q6RQF9Oa,,Un shader visant une vitesse maximale tout en conservant de bons visuels. Évolutif des ordinateurs bas de gamme aux ordinateurs haut de gamme.
+,BrRak9pu,,Shaders propres et hautes performances pour matériel moderne
+,rinvvngy,,"FullBright2 s'appelle désormais Clarity et supprime toutes les ombres et le brouillard, ce qui vous permet de voir clairement partout et peut être utilisé pour l'exploitation minière ou les voyages de nuit."
+,DiGQENDV,,Lux est un pack de shaders Minecraft: Java Edition haute fidélité basé sur les shaders BSL du Capt Tatsu.
+,yY9oI7oz,,Une tentative de shader plutôt réaliste qui maintient des performances décentes ; pour Minecraft Java.
+,6NnvPzWJ,,Un pack de shader léger conçu pour améliorer l’esthétique vanille.
+,Gdq9dXUk,,"Shaders sans mods ni perte de FPS. Compatibilité avec 26.1-1.20.5 Vanilla, Sodium et autres mods !"
+,z8EjLYqN,,"Shaderpack très optimisé pour MC : édition Java, disponible depuis 2012 ! Fonctionne sur n'importe quel matériel et prend en charge toutes les versions de MC depuis la 1.7.10."
+,chKtnjkM,,Shader très simple et meilleur pour vous !
+,McUqXQ0J,,"Juste un éclairage coloré et des lumières dynamiques ajoutés à un shader très rapide pour les ordinateurs Potato, avec des ombres en option, une mise à l'échelle de la texture et une excellente prise en charge du PBR. Les horizons Voxy et Distant sont également pris en charge."
+,yhXP52S3,,"Un shader relativement simple pour Minecraft, conçu pour imiter l'apparence des anciens enregistrements VHS."
+,VP9picRm,,Un shader Minecraft performant et dynamique.
+,PgdT4v4a,,Glimmer est un shaderpack Minecraft conçu pour être simple et performant tout en conservant un aspect physique et naturel.
+,xJNabPID,,Iris shader qui vous donne une lampe de poche !
+,s8ZCVd1a,,"Une version remaniée d'EclipseLite, en coopération avec le joueur Ben"
+,LypdYQ63,,"[WIP] Un Shaderpack Minecraft semi-réaliste, avec un style visuel vibrant.  Basé sur Complémentaire Repensé."
+,OT1P0oHO,,"Ombres, eau agitée et lave"
+,bvDpxd8c,,Shaderpack Minecraft réaliste de haute qualité.
+,EQs4Ewl7,,"Allium, une édition complémentaire non liée. Poussez la créativité à ses limites."
+,hNGQT69K,,Un shader propre et dynamique qui offre de bonnes performances !
+,68DAChCV,,Un pack de shaders frais et clair sur le thème du printemps.
+,a8nz2nHG,,Rétroinformatique dans Minecraft
+,2euhaJq5,,Un shader léger pour le matériel bas de gamme - style vanille
+,2jvH1Rcl,,"Améliore l'apparence de Vanilla MC avec des ombres, des reflets et plus encore. Fonctionne sur n'importe quelle pomme de terre !"
+,5FTpbyBl,,"Simple shader, le but est d'imiter le look des PSX Games."
+,gGrRQIse,,Faites ressembler votre jeu à une bande-annonce de Minecraft mais avec des FPS plus élevés.
+,MVFwE4xD,,Un shader performant inspiré de la vanille pour Minecraft Java
+,XuGx9Ezb,,Un shaderpack qui vise à donner de la luminosité partout tout en gardant l'esthétique du jeu.
+,IsJZJfNT,,Un shader émulant vintage et Lo-Fi.
+,kih5VmNo,,Un simple shaderpack qui vise à recréer le style visuel de Lethal Company.
+,jiOSfcba,,BTB est un shader qui émule l'apparence des vieux jeux 3D rétro PS1.
 ,2vBMeaEW,,
-,ZuJPfLHp,,
-,xM96NJmk,,
-,9gxVXUDr,,
-,m9mH4vjB,,
-,gxUihgVw,,
-,zf7q9mVY,,
-,7FjF4us6,,
-,3cdrsl5X,,
-,dzx2zisP,,
-,iZBu2k8u,,
-,RC7Z2EaZ,,
-,iCrp3Ew5,,
-,ZUcNZHzL,,
+,ZuJPfLHp,,"Transformez Minecraft en un monde fantastique et magique avec des lucioles nocturnes lumineuses, des aurores scintillantes, un éclairage cinématographique vibrant et une météo dynamique."
+,xM96NJmk,,YoFPS est une édition Shaders de Chocapic13 qui se concentre sur la qualité et les performances.
+,9gxVXUDr,,"Shaders cinématographiques pour Minecraft Java avec un trou noir et un trou blanc à la fin, un éclairage d'ambiance, des nuages ​​volumétriques, des reflets d'eau et une mise au point automatique cinématographique."
+,m9mH4vjB,,"[WIP] Un shader Minecraft qui s'efforce de capturer une partie de la beauté de la vie réelle, mélangée à l'ambiance unique et à la beauté en blocs du Minecraft que nous aimons tous"
+,gxUihgVw,,Fait briller les garnitures d'armure dans le noir. Aucun module n'est nécessaire !
+,zf7q9mVY,,"Un shaderpack de traçage de chemin pour le mod vulkanite, meilleur que le pack de démonstration"
+,7FjF4us6,,"Un shader de style vanille avec des lumières colorées, de nombreuses fonctionnalités de qualité de vie et des améliorations visuelles visant les plus hautes performances."
+,3cdrsl5X,,PixelCraft Shaders est une édition de Shaders complémentaires visant à reproduire le pixel art. Chaque capture d'écran est une nouvelle œuvre d'art qui prend vie !
+,dzx2zisP,,"Vanilla+ Shader, qui prend en charge Optifine et Iris, affecte à peine les performances"
+,iZBu2k8u,,Ambiance fantastique stylisée et lumineuse
+,RC7Z2EaZ,,Ce shader transforme votre jeu en un magnifique pays des merveilles hivernal.
+,iCrp3Ew5,,Shader fantastique stylisé conçu pour revitaliser votre monde mc (très travail en cours)
+,ZUcNZHzL,,Ajoute un simple curseur qui vous permet de modifier la saturation
+,Xjk5GVRr,,"Vanille, bien allumée – poussée à fond. Éclipse solaire et aurore tous les soirs, éclipses, minerais lumineux. 1.19.x-26.4.x !"
+,WsoFVMgc,,Le stylisme rencontre la performance
+,28H2irfC,,Un shader léger avec un éclairage réaliste et des ombres douces pour Minecraft.
+,ex3sx5Wn,,"Une expérience visuelle cinématographique et hautement personnalisable pour Minecraft. Explorez de nouveaux cieux, un éclairage dynamique, des nuages ​​volumétriques et des atmosphères planétaires sans avoir besoin d'un GPU haut de gamme."
+,SAiL7h1f,,"Un shaderpack léger avec des nuages ​​volumétriques, des rayons lumineux et un éclairage cinématique doux. Conçu pour fonctionner correctement sur les appareils bas de gamme et hautement personnalisable. Alternative yang lebih pendek : shaders doux et cinématiques avec des nuages ​​volumétriques et des rayons lumineux. Fait à"
+,o8xggQ8S,,Un shader de style rétro pour Minecraft !
+,H0NzCzIx,,"Une édition de Trace - Radianced! shader. Ajoute des options de nuage de style vanille, une nouvelle eau de pixels, plus de styles et de nombreux curseurs supplémentaires."
+,W2roaN8R,,"Version rayonnante de Meek's Tweaks. Une édition de Trace - Radianced! shader. Ajoute des options de nuage de style vanille, une nouvelle eau de pixels, plus de styles et de nombreux curseurs supplémentaires."
+,vRmou5uM,,"Les shaders de visualisation suivent une philosophie simple : de superbes visuels, des performances fluides et une expérience Minecraft immersive pour tout le monde."
+,t6fe7kkn,,"Un shader Vanilla+ léger avec des reflets de blocs nets, des cieux vibrants et des dimensions atmosphériques"
+,2cKvwlEZ,,J'essaie de rendre la météo de Minecraft magnifique.
+,fVElstMy,,"Un shader basé sur le style original, qui peut ajouter un contour à l'objet du jeu et rendre les graphismes plus caricaturaux"
+,ckTKAs2b,,"Un Shader qui tentera de créer une ambiance mystique, encore en développement."
+,oUtFVqSY,,Modification personnelle simple de Sundial Lite.
+,GQzMXmzH,,"Un shaderpack léger et fidèle à la vanille avec des nuages ​​doux, de l'eau propre, un éclairage de bloc chaud et des FPS élevés."
+,IKa4ktHZ,,Un pack qui ajoute un aperçu à tout !
+,EGLiNMH2,,"Rift Shaders est un shaderpack ultra léger, qui ajoute des éléments de shader de base. Des effets, des ombres, vous savez ?"
+,AZUZhdiB,,Shader qui rend les nuages ​​blancs et tout le reste noir
+,CGMMa4Ji,,Un shader avec un léger parfum de pluie.
+,PFPUNiJp,,Le pack de ressources sur le thème de l'hiver enneigé !
+,qTyRpMMN,,Parhelion est un shader fantastique semi-réaliste avec illumination globale.
+,ZqKbFLAg,,"Un pack de shaders de style fantastique qui transforme Minecraft en un monde magique : des aurores rougeoyantes, un ciel de nébuleuse, des étoiles filantes, de l'eau enchantée et une lumière chaude et vivante. Prend en charge Iris, Oculus et OptiFine."
+,TxpEaMDk,,Une mise à niveau visuelle et des performances vers ComplementaryUnbound.
+,NRNJNS9V,,Une mise à niveau visuelle et performante vers Complementary Reimagined.
+,CEkE0ksb,,"Un pack de shaders atmosphériques pour Minecraft avec un éclairage cinématographique, des ombres profondes, de l'eau réfléchissante, un brouillard doux et des nuits sombres et maussades."
+,BG3xXXpg,,"Un shader simple et léger conçu pour les PC bas de gamme, offrant un meilleur éclairage, des ombres et des visuels tout en gardant des performances fluides."
+,Ke5GgIX9,,"Shader Minecraft haut de gamme avec un éclairage, des ombres, des reflets, des nuages ​​volumétriques et des visuels cinématographiques réalistes."
+,82h7iXMB,,"Un shader Minecraft de haute qualité axé sur des visuels époustouflants, un éclairage réaliste, des ombres détaillées, de magnifiques reflets d'eau et une atmosphère immersive."
+,lQS5G5xC,,Un pack de ressources plat et concret
+,8qpb0TzT,,"Des shaders Vanilla+ qui fonctionnent sur une pomme de terre et vont jusqu'à l'éclairage tracé. Des ciels vivants, des saisons, des vagues du rivage et un trou noir à la fin."
+,N1BIOvQX,,Le retour d'un favori d'antan ! Léger et rapide ! Retravaillé et porté à partir de la valeur par défaut améliorée.
+,OzlXkXyM,,Ajoutez de la transparence aux entités solides !
+,1KNMo6Id,,TrueLightFX est un shader Minecraft personnalisé offrant une large gamme de paramètres personnalisables.
+,rbegsPUw,,Shader axé sur le réalisme avec de nombreux paramètres.
+,ERzpKqiQ,,Un shader plus cool et patate !
+,IncNSyyi,,"Un pack de shaders très léger pour Minecraft, conçu pour fonctionner sur du matériel bas de gamme."
+,4vvEmj8p,,Un simple shader Minecraft axé sur un rendu réaliste de l'eau et de subtiles améliorations visuelles vanille.
+,OCmyF3Cs,,"Un shader brumeux et brumeux pour des mondes cinématographiques confortables : un brouillard doux en hauteur, des phases de lune avec de rares lunes de sang, de l'eau, de la pluie et des flaques d'eau selon l'heure du jour, et une fin remplie de tempêtes."
+,IRyEg0Sb,,Un shaderpack conçu pour les modpacks d'horreur
+,wWS77kEk,,Un shader Minecraft simple pour les appareils aux spécifications bas de gamme
+,dxoTuov8,,"Shaders pour Minecraft Java 26.3 et 26.4 sans mods : feuilles et herbe agitées, couchers de soleil dorés, clair de lune bleu, lumière chaude de la torche, lueur et ombres douces. Un pack de ressources plus un petit pack de données. Pas d'Iris, pas d'OptiFine, pas de chargeur."
+,gwFCxJ4E,,Un pack où toutes les textures sont animées pour bouger !
+,JKmV3P8J,,Faire de Minecraft en noir et blanc
+,2gKiWP6Y,,Échos de trame persistants et artefacts d’affichage.
+,VXl7q2GF,,Éclairage de type RTX avec eau et nuages ​​volumétriques.
+,iQ7o7wlG,,Un shader cinématographique en noir et blanc.
+,oTF1LJqm,,Déformation de l'objectif fisheye de la texture en déformant radialement les coordonnées UV.
+,LvtQEwjR,,"Un shaderpack douillet, une lumière douce, un ciel maussade, de l'eau vive."
+,ijajuutw,,Shader de distorsion d'écran avec inclinaison animée et flou de bougé subtil de l'appareil photo.
+,JDDPVSQl,,Une ambiance chaleureuse et cosy et des ombres réconfortantes.
+,hYmXv4lM,,Crée un effet de distorsion ondulé et pixelisé de style CRT.
+,U0N3AeVX,,"Les shaders VOYA sont des shaders qui offrent un style visuel réaliste et chaleureux ; ils sont basés sur les shaders Voyager, qui n'ont pas reçu de mises à jour depuis longtemps."
+,2cbOUuF5,,"L'équilibre entre qualité, performances et compatibilité"
+,xxW7JsXp,,"Améliorez les visuels vanille, sans effort."
+,oVImi9BV,,Un shader léger pour un éclairage réaliste et de meilleurs visuels.
+,qCur2p1Q,,"Shader Minecraft atmosphérique dynamique avec des ciels cinématographiques, des nuages ​​volumétriques, un éclairage immersif et une météo réactive."
+,RI6Zer4m,,Shader d'effets visuels d'intoxication dynamique.
+,aKaN9eOI,,Étude expérimentale d'inversion de profondeur et de focalisation perceptuelle.
+,XJCVtujM,,Shader visuel holographique léger de post-traitement.
+,nQxAiEqd,,Une atmosphère analogique granuleuse et déformée rencontre un shader léger conçu pour les créateurs de contenu.
+,41qDSipJ,,Look enchanteur avec un traçage de chemin fluide et simple.
+,ceBS0tXc,,Distorsion démoniaque animée et shader de corruption d'écran.
+,zoe0DSv0,,Artefacts de compression datamosh de style MPEG.
+,3isTNWVr,,Maudit soit ton point de vue ! Se maudit.
+,2BCViFO0,,Corruption visuelle et shader de dégradation de l'affichage.
+,WLkdXnId,,Shader de simulation de daltonisme multimode.
+,Cvgers35,,Shader de remappage de perception des couleurs variable dans le temps.
+,eiZKiQ2v,,Un shader qui fait ressembler la 3D à des dessins animés de la vieille école sur la caféine.
+,7D3l5SH1,,"Simule la cécité avec des effets de bruit, d’impulsion et de distorsion lumineuse."
+,85I8M36s,,Simule des artefacts de streaming Internet instables.
+,K6uGl6ZR,,Rendu léger avec des effets de dessin animé.
+,ZPlXpCUX,,Maudit shader de distorsion semblable à un ivre.
+,xhSIVWgz,,"Éclairage d'ambiance, ciels et paysages naturels."
+,6FPiJZxx,,Shader de simulation de caméra aérienne inspiré de la caméra 360.
+,hykOznvB,,"Multiplie le réglage de la luminosité par 10, ce qui permet une luminosité totale. Utilise le nouveau shader principal lightmap 1.21.2, ce qui signifie qu'il fonctionne avec Sodium. Comme la vision nocturne"
+,RRCbhkMA,,Un ajout à Minecraft permettant des reflets d'enchantement colorés.  Pour les clients Vanilla et Modded.
+,1j3V3kVa,,nom du pack de shaders complètement vide/rien.
+,fHNNOQ6a,,Un shaderpack léger et élégant pour Minecraft Java Edition conçu pour Iris + Sodium (Fabric / Quilt / NeoForge avec Iris). FABRIQUÉ AU VENEZUELA.
+,TvcJANtv,,Élimine l'eau et le brouillard de lave : voyez clairement sous l'eau et dans la lave. Le brouillard terrestre reste vanille.
+,zacn1giV,,"Les grottes et les nuits sans lune deviennent vraiment sombres : là où aucune lumière n'atteint, l'écran devient noir."
+,cNblwJZb,,Un shader Minecraft stylisé
+,89GpJL7z,,"Flou de mouvement de la caméra pour Minecraft : virages et sprints fluides, look vanille autrement."
+,M7kILdHK,,Des shaders qui ajoutent une ambiance hivernale chaleureuse avec un ciel magnifique
+,OIp6Zoxz,,"Une lampe de poche pour les nuits sombres et les grottes : un cône de lumière à votre vue, aspect vanille."
+,V4f1kKvr,,"Un shader d'horreur sombre et original avec une obscurité rampante, des torches vacillantes, une lumière portable et un ciel de fin rouge sang."
+,Ohjuf7He,,"Un Shaderpack qui comprend le Ray Tracing, le Path Tracing et bien plus encore"
+,1ax2oxa6,,Shaders atmosphériques avec des vibrations esthétiques et un thème fantastique et semi-réaliste.
+,xahkWQyz,,"macOs Shaders est un shaderpack personnalisable conçu autour d'Apple Silicon, ajoutant des effets d'éclairage stylisés, de nuages, d'eau, d'ombres et de pluie via Iris."
+,IQy44w7p,,Shaderpack qui imite l'apparence des anciennes versions console de Minecraft
+,azn8A7p2,,"Un pack de shaders léger et réaliste avec un ciel vivant et son propre look pour Overworld, Nether et End. Conçu pour rester rapide sur les PC de milieu de gamme."
+,ljy94DaY,,"NightOwlShader est un shader léger avec des couleurs pastel douces, des ombres douces et des bords de pixels nets. Les nuits sont volontairement éclairées, c’est donc un choix confortable pour les joueurs qui passent la plupart de leur temps après la tombée de la nuit."
+,zurYLfeu,,"Des shaders personnalisés, doux/légers, semblables à ceux de la vanille, tout en gardant le monde propre, conçus pour les utilisateurs d'IGPU {consultez la description pour plus d'informations}"
+,ZJch1z6v,,"VeluneShaders transforme Minecraft avec des visuels cinématographiques époustouflants, un éclairage réaliste et des atmosphères immersives. Explorez des environnements à couper le souffle, des eaux réfléchissantes et un tout nouvel univers cosmique."
+,HDdyztjP,,Shaders Synthwave basés sur des
+,obkLxTNx,,"Un pack de shaders léger et coloré pour Iris conçu pour les ordinateurs portables bas de gamme : ombres douces, nuages ​​réalistes, couchers de soleil dorés, rayons de soleil, plantes ondulantes et eau brillante à plus de 20 FPS sur des graphiques Intel."
+,4b7H7lg6,,"Un shaderpack PvP ciblé avec un lecteur configurable, des surbrillances de foule et de flèches, un flou de mouvement et une luminosité totale."
+,yffmEt61,,"Un shader de rêve sur le thème de l'espace avec un ciel de nébuleuse violette, des chaînes lumineuses, un dragon de galaxie à la fin et un vortex enflammé du Nether. Présente un véritable éclairage coloré à travers des vitraux, de l'eau et de la pluie réalistes. Fonctionne avec Iris et Horizons lointains."
+,5eFgGFGB,,Shaders pour Potato PC et fonctionne sur n'importe quel chargeur de shaders et fonctionne sur n'importe quel environnement.
+,e2bX3jmj,,J'ai créé ces shaders pour mon modpack et je voulais partager mon projet avec vous.
+,GSgyYvx1,,"Spring v1, un des premiers travaux de ma série Spring shader."
+,fsVVaXGR,,"Shaders avec des minerais brillants, des rayons cinématographiques et des reflets."
+,qzmERWqF,,"un pack de shaders réaliste et léger pour Iris/Oculus avec un ciel de lever et de coucher du soleil, des nuages ​​3D, des aurores et des eaux calmes, ainsi que des profils de performances de Potato à High."
+,FRaUO87s,,"Il s'agit d'un shader PT, avec des ondulations, des traînées de sable et de neige et d'autres trucs sympas. J'espère que vous apprécierez <3"
+,JfjxXS4P,,"Donnez à Minecraft un look incroyable avec des FPS super élevés ! Profitez de reflets réalistes sur l'eau, de nuages ​​doux et d'un ciel de fin cosmique épique. Conçu pour fonctionner rapidement et en douceur sur les ordinateurs portables bas de gamme et les GPU de jeu haut de gamme. Téléchargez le téléchargement aujourd'hui et mettez à niveau votre jeu !"
+,muic7zPf,,"Ce shader offre un style cinématographique chinois classique riche et vintage avec des lueurs de lanterne jaune chaud et des reflets ambrés dorés. Les ombres de jade profondes, la diffusion douce des fleurs et le grain authentique du film recréent un aspect pictural évocateur d'époque."
+,GJdZGlVs,,"REM Shader donne à Minecraft une lueur douce et onirique : une floraison chaude, des ombres douces et une lumière d'automne brumeuse qui donnent à chaque monde l'impression d'être à moitié rappelé, comme si on se réveillait d'un rêve. Confortable, léger et apaisant. Par Autumn_Minecraft_2"
+,UfknXpUm,,Un Horror Shader brumeux avec un vieux PC comme Design
+,3WegBpKN,,BSS Shader est un shader léger qui préserve l'aspect vanille.
+,t7odDsj8,,Ces shaders fonctionnent également sur Potato Pc
+,vp12PjXh,,Vous voulez que votre monde MC ressemble à un essai ? télécharger!
+,8gnNI4jG,,Configuration des shaders pour TerraFirmaGreg
+,ljopZJld,,¡Enfin un shader compatible avec la vanille !
+,TeC8YwYl,,"transforme Minecraft en un monde fantastique et sinistre, enveloppé d'un épais brouillard et d'un éclairage cinématographique. Des ombres réalistes, des rayons lumineux volumétriques et des surfaces humides créent une atmosphère sombre et fantastique unique."
+,ZgjTb2cR,,"Iris shaderpack avec de l'eau réaliste, des cieux de biome et une lumière colorée par lampe, conçu pour le mod Elementar."
+,GL8wUyMM,,"Shaderpack Cinematic Iris avec ciel orageux, eau réfléchissante, atmosphères Nether et End personnalisées et préréglages Low-Ultra"
+,AUwcd6Cg,,Aetheris est un pack de shaders Minecraft qui améliore le monde tout en gardant les performances à l'esprit.
+,idQeTxXM,,"Un shader vanilla+ qui ajoute un éclairage global, une lumière colorée et des ombres"
+,lPC6zYYx,,Un pack de shaders inspiré de Frutiger Aero pour Minecraft Java Edition.
+,iUfMj1OS,,"Mon premier pack de shaders « ok » pour Iris, avec des rayons divins, une floraison, une lumière colorée et plus encore !"
+,pC34KLGt,,"Tree Shader transforme Minecraft avec un bel éclairage, des couleurs vibrantes, une eau réaliste, des effets sous-marins époustouflants, un vent dynamique et un ciel à couper le souffle, tout en conservant le charme unique de Minecraft."
+,Rf2Zd5IW,,"essentiellement un shader léger spécialement conçu pour les appareils d’ancienne génération, offrant de superbes graphismes."
+,5vNgmyWr,,"Un pack de shaders cosmiques : un trou noir titanesque, un soleil magnétar, une lune brisée, des constellations, un Nether ardent et une extrémité violette."
+,kf9xj80Y,,Shader de traçage de chemin fantastique réaliste pour Iris
+,kGan5aTw,,"Shaders cinématiques pour Iris 1.21.1 : lueur alpine sur les sommets, nuages ​​volumétriques, rayons divins, météo vivante, eau détaillée et ciel nocturne avec des événements rares. 4 profils, plus de 160 options. Écrit à partir de zéro par EasyCrashX."
+,jFGVTzz5,,un système d'éclairage attractif qui n'entraîne pas de baisse significative des FPS
+,ucaN18k9,,"Éclairage naturel de l’espace mondial, puits volumétriques et eau cristalline pour Iris."
+,KW8pMora,,"Des shaders dynamiques uniques présentant les quatre saisons, avec des atmosphères qui changent en fonction de la météo et de l'heure de la journée – des belles matinées paisibles aux orages sombres et effrayants."
+,roTdzSEW,,Vous pouvez faire jouer 'Bad Apple' dans le jeu à tout moment lorsque vous jouez à Minecraft
+,sWwGGmjh,,Rend les visuels de Minecraft plus semblables à ceux des bandes-annonces. Le shader original est Miniature Shader d'ukrech.
+,LuMJ38N8,,"BoundNight Shaders transforme Minecraft avec un éclairage époustouflant, un ciel magnifique, une eau réaliste et des ombres douces. Découvrez une toute nouvelle atmosphère tout en conservant l'ambiance originale de Minecraft."
+,IRNlXd55,,"Un shaderpack Iris riche en fonctionnalités avec deux looks distincts pour les nuages, le brouillard, l'eau et l'étalonnage des couleurs, ainsi que le brouillard basé sur la hauteur, les nuages ​​volumétriques, les produits caustiques à l'eau, la lentille sale et un filtre rétro. Fabriqué par Chosentechies."
+,Glln9lMc,,Un shaderpack Iris cinématique pour un mod frontière du Far West
+,xt4sT0Xr,,"Un pack de shaders réaliste pour Iris avec des nuages ​​volumétriques, un éclairage de blocs colorés, des ombres à longue portée, de l'eau de style océan et une prise en charge complète de Distant Horizons."
+,SbtjUZEK,,Un shaderpack stylisé avec une esthétique de bloc de pixels.     像素方块的风格化光影
+,mKLLfec6,,Un shader pour PC bas de gamme qui a toujours l'air cool
+,g6FMljBY,,Un shaderpack très léger pour ceux qui veulent une expérience Minecraft plus réaliste
+,492RpZxW,,Un shader skybox minimal et hautes performances axé uniquement sur la beauté atmosphérique avec un coût de performance presque nul.
+,HkIu7lnR,,"ALPHA. Des shaders réalistes avec un ciel vivant, des nuages ​​qui projettent des ombres, des murs qui se mouillent sous la pluie et des tempêtes qui arrivent. Meilleur avec les paramètres par défaut. Vérifié le 1.21.11 uniquement, attendez-vous à des bugs."
+,IxwfjfCf,,"Un pack de shaders Minecraft Java comprenant des ombres dynamiques, de l'eau et du feuillage animés, des effets atmosphériques et des profils de qualité personnalisables. Actuellement en développement."
+,7WYUzIn8,,"Un shader doux « vanille-plus » pour Iris : éclairage cinématique, eau basée sur la profondeur avec mousse et reflets, nuages ​​personnalisés, SSAO et profils de qualité pour PC bas de gamme à haut de gamme."
+,uRCTldl9,,"LD Shaders est un magnifique shader fantastique qui ajoute des nuages, de l'eau et des environnements stylisés à Minecraft ! Peut être utilisé avec les Iris Shaders.  Actuellement disponible uniquement pour la version 1.21.1, d'autres versions seront disponibles à l'avenir !"
+,3l9zwXHY,,"Un pack de shaders ultra-léger optimisé spécifiquement pour les PC et ordinateurs portables faibles sans carte graphique dédiée. Il offre plus de 60 FPS fluides tout en offrant un bel éclairage doux, des ombres réalistes, un feuillage animé et des visuels d'eau clairs."
+,UPMiWd7E,,"un pack de shaders qui modifie uniquement l'eau, les nuages ​​et les ombres"
+,oLwRfs8C,,"Un shader pixélisé basé sur des visuels vibrants, des rendus mojang et un art unique basé sur les pixels"
+,BGBMtNZj,,"Eau cristalline, lumière naturelle chaude, nuages ​​volumétriques doux et ciel vivant pour Iris et Oculus le 1.20.1."
+,9vuE2Fwf,,"🕳️ BLACK HOLE SHADER Apportez la puissance d'un trou noir dans Minecraft ! Découvrez un mystérieux phénomène cosmique avec ce shader unique, doté d'un superbe effet visuel de trou noir. Transformez votre monde Minecraft en quelque chose d'extraordinaire et explorez"
+,9FLCO4C2,,Un shaderpack qui recrée l'ancienne esthétique minecraft XBOX 360 ou PS3
+,2DnD1DkE,,Un Shaderpack léger conçu pour NexyMC Crafty Realms Server
+,JuRmCa1G,,"Donnez une nouvelle vie à Minecraft avec de l'eau réaliste, un brouillard dynamique et des effets cinématiques avancés."
+,evjZYbR7,,Lueur Shaders est un pack de shaders pour mc 1.16.5-26.x
+,f5nKqzbX,,"Elumation Shader est un shaderpack complet, cinématographique et réaliste avec un look signature, un mappage de tons ACES et des préréglages graphiques de Potato à Ultra. Il ajoute également des nuages ​​volumétriques, des réflexions d'eau SSR, la prise en charge d'horizons lointains et bien plus encore. Nécessite un iris."
+,Ik0gPrFU,,Une bonne option pour ceux qui aiment les shaders magnifiques et miniatures avec une bonne optimisation (même pour les appareils mobiles)
+,lYTD4myG,,"AV Shader (Advanced Vanilla) est un pack de shaders Iris léger conçu pour rehausser l'esthétique par défaut de Minecraft avec un éclairage moderne, des visuels dynamiques du ciel et des reflets d'eau doux. optimisé pour des performances élevées."
+,dZZDfQks,,Shader composite (CRT-NTSC) porté sur Minecraft
+,z4yLL3LD,,"Un shader d'iris cinématographique pour Minecraft avec des nuages ​​volumétriques, une eau animée réaliste avec des reflets, des rayons divins, une floraison, un soleil et une lune circulaires et une dimension de fin d'éclipse solaire verte."
+,sCiq6Zj1,,Shader bas de gamme réalisé sur un téléphone. Style vanille pour GPU faibles et bon éclairage. Il dispose actuellement de 6 langues compatibles. Hautement configurable.
+,4Ol4xRWO,,ce shader est compatible pour les appareils bas de gamme comme les PC ou mobiles bas de gamme
+,INFUFNDB,,shaderpack minecraft apaisant en cours
+,aUiuigOk,,"# W-Shader **W-Shader** est un pack de shaders léger mais visuellement riche pour Minecraft, conçu pour apporter un éclairage fluide, des reflets d'eau réalistes et un mouvement cinématographique sans sacrifier la jouabilité sur différentes configurations matérielles. --- ## ✨ Fea clé"
+,M1yUUE51,,"Des visuels réalistes avec des fonctionnalités hautement optimisées, conçus pour rester légers et offrir des performances fluides."
+,2oWFAOw9,,"Un shaderpack moderne et performant pour Iris comprenant un éclairage cinématographique, de l'eau physique, des ombres dynamiques et un brouillard volumétrique immersif."
+,dD5oq1V5,,"Shaderpack Voxel ray-traced avec GI, éclairage ReSTIR, reflets réels, nuages ​​simulés, look Bedrock RTX et mode anime."
+,ZW1Ym8aw,,"Samarium Shaders est un pack de shaders réalistes personnalisé et hautes performances, spécialement conçu pour Minecraft Java Edition (prenant en charge les versions 1.21.11 et 26.2 avec Fabric, Sodium et Iris). Il comble le fossé entre une immersion visuelle haut de gamme et des performances optimisées."
+,gaF5E2Er,,"Umbra est un shader avec des éléments de réalisme tout en implémentant une nouvelle sensation visuelle pour Minecraft, attirant ceux qui aiment les paysages éthérés et d'un autre monde."
+,bm7DEweK,,rendez votre Minecraft réaliste sans utiliser trop de FPS
+,nEIVEFEF,,"Supprime le brouillard de distance dans l'Overworld, le Nether et l'End pour une vision claire. Aucun mod nécessaire."
+,5taDo0oi,,"est un pack de shader Iris pour Minecraft, inspiré de l'art traditionnel de la peinture à l'encre chinoise. Grâce à la technologie de shader de post-traitement, il transforme les visuels du jeu en un style de peinture à l'encre en temps réel, avec des dégradés naturels de tons d'encre, des couleurs variées"
+,4A1AZFli,,"Un pack de shaders stylisé, de rêve et performant, avec un éclairage coloré et des visuels fantaisistes."

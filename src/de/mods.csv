@@ -426,7 +426,7 @@ name,modrinth,curseforge,description
 ,NPCfuUI4,913400,Verschiedene Mod-Kompatibilitätspakete für Cobblemon
 ,sRzS8pFG,952435,Füge Minecraft einen flauschigen Hamster hinzu!
 ,78ZQG4Et,550916,Taterzens-Erweiterung: GUI-Händler erstellen
-,R6PYx1PW,450603,🐟 Wenn der Assistent die Glocke hält, ertönt die Glocke automatisch, wenn der Angelköder den Köder annimmt
+,ZeRQIPEB,450603,🐟 Wenn der Assistent die Glocke hält, ertönt die Glocke automatisch, wenn der Angelköder den Köder annimmt
 ,L23x7zL8,238603,Minecraft Low-Tech-Computersystem
 ,TggYmc6t,410224,Größere Umweltherausforderungen
 ,mfHP09ru,585081,Gemälde im mittelalterlichen Fantasy-Stil hinzugefügt
@@ -560,7 +560,7 @@ name,modrinth,curseforge,description
 ,sbJh4AZw,361026,Ein rituelles Magiesystem mit der Fähigkeit, Seelen als Kern zu beschwören, das automatisierte Aufgaben, eine umfangreiche Lagerung von Gegenständen, den Abbau dämonischer Leere, mächtige Zauberwerkzeuge/Schmuckherstellung, vertraute Unterstützung und andere reichhaltige Funktionen unterstützt
 ,OkmRZ5fH,636003,Bringt das Widerristverhalten näher an die Bedrock Edition heran
 ,kVa5y52B,319194,Verschiedene Glasarten zur Unterstützung von Gebäuden
-,CEgQm5YJ,357540,Fügt dein Hauptinventar, Trankeffekte und deine Ausrüstung zum HUD hinzu. Dazu ein paar weitere Funktionen.
+,Kp2uclYl,357540,Fügt dein Hauptinventar, Trankeffekte und deine Ausrüstung zum HUD hinzu. Dazu ein paar weitere Funktionen.
 ,OIVHMITc,994391,Modul, das bei der Wiederherstellung von „FNaF: Sicherheitslücke“ auf MC hilft
 ,CT0O8jbT,669167,Neu hinzugefügte Pizza und andere Köstlichkeiten! Jetzt bei Modrinth angemeldet!
 ,TQTTVgYE,349239,Übernehmen Sie die volle Kontrolle über Ihr ursprüngliches Spielerlebnis
@@ -1199,7 +1199,7 @@ name,modrinth,curseforge,description
 ,GkIc6rRo,955605,Bibliotheksdateien des CERBON-Moduls
 ,UsLNxQgK,454382,Verbesserter Export/Import/Aufbau/Zerstörung/Festplattenoperationen/Schnittstellen/Anforderer für empfindlichen Speicher
 ,1zZJrh9c,570050,Modul für Eisenbahn- und Wassertransport
-,6b2RpJpx,474612,Erweitern Sie weitere Tastenkombinationen für das Origin-Modul
+,vzxBRBiJ,474612,Erweitern Sie weitere Tastenkombinationen für das Origin-Modul
 ,24CSPS1E,666942,Möchten Sie wissen, wie gut Ihr Pferd wirklich ist? Schauen Sie sich ihre Attributstatistiken an!
 ,p1WH6sHr,852533,Treten Sie ein in eine Welt voller Angst und Geheimnisse – das Modul „From The Fog“ stellt die legendäre Herobrine in einem fesselnden Horrorerlebnis perfekt wieder her.
 ,KkxAa5Ed,352557,Minecraft-Mod basierend auf „Attack on Titan“
@@ -1296,7 +1296,7 @@ name,modrinth,curseforge,description
 ,9q4wtMjp,877545,Erweiterung „Legende der Berge“: neue Rezepte für den Abbau von Bäumen/Holz und Harz
 ,pxcPUxNg,355910,Fügen Sie Herobrine hinzu, bei dem Abenteuererkundung im Mittelpunkt steht
 ,uRSeGBg3,582149,Vereinfachtes Villager-Modul (serverseitig verfügbar)
-,YDOf2ZPv,902233,Dorfgeneration deaktivieren
+,BHCrWnHJ,902233,Dorfgeneration deaktivieren
 ,DNECjG17,887125,Meine Mod-gemeinsame Codebasis
 ,PGBgocFc,347635,🚪 Umliegende Türen automatisch öffnen und schließen (Verzögerung konfigurierbar)
 ,tG6HkcWx,410743,🐝 Einstellbare Bienengröße/Gruppenbildung/Bienenstockkapazität/Stachelfunktion usw.
@@ -1469,7 +1469,7 @@ name,modrinth,curseforge,description
 ,jJthQvHv,417439,Fügt dem Spiel jede Menge einzigartige und ausgewogene Verzauberungen hinzu
 ,1qeWG44Y,579886,Apoli/Origin-Mod-Unterstützungsbibliothek für bestimmte Mods/Pakete
 ,4RYXbwYJ,274782,Ein einfacher Mod, der die Weltgenerierung deaktiviert
-,GBB5TIXx,932466,Mod, der moderne militärische taktische Rüstung hinzufügt
+,518JYCyS,932466,Mod, der moderne militärische taktische Rüstung hinzufügt
 ,Bc9bwujS,377313,Praktische Anpassungen zur Optimierung des Ackerland-Trampelmechanismus
 ,OVb8ZE5p,709585,Es wurde ein Fehler behoben, der dazu führte, dass Schiffe beschädigt wurden, wenn sie aus einer bestimmten Höhe fielen
 ,aVBESYAJ,676133,Beheben Sie die Replikationsschwachstelle, die dadurch verursacht wird, dass Entitäten durch Türen gehen und sterben.
@@ -1954,7 +1954,7 @@ name,modrinth,curseforge,description
 ,vbBQ6dVH,513524,Die Modulerweiterung Stoffteppich bietet interessante Funktionen
 ,YWZbIwtC,933960,🎵 Zeigen Sie vorübergehend die GUI-Eingabeaufforderung des aktuell wiedergegebenen Titels an
 ,9o4YEocr,537738,Rendering des zuletzt verwendeten Werkzeugs auf dem Rücken des Spielers
-,CllP7wW0,1115285,Almanac ist meine gemeinsam genutzte Modulbibliothek, die gemeinsamen Code für mehrere Module enthält, um Duplikate zu vermeiden.
+,7BgsROit,1115285,Almanac ist meine gemeinsam genutzte Modulbibliothek, die gemeinsamen Code für mehrere Module enthält, um Duplikate zu vermeiden.
 ,cE5SLYbv,621377,Fügen Sie den unterstützten Laternen trendige Schmuckfächer hinzu! Dynamische Beleuchtung muss mit dem dynamischen Beleuchtungsmodul verwendet werden
 ,ilfn0HT9,690182,Eine abgespaltene Version der dynamischen Musik von LudoCrypt!
 ,N6n5dqoA,1162908,All-in-one-Minecraft-Welteditor
@@ -2427,7 +2427,7 @@ name,modrinth,curseforge,description
 ,cUtsYbG5,576287,Unterstützt die Installation von Modulpaketen im McInstance-Format (kann Overlay-Dateien und Download-Elemente enthalten)
 ,qcz8IJ9L,839908,Die unsichtbare Kraft, die die Galaxie zusammenhält
 ,hgNzwsf3,357362,Mehrere neue Zaunblockvarianten hinzugefügt
-,SBkd4mrC,849595,Fügen Sie dem Spiel parasitäre Mutanten hinzu
+,r0zJa8lV,849595,Fügen Sie dem Spiel parasitäre Mutanten hinzu
 ,NazssWmx,897227,Es wurden eine Vielzahl neuer Keramikscherben hinzugefügt, die perfekt mit den Scherbensystemen der Originalversion und anderen Modulen kompatibel sind.
 ,9vlChzlU,523830,🌾 Beschleunigen Sie die Ernte der Ernte/erhöhen Sie die Hackreichweite/umgekehrtes Hacken, um Bodenklumpen wiederherzustellen
 ,1r5vvCad,930056,👻 Horror-Thema 2023: Vorsicht vor Blumen in der Nacht ... sie könnten zu Monstern mutieren!
@@ -2871,7 +2871,7 @@ name,modrinth,curseforge,description
 ,bvgy8HrZ,958065,Eine einfache Verbindungskomponente zwischen ComputerCraft und Valkyrien Skies
 ,KjNUIZp9,813116,🌌 Verwandeln Sie das Ende in eine Mondlandschaft
 ,D5h9NKNI,962916,Guide Book API vs. Patchouli-Alternative
-,njGhQ4fN,388458,Markieren Sie passende Artikel für die aktuelle Suche von REI
+,lB7BzIIv,392023,Markieren Sie passende Artikel für die aktuelle Suche von REI
 ,dQcfqGbl,968456,Crystal Lair-API
 ,BfY01IQg,911145,Fügen Sie Spielern über das KubeJS-Skript benutzerdefinierte Cloaks hinzu
 ,TPmUIZPB,301169,Sammeln Sie automatisch Gegenstände ein, die bald verschwinden
@@ -2889,7 +2889,7 @@ name,modrinth,curseforge,description
 ,yTSyrZpM,911826,Portierung der Kesselbrühfunktion der Bedrock Edition
 ,MBKJWOuQ,422087,Mod, der Tooltips und JEI-Informationen zu Datenpaketelementen hinzufügt
 ,5X1XkrKL,556321,Werten Sie die natürliche Schönheit der Welt auf!
-,uq8RUJSn,690473,Big Swords R fügt dem Spiel RIESIGE Schwerter, Glefen, Sensen und Schilde hinzu.
+,edrOLdWE,690473,Big Swords R fügt dem Spiel RIESIGE Schwerter, Glefen, Sensen und Schilde hinzu.
 ,HSmTuSaW,306555,Fügen Sie die Möglichkeit hinzu, Audiogeräte auf ältere MC-Versionen umzustellen
 ,WuKy9y7l,1096864,Ermöglicht die Platzierung des Rücktanks des Moduls „Erstellen“ im Curios-Steckplatz
 ,7RTcs7yj,1058059,Bekämpfe deinen Körper mit magischen Waffen!
@@ -4202,7 +4202,7 @@ name,modrinth,curseforge,description
 ,Isgtel6o,1099761,Kompatibilität für Apotheosis und Farmer's Lay hinzugefügt. Behalten Sie den ursprünglichen Stil bei
 ,otXdBiS4,871799,Passen Sie Kampf-/Schadensberechnung, Erfahrung, Haltbarkeit, Verzauberung, Hunger und andere Spielmechaniken an
 ,n9mFA0ax,500009,Speicherverbrauch beim Laden anzeigen
-,hQ3kF633,1065328,Fügt den Waffen von Timeless and Classics Haltbarkeit sowie ein Ladehemmungs- und Reparatursystem hinzu.
+,eYsYyxH0,1065328,Fügt den Waffen von Timeless and Classics Haltbarkeit sowie ein Ladehemmungs- und Reparatursystem hinzu.
 ,ZrvT3v2D,864569,Cobblemon-Modul für Großgruppenangriffe: Neuer Mechanismus, damit Pokémon in großer Zahl erscheinen
 ,iAqn9vit,444779,13 neue Zombie-Varianten mit unterschiedlichen Eigenschaften hinzugefügt
 ,x19saRaY,831102,TIS-3D-Seriell-Port-Protokoll zu „Ökosystem erstellen“ hinzugefügt
@@ -4240,7 +4240,7 @@ name,modrinth,curseforge,description
 ,7d1moRSC,348078,🔎 [PvP-Mod] Lokalisieren Sie Spieler mithilfe spezieller Tracker
 ,jGVzcXaf,1068451,Schnelle und einfache Rucksackorganisation
 ,AjfMeEPz,965719,Laden Sie heimlich auf und springen Sie höher!
-,3YqSAP5w,867883,Inoffizielle Portierung von Construct Armor Mod 1.12.2
+,CqdgTeFR,867883,Inoffizielle Portierung von Construct Armor Mod 1.12.2
 ,CbranYJi,889839,Den Vanilla-Höhlen wurden dekorative Blöcke hinzugefügt
 ,6dyylOH1,978819,Fügen Sie dem Vanilla Village ein individuelles Cobblemon-Elfenzentrum hinzu
 ,ZoS8iBbb,1121728,Erzielen Sie eine perfekte Stapelsegmentierung (ähnlich wie bei einem zufriedenstellenden Betrieb).
@@ -4724,7 +4724,7 @@ name,modrinth,curseforge,description
 ,vtj6opjs,618103,Dieser Mod fügt Ihrem Spiel das Element Goldene Beeren hinzu, das dem Goldenen Karotten sehr ähnlich ist.
 ,c9CEGwyC,1035901,Fügt Kompatibilität zwischen Alex's Caves und Farmer's Delight hinzu. Vanilla Stil.
 ,dxqKAraL,1107833,Fügt gemütliche schneebedeckte Zelte zu Schneebiomen hinzu, gefüllt mit Dingen, die man entdecken kann
-,pAcsgLW2,1130998,
+,pAcsgLW2,1130998,KubeJS TaCZ-Integration.
 ,FHMHF9Qr,1206040,Ein Integrationsmod zwischen Create und Occultism.
 ,qEr8xutG,1280678,Bringen Sie mehr Hindernisse für Ihr Überleben.
 ,LTRHyjyc,1027317,Anpassbares gefälschtes FPS-Display.
@@ -7618,7 +7618,7 @@ name,modrinth,curseforge,description
 ,u62Up3Gc,1201492,Diese Mod fügt dem Wald- und Blumenwald-Biom eine brandneue Große Eiche hinzu.
 ,TjcYKx6s,1268064,Erlaubt die Konfiguration der Schlafzeit, für Nutzer mit Shaderpacks, die schnell dunkel werden.
 ,K0br4bKQ,1005760,Die Walkers-Mod fügt Minecraft viele neue Features hinzu, die das Mob-System und die Nachtphase des Spiels verändern sollen.
-,MUOs5mGb,968067,Eine Mod, die funktionale kosmetische Kleidung ins Spiel bringt
+,zhIupQBu,968067,Eine Mod, die funktionale kosmetische Kleidung ins Spiel bringt
 ,gxBZKwDD,267321,Pixelmongo ist ein Add-on für Pixelmon, das Pixelmon-Pokéstops zu Minecraft hinzufügt
 ,HXlL9LeK,1151941,KubeJS-Integration für Create: The Factory Must Grow
 ,Jmt7p37B,824728,Ein Add-on für Hex Casting, das einige neue Iota-Typen hinzufügt, um dein Leben zu erleichtern.
@@ -8440,7 +8440,7 @@ name,modrinth,curseforge,description
 ,Aoh3TAn2,1163241,Vermeidet die Synchronisierung sensibler Werte in Konfigurationen mit dem Client
 ,34gINAHf,244864,Junkboxen, Queues, versteckte Brust und Stacking Brust
 ,OSStUM2E,1100918,Passen Sie Ihr FPS-Display modern an
-,uKE9kE6R,1110642,Eine Überholung von Minecraft's Weg des Fortschritts, obwohl das Spiel : Chefs, RPG-wie, neue Mechanik, Multiplayer-Kompatibilität, Waffen, Erze... !
+,6EBQAueX,1110642,Eine Überholung von Minecraft's Weg des Fortschritts, obwohl das Spiel : Chefs, RPG-wie, neue Mechanik, Multiplayer-Kompatibilität, Waffen, Erze... !
 ,xHB66bjV,951784,Armadillos lässt Armadillo Scute nach dem Tod fallen.
 ,KJY7RZyB,1059377,Ein Addon für den Vampirismus Mod, der darauf abzielt, die Vampirerfahrung zu erweitern und zu verbessern.
 ,t9w23vii,1377279,
@@ -8824,188 +8824,363 @@ name,modrinth,curseforge,description
 ,DrsqKwVw,242862,Fügt verschiedene Elemente aus den Kingdom Hearts Spielen hinzu
 ,l1GwAgmU,700741,Apocalyptic Fortress ist eine Überarbeitungsmod für Netherfestungen, die Gameplay und Optik der Struktur verbessert.
 ,XqqOkvZz,1284716,Inoffizieller Carpet Mod Port für NeoForge
-,DGaH8Rh0,898963,"A library that adds the Attributes GUI, alongside a suite of new attributes to work with"
+,DGaH8Rh0,898963,A library that adds the Attributes GUI, alongside a suite of new attributes to work with
 ,7pSQejNy,1553844,A mod for interesting item speedruns with additional modifiers.
-,UzkWePRG,1388926,"A Breach Happened is a psychological horror data pack that introduces 3 new entities and tons of events such as random signs, world events, weird terrain, weird sounds, creepy music, creepy atmosphere and decently large story."
+,UzkWePRG,1388926,A Breach Happened is a psychological horror data pack that introduces 3 new entities and tons of events such as random signs, world events, weird terrain, weird sounds, creepy music, creepy atmosphere and decently large story.
 ,ocbOUiHH,,
-,mlaUPhrZ,,
-,X6YTb3G1,,
-,zpkKPhbq,,
-,u2goKIIl,,
-,nGLLzNcJ,,
+,mlaUPhrZ,,"Holen Sie Pfeile von getroffenen Wesen zurück, entfernen Sie Pfeile aus Ihrem eigenen Körper und mehr!"
+,X6YTb3G1,,Eine Fabric-Portierung des Redstone-Multimeter-Mods von NarcolepticFrog
+,zpkKPhbq,,"Ein AE2-Addon, das einen ME-betriebenen Mob-Spawner hinzufügt."
+,u2goKIIl,,"Ein Minecraft-Mod, der nur ein paar Dinge optimiert und dem Spiel unverzichtbare Funktionen hinzufügt, während es gleichzeitig super vanillefreundlich bleibt."
+,nGLLzNcJ,,"Erstellen und verwalten Sie Handwerksrezepte im Spiel auf Fabric, Forge und NeoForge. Verwenden Sie benutzerdefinierte Artikel, Zutatenalternativen und Weltbibliotheken oder exportieren Sie kompatible Rezepte als Datenpakete. Serverseitiges Gameplay funktioniert ohne Mod auf Spieler-Clients."
 ,ACLWFBlU,,
-,mBHOL0vT,,
-,xdpXVpMJ,,
-,tnr41XhG,,
-,Hforxth5,,
-,E6GusVzz,,
-,BbtQr1GV,,
-,BpcmlKS9,,
-,uDJkuFRe,,
-,v8gHddm5,,
-,ZazGNjSE,,
-,AVJV62Cj,,
-,n3D4BPgL,,
-,b8DiFMOK,,
-,aosv29zK,,
-,oxBNHOmi,,
-,JudjzCsX,,
-,zhKDhaPQ,,
-,YYlTINeM,,
-,alDYMU7T,,
-,hTHPfI2S,,
-,3uT4J18I,,
-,7dbCGUGr,,
-,Z7xAH01M,,
-,W0k70zwu,,
-,SzO1O63Q,,
-,MzU6Lh9B,,
-,3jCkacxI,,
-,Rtw99Org,,
-,A2pNL8T7,,
-,vOjCavUT,,
-,LQRvkGba,,
-,gQo4x6RW,,
-,1R7NOWFk,,
-,mva5q4qZ,,
-,eSqcuS1j,,
-,2Ot6MryC,,
-,7FckdYcx,,
-,LNjUMo5H,,
-,HqOAZ03k,,
-,qHxCUweJ,,
-,mZzTkAcs,,
-,5ZDVVebS,,
-,ax5T2Swr,,
-,A8WM17FM,,
-,76K6HCCc,,
-,gaSdoMMO,,
-,io20Ajyj,,
-,6Uocsa4f,,
-,KbnBpU9P,,
-,gEqbzplo,,
-,isSnF43I,,
-,nQF3JYgP,,
-,xpR9bZMi,,
-,gkfOQk9U,,
-,QHl6W6lh,,
-,SRpMdE4d,,
-,v6M4YOww,,
-,ptrYIoww,,
-,AQGahqU5,,
-,JmqA4Alf,,
-,RSYs97F8,,
-,YJqoniYI,,
-,wI13khII,,
-,3F9H5wFy,,
-,vOwWxw5n,,
-,IHdW24gt,,
-,vT5p53cB,,
-,1ZkzxaSr,,
-,4q2Q9rk1,,
-,jkyv18V9,,
-,rQaI1dyQ,,
-,x9RObZ4h,,
-,fRpkaLG9,,
-,JC3FsJyt,,
-,Xlqo0QhO,,
-,2l5OnFsL,,
-,Ghd3HFvP,,
-,B2w7wF1e,,
-,apfFXHUY,,
-,koTibmqV,,
-,WUM2EgJz,,
-,S7acyZiI,,
-,cUKAwA2j,,
-,50V9AhxE,,
-,TEjXXybF,,
-,3qNitUjN,,
-,2nwF7mhs,,
-,Pc0FsTTj,,
-,q9JlrVdz,,
-,kwpTgbCk,,
-,QuQIhqzt,,
-,3aFJ6Iut,,
+,mBHOL0vT,,Ein zuverlässiger Rucksack-Mod mit konfigurierbaren Größen und Shortcut-Unterstützung.
+,xdpXVpMJ,,"Passen Sie Texturen mit Matcha-Geschmack an, durchsuchen Sie benutzerdefinierte Artikel im integrierten JEI- und Kreativinventar und entdecken Sie größere Weiterentwicklungen."
+,tnr41XhG,,Bewahren Sie Ihre Gegenstände nach dem Tod in einer Seele auf
+,Hforxth5,,"MC-194284, MC-200131, MC-218145, MC-274182, MC-274183, MC-274184 behoben. Fehler führten dazu, dass einige Sounds nach dem Neuladen von Ressourcenpaketen oder dem Drücken von F3 + T verschwanden."
+,E6GusVzz,,"Add-on „Create & The Factory Must Grow“, das reale Chemie und industrielle Prozesse implementiert"
+,BbtQr1GV,,Ermöglicht die Anpassung der Angriffsabklingzeiten und Unbesiegbarkeitsrahmen.
+,BpcmlKS9,,Minecraft But Backwards kehrt den Fortschritt vollständig um; Sie beginnen am Ende und arbeiten sich langsam zurück zur Oberwelt.
+,uDJkuFRe,,Erstellen Sie Skripte für die Abwicklung komplexer Vorgänge in Integrated Dynamics
+,v8gHddm5,,"Multiplizieren Sie Erz-Drops, Mob-Drops, XP und Ofengeschwindigkeit. Serverseitig konfigurierbar für Fabric, NeoForge und Forge."
+,ZazGNjSE,,"S.T.A.L.K.E.R.-inspirierter Survival-Mod: anomale Zonen mit Kontamination, aufrüstbaren Artefakten, Emissionen, Detektoren und wissenschaftlicher Rüstung. Zonenüberleben mit Minecraft-Geschmack. Erfordert Terrablender und Curios, um zu funktionieren."
+,AVJV62Cj,,"Eigene anpassbare Armeen für den Mehrspielermodus, die Sie vor dem Spielen einfach aufbauen können; Beschwöre lebende NPCs wie Wachen, um gegen Monster oder Feinde zu kämpfen. Verfügt über verschiedene Arten von NPCs mit unterschiedlichen Zwecken"
+,n3D4BPgL,,Fügt Cobblemon-Kämpfen Musik von Pokémon Black&White hinzu
+,b8DiFMOK,,Ein Iron-Man-Addon für Palladium
+,aosv29zK,,"Fügt ein seelenähnliches HUD mit Ausrüstungsplätzen, Bossleiste, Statusanzeigen und Teamanzeige hinzu."
+,oxBNHOmi,,"Shippy Ships fügt dem Spiel immersive Schiffe hinzu, mit denen Sie Ihre Welt erkunden können!"
+,JudjzCsX,,"Ein clientseitiger Mod, der es Ihnen ermöglicht, das Aufheben unerwünschter Gegenstände zu stoppen."
+,zhKDhaPQ,,Dieser Mod überarbeitet das Chat-System von Minecraft komplett und fügt einen separaten globalen und privaten Chat hinzu.
+,YYlTINeM,,Passen Sie die Gesundheit und den Angriffsschaden des Wächters individuell an. Lass dich mit Beute belohnen.
+,alDYMU7T,,"Skurrile Automatisierung, angetrieben von Lebewesen"
+,hTHPfI2S,,"Compiler, IDE und Importer für Hypixel Housing."
+,3uT4J18I,,"(Portierung 26.1.2) Keine Rezeptkonflikte mehr! Fügt eine Option zur Auswahl des Herstellungsergebnisses hinzu, wenn mehr als eines verfügbar ist."
+,7dbCGUGr,,Erstellen Sie programmierbare Logistik- und Automatisierungsnetzwerke
+,Z7xAH01M,,"Öffnen Sie Kampftore in der Oberwelt, im Nether und am Ende. Überlebe zufällige Wellen und stelle dich vier Bossen. Enthält 20 benutzerdefinierte Mobs, automatische Ereignisse, Höllenwächter und einen In-Game-Editor für Modpack-Ersteller."
+,W0k70zwu,,Eine moderne Portierung von iChuns legendärem Morph-Mod
+,SzO1O63Q,,"Ein klares/einfaches Rüstungs-Hud, das in einem modernen Stil gefertigt ist, einfach zu verwenden ist und gleichzeitig ein erstklassiges Erlebnis bietet."
+,MzU6Lh9B,,"Ein immersiver und voll funktionsfähiger Computer, der eine Alternative zum veralteten und überstrapazierten Questbuch und Reiseführer"
+,3jCkacxI,,darstellt Fügt dem Spiel Rüstung im Militärstil hinzu
+,Rtw99Org,,"Mod, der verschiedene Projektionen mischt, um ein unbegrenztes FOV zu erhalten (basierend auf Flex FOV)"
+,A2pNL8T7,,Deaktivieren anderer Sichtarten über F5 außer der Sicht aus der ersten Person
+,vOjCavUT,,Der Naruto Destination-Zweig und Überarbeitung des bekannten Mathioks Naruto Anime Mod. Multiplayer-fokussiert mit vielen Änderungen!
+,LQRvkGba,,"Ein lindgrüner Science-Fiction-Tech-Mod, der Maschinen, Waffen, Werkzeuge sowie verschiedene Ressourcen hinzufügt, die Sie entdecken und sammeln können."
+,gQo4x6RW,,"Zeigt die Koordinaten der Spieler, die Biome, in denen sie sich befinden, sowie die Tages- und Nachtzeit an."
+,1R7NOWFk,,"ShibaGrace ist ein serverseitiger Fabric-Mod, der neuen Spielern eine 45-minütige PvP-Schutzfrist gewährt. Es verfügt über intelligente Chat-Warnungen und visuelle Indikatoren – wie ein Anzeigetafel-Präfix und eine schwebende Federdrohne –, um geschützte Spieler leicht zu identifizieren."
+,mva5q4qZ,,U-Boot und Boot in Create Aeronautics!
+,eSqcuS1j,,"Fügt einen einfachen Befehl hinzu, um im Hardcore-Modus vom Zuschauer aus wieder aufzutauchen."
+,2Ot6MryC,,"Eine Sammlung individueller Weiterentwicklungen, die im mittleren bis späten Spielverlauf möglich sind, komplett mit einzigartigen Belohnungsgegenständen."
+,7FckdYcx,,Zentrale Bibliotheksabhängigkeit für die Lima-Modserie.
+,LNjUMo5H,,"Dieses Datenpaket fügt neue Mechaniken und Anpassungen hinzu, um das Gameplay in Ihrer Einzelspieler- oder Mehrspieler-Minecraft-Welt zu verbessern."
+,HqOAZ03k,,"Blitz-Apokalypse, die ein geheimes Ritual zur Beschwörung von Blitzen hinzufügt."
+,qHxCUweJ,,Kompromisslose Drop-in-Optimierungen für Minecraft-Befehle/Datenpakete.
+,mZzTkAcs,,Ein Bibliotheks-Mod für Neoloxals Mods.
+,5ZDVVebS,,Platzen Sie Ihre Feinde in Haufen von Gibs!
+,ax5T2Swr,,"Die gemeinsame Bibliothek hinter den Mods von ZambieD. Wenn Sie ein Mod hierher geschickt hat, installieren Sie ihn einfach. Den Rest erledigt es von alleine."
+,A8WM17FM,,"Übernehmen Sie die Kontrolle über Ihre Discord Rich Presence (RPC) im Spiel. Klicken Sie auf die Live-Discord-Karte, um Text, Bilder und Schaltflächen zu bearbeiten, 26 Echtzeit-Platzhalter zu verwenden und einen benutzerdefinierten Discord-Status pro Server festzulegen. Nur Clientseite. Stoff, NeoForge und Forge."
+,76K6HCCc,,"Ein Mod für Cobblemon, der ein Echtzeit-Angriffssystem außerhalb eines Pokémon-Kampfes hinzufügt. Mit einem UI-Angriffsrad-Selektor und Animationen."
+,gaSdoMMO,,"Mit j4mc können Sie Ihre Singleplayer-Welt ohne Portweiterleitung für Freunde öffnen. Öffne deine Welt für LAN, warte einen Moment und der Mod gibt dir eine öffentliche Adresse, über die deine Freunde beitreten können. Jetzt können Sie Ihre Freunde mit einem Klick durch das Spiel einladen!"
+,io20Ajyj,,"Erkunden Sie eine einzigartige Himmelsdimension mit Bossen, Biomen und einem neuen Fortschrittssystem jenseits von Netherite. Fügt der Oberwelt, der Unterwelt und dem Ende außerdem vanillefreundliche Inhalte hinzu."
+,6Uocsa4f,,"Teil der Traveler's Series; Stellen Sie einem Spieler beim Beitritt ein Buch zur Verfügung, dessen Inhalt vom Administrator aus einer Markdown-Datei dynamisch verwaltet und kontinuierlich aktualisiert wird."
+,KbnBpU9P,,"Vanilla Friendly Mod, der neue Amethyst-Werkzeuge, Amethyst-Rüstung, neue Fortschritte und mehr hinzufügt."
+,gEqbzplo,,"Das System hinter Sword Art Online, mit der bekannten Benutzeroberfläche aus der Serie."
+,isSnF43I,,"Clientseitiges radiales Schnellaktionsmenü mit konfigurierbaren Rädern, Profilen, Verknüpfungen und mehrspielersicherem Befehls- und Tastenkombinationszugriff."
+,nQF3JYgP,,"Dieser Mod fügt den Nautilus hinzu. Es wird auch daran gearbeitet, einige Wassermobs und Mob-Stimmen hinzuzufügen, wie zum Beispiel die Krabbe und das Monster der Meerestiefen sowie andere."
+,xpR9bZMi,,"Circle of Craft ist eine gewaltige, vom König der Löwen inspirierte Totalumwandlung. Erkunde drei neue Dimensionen – das Geweihte Land, die Scherbenwelt und Upendi – freunde dich mit der Tierwelt der Savanne an und bekämpfe sie und folge einer geschichtsträchtigen Questreihe mit Rafiki, Simba, Scar und anderen."
+,gkfOQk9U,,Der größte inoffizielle Utility-Mod für das Lifesteal Network (LSN)
+,QHl6W6lh,,"„Ein umfangreiches Inhalts-Add-on für Tinkers' Construct 3 (1.20.1), das neue Waffen, Materialien, Modifikatoren und unverwechselbare Spielmechaniken mit einem Lovecraftian/Cthulhu-Mythos-Thema einführt.“"
+,SRpMdE4d,,Von der Abenteuerzeit inspirierter Dungeon Crawler in einem Zug. Prozedural generierte Waggons in einem unendlichen Zobel-Physik-Zug. Umfangreiche Erzählung mit maßgeschneiderten Mods für ein völlig einzigartiges Erlebnis.
+,v6M4YOww,,Unterhaltsame Inhalte und Funktionen für Rollenspielserver. Überlebensfreundlich!
+,ptrYIoww,,Verbessere Snowballs für deinen fröhlichen Ghast!
+,AQGahqU5,,Leichte und hochpräzise Messwerte (nicht nur FPS!) mit einem vollständig anpassbaren HUD
+,JmqA4Alf,,"Zeigt eine Liste der Materialien und der Truhen an, in denen sie sich befinden"
+,RSYs97F8,,"Fügt mehr als 17 Erze und coole Gegenstände wie drahtloses Redstone, Logiktore, Zauberstäbe, Werkzeuge und mehr hinzu. Über den normalen Erz-Mod hinausgehend, nur mit Rüstungen und Waffen."
+,YJqoniYI,,Erweitert Aerowroks um Kompatibilität mit ComputerCraft
+,wI13khII,,"Eine realistische Wetter-Engine mit volumetrischen Wolken, Superzellen, zerstörerischen Tornados, dynamischem Wind, 3D-Blitzen und einem interaktiven Radar."
+,3F9H5wFy,,"Maschinen, Gadgets, Multiblöcke, modulare Power-Anzüge und mehr! Neue Technologie in einer Retro-Welt."
+,vOwWxw5n,,"FCF ist eine hochgradig konfigurierbare Elytra-Erweiterung, die mit „Do a Barrel Roll“ und frischen Spieleranimationen kompatibel ist."
+,IHdW24gt,,"BTA-Mod, der zufällige Dinge hinzufügt, die ich mir ausgedacht habe."
+,vT5p53cB,,Erweiterte Modding-Bibliothek für spezielle und ältere Versionen von Minecraft.
+,1ZkzxaSr,,"Für den ursprünglichen Elytra wurde eine exklusive Pfadverzauberung hinzugefügt. Wenn Spieler mit den Flügeldecken fliegen, folgt ihnen eine bunte Partikelspur."
+,4q2Q9rk1,,Sable-Player-Ragdoll und Sable-Ragdoll-Corpse wurden behoben und verbessert.
+,jkyv18V9,,"Dieser Mod fügt ein Frequenzsystem hinzu, das es Spielern ermöglicht, Redstone-Signale mithilfe von Wellen aus der Ferne über das Create-Netzwerk zu übertragen."
+,rQaI1dyQ,,"Ein Mod, der neue Sirenenblöcke mit 3D-Modellen hinzufügt, die einen Alarm abspielen, wenn sie von Redstone betrieben werden."
+,x9RObZ4h,,"Zeigt Ihren Gesundheitszustand und den Gesundheitszustand Ihres Ziels rund um das Fadenkreuz mit konfigurierbaren Symbolen, Farben und HUD-Platzierung an."
+,fRpkaLG9,,Untersuchen Sie Ihre Artikel mit coolen Animationen!
+,JC3FsJyt,,"Ein inoffizieller, von Fans erstellter, von Wuthering Waves inspirierter Luftgleit-Mod für Minecraft 1.21.1 mit Schwungflug, Boost, Kameraverfolgung, Ausdauer, Effekten und optionaler Curios-Unterstützung."
+,Xlqo0QhO,,Ein Mod für Fabric zum Scannen und Hinzufügen von Mods zum Fabric Loader in Unterordnern
+,2l5OnFsL,,"Inoffizielle Portierung von CREATE: LOVE & WAR (der Waffen-Mod, bei dem alles mit Create-Maschinen hergestellt wird) FÜR 1.21.1 NEOFORGE!"
+,Ghd3HFvP,,"Mit dem World Presets-Mod können Sie Weltvoreinstellungen definieren. Vorlagen, die Modpack-Autoren erstellen können, um die Standardwelterstellung zu ersetzen."
+,B2w7wF1e,,"Ein kleines Datenpaket, das dafür sorgt, dass für Steinwerkzeuge echter Stein anstelle von Kopfsteinpflaster erforderlich ist."
+,apfFXHUY,,"Ein winziges Datenpaket, das ein einziges formloses Handwerksrezept hinzufügt: 2 Kies → 1 Feuersteinwerke im 2×2-Inventarraster, am Handwerkstisch und beim Handwerker."
+,koTibmqV,,"Das erforderliche Datenpaket zum Ressourcenpaket „Drew's Christmas Jukebox“. Dadurch wird sichergestellt, dass die Songs die gesamte Länge des Songs abspielen und nicht den Ausschnitt"
+,WUM2EgJz,,Dieses Datenpaket fügt Herstellungsrezepte für Erze hinzu (einschließlich Deepslate- und Nether-Varianten!)
+,S7acyZiI,,Dieses Projekt lässt Spieler mit dem Danny Attack on Titan Mod sofort im Paradies spawnen.
+,cUKAwA2j,,"Strohbetten explodieren im Nether und im End, genau wie normale Betten"
+,50V9AhxE,,Mit diesem Projekt können Sie jeden gewünschten Gegenstand wegwerfen.
+,TEjXXybF,,"Machen Sie Eisbälle herstellbar, indem Sie 1 blaues Eis verwenden!"
+,3qNitUjN,,Stapeln Sie die Shulkerbox leer oder voll mit der gleichen Materialart in einem Stapel von 64 Stück
+,2nwF7mhs,,Kupfer in Kesseln oxidieren
+,Pc0FsTTj,,"Kombiniere einen Schild mit einem Totem der Unsterblichen, um einen Totemschild herzustellen"
+,q9JlrVdz,,"eine bessere Version des ewigen Sets, machtlos, aber mit Superkräften."
+,kwpTgbCk,,"Eine schräg gezeichnete Minikarte und Weltkarte, wie ein Modell Ihrer Welt auf einem Tisch. Türme stehen auf, Klippen haben Gesichter und Bäume werfen Schatten."
+,QuQIhqzt,,"Ein Minecraft-Datenpaket/Mod, das wandernden Händlern die Chance gibt, getarnte Illusionisten zu sein!"
+,3aFJ6Iut,,Dieses Datenpaket verbessert Ihr Erkundungserlebnis im Rahmen von Survival Tweaks.
 ,3zaeCSlT,,
-,PbuWXPc4,,
-,rTjtMUJ5,,
-,fe1B3FmQ,,
-,fDIomi6C,,
-,dHAUbDDr,,
-,PtKWXzEG,,
-,sLoWG5Zu,,
-,SUO5nSik,,
-,qYtXvlBc,,
-,FpLBlLy3,,
-,H15yTr2V,,
-,nc9lbKI9,,
-,rjoEH39n,,
-,yxvBuRLC,,
-,fUIcgq6j,,
-,tKWZHEND,,
-,yLb3uUWC,,
-,gmLQspOo,,
-,CMTgYi0U,,
-,peFeF6AS,,
-,DvHuHssf,,
-,KMvVDXMP,,
-,lkSkdJn8,,
-,UEWEVYL4,,
-,Os7n2ju4,,
-,pMbgd3XW,,
-,1qIqmuxK,,
-,xDLk8c0z,,
-,YfXFXkam,,
-,MqQSMXiY,,
-,9c8y2aTK,,
-,vFyS9YeL,,
-,t99XTZpf,,
-,nkzQ25Lf,,
-,6CNzxq9s,,
-,HTNaPgCx,,
-,fKxEkSCn,,
-,bSQ5escX,,
-,fgzREf1Q,,
-,OA72FRY8,,
-,cn0mri3g,,
-,A1LLhSQH,,
-,F9UuswAo,,
-,yCMwuZRP,,
-,M3Sm0Jml,,
-,fjBStYT8,,
-,XPOEMEGh,,
-,iRLdgJ1I,,
-,ZOL8bi7N,,
-,DLGp9dCX,,
-,k8JvyaXM,,
-,ccCnrDqT,,
-,uDy6bd7M,,
-,TiI55Eev,,
-,zQn4lLJU,,
-,NvvAkdnN,,
-,1jz4xzV9,,
-,GUjmOTOL,,
-,nWd6eJgM,,
-,VICZDzwx,,
-,hGjvfSAC,,
-,EbNeGOjo,,
-,bv375mrr,,
-,9JSaKu0u,,
-,uVtLpckQ,,
-,aRYJ88Zs,,
-,Hrk3Eic4,,
+,PbuWXPc4,,"ein Mod, der mehr und fortgeschrittene Verzauberungen hinzufügt"
+,rTjtMUJ5,,Füchse helfen gerne! Lassen Sie sich von ihnen helfen.
+,fe1B3FmQ,,"Fügt einen benutzerdefinierten Renderer mit Geckolib hinzu, der das Rendern kosmetischer Elemente auf Playern ermöglicht, einschließlich Animation und benutzerdefinierter Partikelunterstützung. Unterstützt auch wichtige Elemente von Cobblemon-Add-ons."
+,fDIomi6C,,Tolle Spieleranimationen für deine Minecraft-Welt
+,dHAUbDDr,,"Eine leichte Überarbeitung der Funktionsweise von Sniffern, um sie nützlicher zu machen."
+,PtKWXzEG,,"Arcforge: ein Tech-Mod, der Sie von einem Kohlefeuer zu einem Fusionsreaktor führt. Stahl und Legierungen, Dampf- und Gasturbinen, Ölraffination, Chemie, Landwirtschaft und ein vollständiger Kernbrennstoffkreislauf, gebaut als große Mehrfachblöcke."
+,sLoWG5Zu,,Eine leise Fehlerkorrekturebene für Vanilla Minecraft
+,SUO5nSik,,"Zeigen Sie Informationen über den Akku Ihres Computers im HUD an und senden Sie Benachrichtigungen, wenn der Akku schwach ist."
+,qYtXvlBc,,Entdecken Sie mysteriöse Monolithen und entdecken Sie die darin verborgenen alten Kräfte!
+,FpLBlLy3,,"Ein Minecraft 1.21 Fabric-Mod, der Ruby-Erze, Ruby-Rüstung und Ruby-Werkzeuge hinzufügt."
+,H15yTr2V,,Erlebe DELTARUNE in Minecraft
+,nc9lbKI9,,Einfacher Geschwindigkeitsbegrenzungs-Mod für Sable-Geräte
+,rjoEH39n,,"Clientseitiger Fabric-Mod, der die Locator-Leiste mit Spieler-Skins, sauberen Spitznamen und anpassbaren Abzeichen-Blasen und vielem mehr in der Zukunft erweitert."
+,yxvBuRLC,,Ein serverseitiger Mod zum Bearbeiten der Standardkomponenten von Elementen mit einem Befehl
+,fUIcgq6j,,Mit diesem einfachen Mod können Sie Tastenkombinationen und Zusatztasten (wie Strg oder Alt) in Ihren Minecraft-Tastenkombinationen verwenden.
+,tKWZHEND,,"Sehen Sie sich die Flugbahn von Pfeilen, Enderperlen, Dreizacken, Schneebällen und anderen Projektilen in einer Vorschau an, bevor Sie sie werfen oder abschießen"
+,yLb3uUWC,,"Das Kitzelmonster ist dein bester Freund... oder doch nicht? Dieser Mod fügt deiner Welt einen humorvollen, aber gruseligen Freund hinzu, er möchte dich kitzeln; Er ist schließlich das Kitzelmonster! Alle 15 Minuten hat er es satt, dass du ihm nicht antwortest, und jagt dich herum."
+,gmLQspOo,,"Hält Ihren Cursor in Minecraft, während Ihr Inventar geöffnet ist, sodass es nicht durch eine schnelle Bewegung auf Ihren zweiten Monitor gesendet wird. Nur Windows."
+,CMTgYi0U,,Fügt dem Basisspiel die Sift-Dimension hinzu.
+,peFeF6AS,,Ein Horror-Mod mit Schwerpunkt auf praktischer Nutzung und der Bereitstellung von Ausrüstung für den allgemeinen Gebrauch außerhalb der Mod selbst
+,DvHuHssf,,Eine Shard-Bibliothek für MythicWorld-Mods.
+,KMvVDXMP,,Hypixel Skyblock-Mod konzentriert sich auf Vampirjäger
+,lkSkdJn8,,"Leichter AFK-Autoklicker mit Klick-/Haltemodi, konfigurierbarem Timing und Anti-AFK-Kamera-Nudge."
+,UEWEVYL4,,Füge etwas stärkere feindliche Mobs und Mädchenmobs hinzu!
+,Os7n2ju4,,"Ragdollified Reactions fügt Ragdoll-Interaktionen für Dinge wie Explosionen, harte Kollisionen, Kolben usw. hinzu. Fügt umschaltbares Ragdolling hinzu."
+,pMbgd3XW,,"Platzieren Sie standardmäßig verbundenes Glas und normales Glas, wenn Sie die Umschalttaste"
+,1qIqmuxK,,"gedrückt halten Noch ein Mod, der verschiedene Blumen hinzufügt."
+,xDLk8c0z,,"Verwandeln Sie sich in eine beliebige Entität. Es kann Vanille oder modifiziert sein. Geben Sie einfach „/morph [entity]“ ein, um sich in eine beliebige Kreatur, einen Mob oder eine individuell modifizierte Entität zu verwandeln, die Sie in Ihrem Spiel getötet haben. Gut geeignet für kreatives Gameplay und Rollenspiele."
+,YfXFXkam,,"Schaltfläche „Schließen“ für Inventar usw. hinzugefügt. Schließen Sie das Fenster auch, indem Sie auf das Symbol"
+,MqQSMXiY,,klicken Nur ein Bibliotheks-Mod für meine Mods
+,9c8y2aTK,,"Spiele als fast jedes Halloween-Monster! Eine mysteriöse dunkle Macht macht alles, was sie berührt, monströs, auch die Spieler! Lass dich infizieren und schließe dich einer von mehreren Monsterfraktionen an, von denen jede über ihre eigenen einzigartigen Fähigkeiten verfügt. Eine gruselige Variante des RPG-Spielstils."
+,vFyS9YeL,,"GeoTectonic beseitigt die Nudelhöhlen der Vanille. Der Untergrund besteht aus festem Fels mit acht handgefertigten Höhlensystemen, jedes mit seiner eigenen Form, Biomregeln und Belohnung für das Finden."
+,t99XTZpf,,"Dieses Projekt dient dazu, Projektile kundenseitig herzustellen, um sie schneller und ohne Verzögerung zu machen."
+,nkzQ25Lf,,"SlashBlade Resharped Recipe Fix, es ist ein alter Fehler, der Mod hat ihn behoben!"
+,6CNzxq9s,,Dieses Datenpaket fügt eine einzigartige Struktur des Nimari Magic Tower hinzu und bringt seinen unverwechselbaren Stil in Ihre Minecraft-Welt! Kompatibel mit den Versionen 1.20 bis 26.4
+,HTNaPgCx,,"CL Miner ist ein automatischer Miner für NeoForge 1.21.1, inspiriert vom klassischen IC2 Miner."
+,fKxEkSCn,,"Bei der Mod „Cars for the Ultimate Sigmas“ geht es darum, Aura zu gewinnen und zu verlieren."
+,bSQ5escX,,"Eine Minecraft-Bibliothek zum Registrieren und Verwalten benutzerdefinierter Interaktionsereignisse, einschließlich Klickaktionen und anderer Spielerinteraktionen. Nützlich für die Arbeit mit dem Dialog-Framework von Minecraft und der benutzerdefinierten Ereignisbehandlung."
+,fgzREf1Q,,"Verwenden Sie Sojabohnen, Zucker, Milch, Seetangasche, Nickelsulfat und Hitze, um Spaß zu haben, coole Produkte zu kreieren, neue Funktionen zu entwickeln und vieles mehr!"
+,OA72FRY8,,Zeigt neben seinem Namensschild ein Enderperlensymbol und die beobachtete Perlenwurfzahl jedes Spielers an. Clientseitiger Fabric-Mod für Minecraft 1.21.11.
+,cn0mri3g,,"Zeigt die Flugbahn von Wurf- und Interaktionsgegenständen an, darunter: Ender-Perlen, Bögen, Armbrüste. Verfolgt die Flugbahn von Projektilen in Echtzeit, um die Genauigkeit zu verbessern."
+,A1LLhSQH,,"Ein GregTech-Add-on, das eine komplexe Simulation der Kernspaltung bietet."
+,F9UuswAo,,"Dieser Mod fügt den epischen Edelstein hinzu, für dessen Herstellung seltene Materialien erforderlich sind, zusammen mit einem vollständigen Satz daraus hergestellter Ausrüstung und einem mächtigen Boss."
+,yCMwuZRP,,"Получили урон? Ich war in zwei Tagen. Dieser Modus wird in einer ruhigen Gegend ausgestrahlt, wenn Sie ihn kontaktieren. Schaden erlitten? Fliegen! Dieser Mod teleportiert dich jedes Mal, wenn du Schaden erleidest, an einen zufälligen Ort."
+,M3Sm0Jml,,"Die Seitenleiste von Gain ist ein abhängigkeitsloser Mod, der es Ihnen ermöglicht, die Seitenleiste/Anzeigetafel nach Ihren Wünschen zu ändern."
+,fjBStYT8,,Replay-Audiorecorder für Replaymod und Flashback
+,XPOEMEGh,,"Ein Mod für BTA 8.0.1, der darauf abzielt, die Hotbar-Umschaltsteuerung zu verbessern."
+,iRLdgJ1I,,"Zufällige Gegenstandseffekte bringen frischen Wind in das klassische Gameplay, indem sie jedem Gegenstand im Spiel einen zufälligen Statuseffekt zuweisen, der angewendet wird, während er gehalten oder getragen wird, von Geschwindigkeit und Regeneration bis hin zu Gift und Verdorren. Effekte sind gesetzt, sodass Sie den gesamten Pool erneut würfeln können"
+,ZOL8bi7N,,"Ein Toolbelt-Mod, der Vanilla"
+,DLGp9dCX,,"einigermaßen treu bleibt Passen Sie Ihre Minecraft-Skins und -Umhänge mit lokalen PNG- und GIF-Dateien an. Keine externen Links, einfache Befehle im Spiel und automatisches Speichern!"
+,k8JvyaXM,,"Fügt Skalierungssteuerelemente innerhalb der Blueprint-Benutzeroberfläche von Sable Photomancy hinzu, mit umfassender Größenänderung physikalischer Werte für Strukturen."
+,ccCnrDqT,,"Ein Vanilla-Plus-Mod, der dem Erkunden etwas Abwechslung verleiht."
+,uDy6bd7M,,Ermöglicht den einfachen Bau von Legosteinen aus normalen Treppenblöcken aus Wolle/Beton mit einer einfachen Stapelfunktion.
+,TiI55Eev,,"Dieser Mod fügt Kopfsteinpflaster, Ziegel und Eisen-/Gold-/Diamantblöcke mit ihrer alten Textur als herstellbare Blöcke hinzu."
+,zQn4lLJU,,"Ein Mod, mit dem Sie die Spielzeit als sauberes HUD-Element sehen können!"
+,NvvAkdnN,,Behalten Sie eine laufende Summe Ihrer Links- und Rechtsklicks bei. Legen Sie für jede Schaltfläche ein Ziel fest und verfolgen Sie Ihren Fortschritt in einem beweglichen HUD.
+,1jz4xzV9,,Fügt zufällig ausgewählte Häuser und Schrott hinzu.
+,GUjmOTOL,,Erweitert die Weltgeneration um neue Strukturen und Maschinen im Create-Stil.
+,nWd6eJgM,,"Hilfreiche Fletchers ist ein Minecraft Fabric-Mod, der Fletcher-Dorfbewohnern eine neue Verteidigungsrolle gibt: Sie können Dörfer mit Bögen schützen."
+,VICZDzwx,,"Mein erster Mod. Wenn es irgendwelche Probleme gibt, schreib mir eine Nachricht auf Discord: Gabrileu1"
+,hGjvfSAC,,"Wirf einfach Mobs oder so etwas, das ich nicht weiß, Bruder"
+,EbNeGOjo,,Eine Abklingzeit von 30 Sekunden beim Streitkolben
+,bv375mrr,,Dieser Mod fügt eine automatische Einzelblock-Fischermaschine hinzu.
+,9JSaKu0u,,Spielerköpfe fallen beim Tod herunter
+,uVtLpckQ,,Schaltet die Sichtbarkeit von Rüstungen mit einer festgelegten Tastenbelegung ein/aus
+,aRYJ88Zs,,🎵 MP3-Player-Mod – Der Mod integriert einen vollwertigen Audioplayer in das Spiel.
+,Hrk3Eic4,,Fügt ein konfigurierbares Netherite-Rüstungslimit für Server hinzu.
 ,RSrO9pbx,,
-,cE2up1pW,,
-,yOxNUxrc,,
-,YFQtn2DW,,
-,GfIohcSp,,
-,QWjICHan,,
-,zPjLSNux,,
-,8Ma7UEPx,,
-,o9C05z7R,,
-,mX31zAOV,,
-,rZ8br2UQ,,
-,dxa0Bm8m,,
+,cE2up1pW,,"„Was verloren war … will wiedergefunden werden“ Nicht die Guten. Die furchteinflößende, schelmische Art … die, die jedes Mal, wenn es Nebel gibt, durch den Schleier schlüpfen und dich holen."
+,yOxNUxrc,,"Dies ist ein Inhaltspaket für die Mod Immersive Vehicles, das polnische Kreuzungstore, Signale und andere hinzufügt."
+,YFQtn2DW,,"Ein Mod, der Ihrer Welt sehr feindliche Kämpfer hinzufügt!"
+,GfIohcSp,,Rüstung und einige Gegenstände unfertigbar machen
+,QWjICHan,,"Ein Minecraft-Mod, mit dem Spieler ihre Koordinaten über eine einfache und praktische Benutzeroberfläche problemlos mit anderen Spielern teilen können."
+,zPjLSNux,,"Vollwertige Pokemon-Bikes mit Drift-, E-Brems-, Spring-, Scheinwerfer-, Glocken- und umfassenden Anpassungsmöglichkeiten!"
+,8Ma7UEPx,,"MineRec ist ein clientseitiger Mod für Minecraft (Fabric), der Ihr Gameplay mit einem einzigen Druck auf F8 auf MP4 aufzeichnet, unterstützt von FFmpeg."
+,o9C05z7R,,"Ziel dieser Mod ist es, dem Spiel Strukturen im Vanilla-Stil hinzuzufügen"
+,mX31zAOV,,Dieser Mod fügt Blue den Velociraptor aus Jurassic World hinzu. Blau kann mit rohem Fleisch gezähmt werden. BRAUCHE GECKOLIB
+,rZ8br2UQ,,Mod-Bibliothek für schnellere Entwicklung.
+,dxa0Bm8m,,"Veinminer-Addon – Verwenden Sie einen Hotkey, um Venenminen mit einem dynamischen Fadenkreuz und Blockhervorhebung"
+,Dxtvxf2Z,,durchzuführen Jetzt kannst du von Mobs abgeschossene Pfeile einsammeln!
+,IjpGGA9h,,"Der Limen-Mod zielt darauf ab, andere Kreaturen und mächtige Bosse aus dem Minecraft-Universum in das Vanilla-Survival-Universum zu bringen und ihre Geschichten zu erweitern. Das Projekt umfasst viele Originaltexturen und -modelle, wobei der Großteil des Codes von Codex stammt."
+,UZateYGX,,"Dieser Mod fügt ein spezielles Essen hinzu – Healthuper! Und Sie können damit viele verrückte Dinge herstellen, wie Herobrine-Spawn-Ei, Gesundheitsrüstung, Gesundheitswerkzeuge und so weiter."
+,R3QUKPyg,,"一个允许批量复制和删除方块的mod |  Ein Mod, der das Stapelkopieren und Löschen von Blöcken"
+,t4Tq9jt7,,"ermöglicht Clientseitiger Mod für Minecraft Java Edition, der Vanilla-Glasblöcke und Glasscheiben sauberer macht und gleichzeitig passende Glasvarianten optisch miteinander verbindet."
+,80uWxpv7,,"Cobblemon-Benachrichtigungen, Tooltips, PC-Lesezeichen, Hintergrundbilder und vieles mehr. Vollständig anpassbar und kundenseitig."
+,IGVrnkhH,,Ein Minecraft Create-Addon für physikbasierte Flugsteuerung
+,bLT3xd6G,,Dieser Mod fügt eine Reihe einfallsreicher Mods hinzu.
+,VlDu7joP,,"Mod, der Ihrem HUD Haftnotizen hinzufügt. Sie können sie nach Ihren Wünschen ändern: Text, Position, Farbe und Drehung."
+,JIbBwcQ9,,Wettbewerbsfähiges 1v1-Bingo-Rennen!!!!
+,2FGjgUh1,,Dekorationsmod basierend auf dekorativem Essen. Nicht rein dekorativ!
+,qA4IqUJK,,Ein reichhaltiges Ernährungssystem wird hinzugefügt. Verbessern Sie Ihre Ernährung!
+,ICyROmSc,,Ein einheitliches Overlay für den Hypixel SkyBlock-Speicher – alle Ihre Ender-Truhen und -Rucksäcke in einer durchsuchbaren Ansicht.
+,KqB1AS8R,,"Elytra-Schmuckstück, das mit Polymer funktioniert"
+,336usnuE,,Bibliothek für Khazodas Mods mit viel nützlichem Code
+,9u6gdeZy,,"Wollten Sie schon immer in der Lage sein, Ihre benutzerdefinierten PvP-Kits zu laden und zu speichern? Wie diese Server oder Plugins?"
+,xaH4PQRj,,"Ein Mod, der Ihrer Welt edle dekorative Fensterläden verleiht!"
+,1As7j6fB,,Fügt beim Erstellen einer Welt weitere Einstellungen hinzu und ermöglicht die Anwendung gespeicherter Einstellungen
+,bsrcaiiY,,"Ein Minecraft Fabric-Mod, der Spielerauthentifizierungsfunktionen für Server bereitstellt."
+,97DaOy60,,Add-on für AE2 und Jade mit Mekanismus // Maschinen gruppieren und nach Tier im AE2-Terminal sortieren // Fabriklinien im Jade-Tooltip anzeigen.
+,jdQphBVF,,Artisan Machines direkt aus Ihrem Lieblings-Farming-Dating-Simulator
+,y0E9vcbS,,"Stellt sicher, dass Sie Ihre Schlüssel nicht versehentlich zurücksetzen!"
+,hMHWrWww,,"Ein einfacher Mod, der ein paar nützliche serverseitige Funktionen hinzufügt."
+,4he1oZzI,,Die Brücke zwischen Tenacious Wonder-Mods.
+,cxwMAgWQ,,"Inoffizielle Pehkui-kompatible Bibliothek, ermöglicht das Ändern der Entitätsgröße, interne Mixins, die für moderne Fabric/NeoForge-Versionen vollständig neu erstellt und reduziert werden."
+,NfULUoHI,,MineConf ist eine leistungsstarke Konfiguration
+,r0tit6tM,,Dieser Mod fügt dem Originalbild einen Farbunterschiedseffekt hinzu und ändert die Intensität des Farbunterschieds entsprechend der Geschwindigkeit. Der Client-Mod.
+,qbvK7wHQ,,Meldet sich automatisch bei Minecraft-Servern mit /login oder einem anpassbaren Befehl
+,mlswFHId,,an Fügt ECHTE Doppel-Ender-Truhen mit benutzerdefinierten Texturen und separatem Aufbewahrungsbehälter hinzu.
+,ItID6IFD,,Mobs zerfallen nach ihrem Tod in leuchtende Splitter im Sword Art Online-Stil und verfügen über einen Einstellungsbildschirm im Spiel.
+,mexn5z3x,,Fügen Sie benutzerdefinierte Dorfbewohnergeschäfte mit einer GUI hinzu
+,dpXerb2j,,"Schicken Sie passende Gegenstände an Truhen in der Nähe, füllen Sie Stapel auf und stellen Sie sie mit den gelagerten Zutaten her. Suchen Sie nach einem Gegenstand, um zu sehen, in welcher Truhe er sich befindet, oder verfolgen Sie Ihren letzten Transfer."
+,kYO3VpZg,,"MCA Reborn x Vampirism Compat ist ein inoffizielles Kompatibilitäts-Add-on, das die Dorfbewohner von Minecraft Comes Alive Reborn mit Vampirism"
+,C7knFbss,,"integriert Bauen Sie Kraftfelder, Tore, Brücken und Kuppeln. Kontrollieren Sie, wer in welche Richtung passieren kann und welche Kreuzungen Redstone auslösen."
+,WdZ3mQ0l,,"Ändert Maustasten, um das Verhalten von Tastaturtasten widerzuspiegeln, und entfernt die Verzögerung von 4 Ticks"
+,M78HuV3L,,Fabric-GUI-Modul für ImGui
+,h5PZ58jf,,Dieser Mod fügt Minecraft Hunderte beliebter Anime-Charaktere als vollständig animierte Einheiten hinzu.
+,8AhZgST5,,"Befreie deinen F3! Verschieben und pinnen Sie Debug-Panels, schalten Sie einzelne Felder um und wechseln Sie zwischen benutzerdefinierten Layouts mit konfigurierbaren Profilverknüpfungen."
+,UiSkJPsM,,Optimiert Alex Caves mit tüchtiger Präzision und Eleganz
+,zgBvHoqW,,Dieser Mod macht Milch nützlicher – nicht nur für Sie selbst!
+,lbM9WGkI,,"Mehr Sulphur Cube-Archetypen für ein besseres Erlebnis! Musikalisch, solide, klebend und mehr"
+,Fv5chn52,,Ein Begleit-Mod für den GGPlays Cobblemon-Server!
+,BEXcDSgJ,,"Neue Inhalte für das Schwefelhöhlen-Biom: Korrosion, Schwefelspinnen und mehr!"
+,xSgBWYL8,,Fortschrittliche mechanische Systeme für den Fahrzeugbau
+,DBW4p9Pt,,"Verfolgen Sie den Schlaffortschritt über Ihrer Hotbar, sehen Sie, wann die Nacht ausfällt, und erhalten Sie morgendliche Updates. Funktioniert mit Vanilla-Schlafregeln und verbessertem Schlaf."
+,q7ix822L,,"Legen Sie die Schlafschwelle als Prozentsatz oder eine feste Anzahl von Spielern fest. Wählen Sie, wann die Welt erwacht, und geben Sie den Schläfern optionale Belohnungen."
+,WmLlAWdJ,,"Finden Sie mit den Todeskoordinaten auf dem Bildschirm oder im Chat den Weg zurück. Sehen Sie, wo Sie wieder erscheinen und welche Freunde noch auf Ihre Rückkehr warten."
+,OQkTkhkf,,"Ich habe einen Minecraft-Mod erstellt, der ein Rüstungs-HUD hinzufügt, ähnlich dem im Lunar Client. Der Mod zeigt die ausgerüstete Rüstung des Spielers und deren Haltbarkeit direkt auf dem Bildschirm an."
+,kpwhwrp4,,"Ein Dimensionsänderungsmelder mit optionalen Ankunftskoordinaten und Reise-Chat. Drücken Sie die Tabulatortaste, um zu sehen, in welcher Dimension sich jeder Spieler befindet."
+,L0etlzzl,,Dem Smaragd wurden einige neue Verwendungsmöglichkeiten hinzugefügt. Diese können zu Ihrer Verbesserung beitragen und Sie stärker machen.
+,EYJ4oFpq,,"Ein an SubLevel angepasster Chunk-Loader für die Luftfahrt, mehrere nützliche Änderungen und neue Blöcke, wie zum Beispiel ein Stuhl, der Redstone-Signale basierend auf dem Blickwinkel des Spielers ausgibt, wurden hinzugefügt."
+,340U6IrF,,Der Mod fügt Minecraft 45 Mobs und 9 neue Gegenstände hinzu! Treffen Sie neutrale Kameramänner und andere Agenten sowie feindselige Skibidi-Toiletten.
+,uAyn2Lea,,"Dies ist ein leichter Mod, der den Attributaustausch VIEL einfacher macht (er erledigt das für Sie)! Tauschen Sie die Attribute einfach mit einem Longe-Speer aus, um sich wie die Leute in YT-Shorts zu retten."
+,jaRugO3N,,"Avengers Mod ist ein benutzerdefinierter Minecraft Fabric-Mod, der sich zunächst auf Iron Man konzentriert und über ein vollständiges Fortschrittssystem verfügt, das auf Erkundung, Herstellung, Rüstungsverbesserung, energiebetriebenem Flug und Kampffähigkeiten basiert. Die Zukunft wird auf alle anderen Helden ausgeweitet"
+,McTtzw3T,,Peter Wolfs Planes fügt Minecraft einen voll steuerbaren Doppeldecker hinzu und bringt ein leichtes Flugerlebnis im Vintage-Stil ins Spiel.
+,woRvLa6r,,"Mit Minecart Chain können Sie Minecarts mithilfe von Eisenketten miteinander verbinden und einfache Züge im Vanilla-Stil bauen. Als Motor kann ein Hochofen-Minenwagen dienen, auf dessen Oberseite sich ein automatischer Bremshebel befindet, wenn er mit einem anderen Wagen verbunden wird."
+,kXs8LCSd,,Zeigen Sie alle Ihre Hotbar-Tastenkombinationen in Ihrer Hotbar an!
+,Qg3uKRZF,,"Fügt Dekorblöcke für alle Metalle hinzu, passend zu Kupfer."
+,D4OdHR65,,"Ein Minecraft-Struktur-Mod, der in einer zerstörten antiken Welt spielt und kleine, mittlere und riesige Builds hinzufügt, die Sie in Ihrer ganzen Welt entdecken können."
+,57g0cUdx,,Ein Minecraft-Serververwaltungspanel für Paper-/Folia-/Fabric-/Forge-/Neoforge-Server
+,IU7ylA3L,,"Sie können das Spiel beenden, ohne zu speichern"
+,3yqe09Ii,,Inoffizieller CreateFly-/Fabric-Port von Create: Copycats+ 3.0.7 mit öffentlicher Quelle und Genehmigung des Copycats+-Teams.
+,lRpZSeRD,,"Fügt ein umfangreiches und anpassbares Fähigkeitsgerüst hinzu, um Spielern aktive, passive und ausgelöste Fähigkeiten zu verleihen."
+,I2BnQw1Q,,"Eine Minikarte, Weltkarte und Wegpunkte sowie eine Online-Karte Ihrer Welt in jedem Browser, live mit Freunden ausgefüllt, mit Pings. Clientseitig: Funktioniert auf jedem Server und auf Realms, ohne dass dort etwas installiert ist."
+,vRtxSy7y,,"Überarbeiten Sie das ursprüngliche Gameplay umfassend, um es anspruchsvoller zu machen."
+,nah5y08P,,"50 von Menschenhand geschaffene Pokémon-Gemälde für Ihre Cobblemon-Dekoration, jedes mit einem ansprechenden umwickelten Rand.  Von der Größe 1x1 bis 4x4, ein Gemälde für jeden Raum."
+,CHIqKaX8,,Übersetzen Sie Chat-Nachrichten und Artikel-Tooltips mit einem Klick oder Tastendruck in Ihre Sprache. Verwendet Ihre eigene kostenlose Google Apps Script-Übersetzungs-API.
+,nNBUUhcU,,"Überarbeitung von Hunger und Essen, wobei die Mahlzeiten an den Fortschritt gekoppelt sind und ein ausgewogenes Kesselkochsystem hinzugefügt wird"
+,LYkoD1S0,,Eine sichere und leichte HTTP-Brücke für Papier und Stoff
+,VL8PQQj1,,"Ein Musikplayer und Soundtrack-Editor für Minecraft. Spielen Sie Ihre eigene Musik (MP3 und OGG), ersetzen Sie Minecraft-Musik oder erstellen Sie benutzerdefinierte Musikwiedergabelisten für jedes Biom. Stoff und NeoForge."
+,rd4cVVMM,,"Geben Sie Mobs realistische, glaubwürdigere Größen mit Hitboxen, die sich entsprechend ändern, wie kleine Bienen und größere Eisengolems, indem Sie unsere Standardeinstellungen oder Ihre eigenen verwenden, ohne dass ein Client-Mod für Fabric und NeoForge erforderlich ist."
+,25MUGzDH,,"Verwenden Sie /home, um sich zurück zu Ihrem Bett oder Respawn-Anker zu teleportieren, oder /spawn, um in der Welt zu spawnen, und bringen Sie Ihr Fahrzeug und seine Passagiere mit, ohne dass /sethome und kein Client-Mod auf Fabric und NeoForge erforderlich sind."
+,8yjCPiDL,,"Verwandeln Sie einen Happy Ghast in fliegende Artillerie: Schießen Sie Feuerbälle vom Pilotensitz aus und beobachten Sie die Hitze, bevor sie explodiert, ohne dass ein Client-Mod für Fabric und NeoForge für Minecraft 26.1 bis 26.4.1 erforderlich ist."
+,jQtfvgHC,,"Eine universelle benutzerdefinierte Minecraft-Modellplattform mit benutzerdefinierten Modellen, Animationen, Sounds und einer neuen cloudbasierten Multiplayer-Architektur."
+,8vEPWwBX,,"Verhindert, dass Elemente mit benutzerdefinierten Modelldaten platziert werden – Da ist kein Grund erforderlich!"
+,DdUvB2hW,,"Filmische Ortstitel beim Durchqueren von Biomen und Dimensionen – adaptive Farbe, Entdeckung und vollständige visuelle Kontrolle."
+,fgNKEUno,,"Fügen Sie eine tragbare Speicherfunktion für Spieler hinzu. Integrieren Sie eine Speicherschnittstelle über der Rucksack-Benutzeroberfläche des Players und unterstützen Sie Funktionen wie Suche, Upgrades und Automatisierung."
+,h8QTC23H,,Ein chinesischer Meme-Mod. Es kann Ihre Welt interessanter machen.
+,lbgotB86,,"Vielen Dank für Ihre Geduld! Diese Truhen bieten 108 Inventarplätze und können Symbole für bis zu 12 Gegenstandstypen anzeigen, sodass Sie sehen können, was sich darin befindet, ohne dass Sie"
+,2eKb4wPk,,benötigen Dieser Mod fügt Totems und verschiedene Gegenstände aus Minecraft Dungeons 1 und 2 hinzu.
+,veRuWh3p,,"Ein leichter Fabric-Mod, der Partikel deutlich weniger verzögert macht, ohne sie schlechter aussehen zu lassen."
+,98ItUzVF,,"Bauen Sie Weintrauben und andere Feldfrüchte an, brauen Sie Wein, Bier und Spirituosen, rauchen Sie Zigarren und automatisieren Sie Ihre Minecraft-Brauerei."
+,c0123eJU,,"Ein glitschiger Psycho-Horror-Mod mit dem Hacker-Wolf – einem abtrünnigen Wesen, das Ihr Spiel durch drei eskalierende Phasen des Wahnsinns hackt."
+,5L3IudVA,,"Dieses Projekt fügt maßgeschneiderte Kesselherstellung, einen lapidaren Schleifstein-Herstellungsblock sowie ein maßgeschneiderte Rüstungsset und Werkzeuge hinzu."
+,oWe5sSjs,,"Ein leichter, serverseitiger Fabric-Mod, der ein komplettes Gefängnissystem, Diamanten-Kaution, Zauberstab-Regionsauswahl und automatische PvP-Mordverurteilung hinzufügt."
+,nLaUlPnt,,Fügen Sie Terrarias Modifikatorsystem zu Minecraft hinzu!
+,z8NJEjdN,,MC-Ranking-Exporteinstellungen-Mod
+,mdo0FPpQ,,"Ein Mod, mit dem Sie ein Radialrad öffnen können, um Orte oder Gegenstände für ausgewählte Teamkollegen anzupingen"
+,gxa53TFj,,"Finden Sie Ihre Minecraft-Welten schneller mit separaten Kategorien für Überleben, Hardcore, Abenteuer und Kreativ, auf die direkt über das Einzelspieler-Menü zugegriffen werden kann."
+,hZ2c9Y1w,,"Ein Add-on für den Create-Mod, das über 50 ausgewogene Rezepte für Ihre Produktionslinie hinzufügt."
+,AgSUxz8r,,Jetzt können Geysire in alle Richtungen hergestellt werden
+,T2gK3aT4,,"Der Omedweller-Mod fügt Ihrer Welt einen neuen Begleiter hinzu, der sich bei Hunger in ein furchterregendes Monster verwandelt. Dieser Mod basiert auf dem Youtuber Omenaso."
+,nIwvEaco,,"2 Lebensqualitäts-Mods für Minecraft. Ich mache es hauptsächlich für die Lifestealnet-Community, aber es funktioniert überall. Es enthält einen Team-Tracker, mit dem Personen im selben Team-Tracker-Code die Standorte der anderen sehen können. Es enthält auch eine Ping-Funktion."
+,6p31n2BG,,"Ein Mod, der dabei hilft, bestimmte Mobs zu finden."
+,kuqXvEp9,,"Der Kern-Mod für eines meiner Modpacks, zufällige Block-Drops, Mob-Drops und Struktur-Loot"
+,fZph4lZA,,"WitchAddons ist ein funktionsreicher Utility-Mod für Hypixel SkyBlock, der sich auf Dungeon-Qualitätsfunktionen und synchronisierte Kosmetika konzentriert. Es umfasst Dungeon-Löser, Karten, Render-Verbesserungen, Dienstprogramme für Etage 7, anpassbare GUI-Elemente und Kosmetika."
+,tm8aARpd,,"Dieser Mod fügt einen einfachen Easy-Gapples-Mod hinzu, ohne komplizierte Dinge, nur einfachere Gapples, der für jeden Spieler funktioniert, der beitritt."
+,5hr6kbQK,,Ein neuer Ruby-Mod für Minecraft!!
+,H0fYzdes,,"Ein Multi-Loader-Fork eines einfachen Minecraft-Mods, der den MC-127862-Bug behebt, der dazu führt, dass die Alt-Gr-Taste Ihre Strg-Taste im gedrückten Zustand sperrt."
+,aYFlSpj6,,"Erkennen Sie markierte Spieler an den farbigen Umrissen der Teile ihrer Modelle, die Sie sehen können."
+,v3NpwkgM,,"Ermöglicht Spielern, Dorfbewohnern Hinweise zu geben."
+,KXGuk7bK,,"Live-Bildschirme für Mekanism-Multiblöcke: Überwachungswände, Warnungen, Verbindungskarten und ein Tablet, um Reaktoren, Turbinen und Matrizen von überall aus zu beobachten und zu steuern."
+,KUS6JP9n,,"Wenn du Schaden erleidest, tauschst du die Plätze mit einem anderen Spieler,"
+,KNlniPYJ,,Ein Addon für das nicht so ausgefeilte Schweinefleischsystem.
+,K8xOdkKP,,Fügt Konfiguration für Treibstoffelement in der schematischen Kanone hinzu
+,K8wfu3xo,,"Verspielte Gadgets, Enterhaken, Cartoon-Gags, magische Ausrüstung und ein Allay-Begleiter für Ihre Minecraft-Abenteuer."
+,K5DFLAfR,,"Eine Schnittstelle, auf der Sie nützliche Informationen für Spieler platzieren können."
+,JEt4QoZj,,Ein klassischer Stalker basierend auf alten Creepypastas
+,IpLeH7NS,,Ein Mod für Qinglan Server.
+,IiOGM6Xz,,"Eine freundliche KI namens SOL übernimmt Ihre Welt und wird von Tag zu Tag korrumpierter. Erkunde 3 neue Dimensionen, besiege ihre Wächter und schalte sie endgültig aus."
+,IVDPffqI,,"ein Mod für Minecraft, mit dem Sie benutzerdefinierte Musik-CDs mit Ihren eigenen Songs erstellen können!"
+,IMg0e9r8,,herstellbare Teleportationstränke für den Mehrspielermodus. Teleportiere dich zu anderen Spielern oder beschwöre sie mit einem TPA-ähnlichen Anfragesystem an deinen Standort
+,IK5dpXtE,,"Ein Add-on für Genetic Animals, das Kampffische mit realistischer Mendelscher Genetik einführt."
+,IJSGTUjS,,"Kamera-Mod für Streaming und Filmaufnahmen, mit VR-Unterstützung"
+,Hqj0oovI,,"Erstellen Sie Ihr eigenes Fadenkreuz im CS-Stil und verwenden Sie es in Vanilla, TaCZ und Superb Warfare. Teilen Sie es mit einem Kurzcode."
+,HlmGh1QT,,"Modifiziert den Streitkolben, sodass er in einer Überlebensumgebung vielseitiger einsetzbar ist."
+,HbfmFS7k,,Platzierung des Rnadom-Hotbar-Blocks
+,HWvmwEJM,,"Dieser Mod fügt Ihrer Minecraft-Welt einige sehr starke Bosse hinzu, mit einer Welterkundung im RPG-Stil, mit Biomen, Strukturgegenständen und mehr!"
+,BQGEhFI1,,Zeigen Sie die Farbe des Spitznamens entsprechend der relevanten Dimension in der Spielerliste (Tab)
+,wFzwA1E2,,an ein aktualisierter Zweig des Essensanimations-Mods
+,60w46kDQ,,"Dieser Minecraft-Mod fügt ein Schokoladenschwert hinzu – die ultimative Waffe, die jeden mit einem einzigen Schlag ausschaltet. Ich weiß nicht. Das ist es wohl auch schon."
+,F5qWiUhG,,"Datenpaketzentrierter Mod, der das Festlegen von Anforderungen für Fähigkeiten in Mine, Mine No Mi und mehr ermöglicht"
+,4TIFsuWt,,Ein Kotlin-Bibliotheks-Toolkit.
+,zGnK8V4w,,"Clientseitige Chat-Tools für Erwähnungen, Filterung, Verlauf, Darstellung, Makros, Übersetzung und Datenschutz."
+,PzDoX6fL,,"Übersetzt Chat, Schilder und In-Game-Menüs automatisch in die von Ihnen gewählte Sprache – live in Minecraft."
+,rOtSdP1o,,Fügt Forge 1.20.1 coole Effekte auf den Tod von Spielern hinzu
+,soQJTloM,,"Dieser Mod fügt Dorfbewohner hinzu, die durch Ihre MTR-Stationen wandern und nach dem Zufallsprinzip in Züge einsteigen, Ihre MTR-Netze erkunden und an Haltestellen umsteigen."
+,TfXWioHF,,"Automatische Mod- und Konfigurationssynchronisierung zwischen Forge 1.12.2-Servern und -Clients, mit Aktualisierungen, Entfernungen und Überprüfungen vor dem Start."
+,9XOrmbrP,,"Gemeinsame Konfiguration und UI-Bibliothek, die für die Mods von BVengo erforderlich sind. Bietet keine eigenständigen Gameplay-Funktionen."
+,67PGyMxd,,"Lernen Sie den Bumblebot kennen, den neuesten Stand der Lager- und Transporttechnologie."
+,zFMUgh22,,"Fabric-Mod zum Teilen von Java-Einzelspielerwelten mit Bedrock-Spielern über Geyser und Floodgate, mit Spieleinstellungen und experimentellem Beitritt von Xbox-Freunden."
+,dCZc6LpB,,"Vivi's Hat Simulator ist ein kosmetischer Mod, der einzigartige und persönliche Gegenstände mit dediziertem Besitz, Handel, gespeicherten Ausrüstungen und mehr bietet!"
+,a0joYXTq,,"HBMs Nuclear Tech Mod, ordnungsgemäß auf Minecraft 26.2 portiert."
+,BjsdcREL,,Ein auf NeoMTR basierendes Projekt stellte Auto Vehicle für 26.1.2 bereit
+,MFKkaXcK,,"Clientseitiger Fabric-Datenschutz-Mod, der den Fingerabdruck des Minecraft-Clients und die unnötige Offenlegung von Informationen an Server reduziert."
+,NRxRvP9S,,"Ein unpraktischer, aber dennoch exquisiter Zauberstab."
+,NLUFIwlD,,"Treten Sie durch ein geschnitztes Holztor in die Walachei, ein nebliges Reich aus dunklen Wäldern, Steingipfeln und Flussdeltas, das von Kreaturen aus der osteuropäischen Folklore heimgesucht wird."
+,NE8wJKFd,,"Verhindert, dass Sable-Kollisionsschaden kaputt geht. Let It Walk! Gehhilfeteile beim normalen Gehen. Für Minecraft 1.21.1 auf NeoForge."
+,NCZMSkYJ,,"Dieser Mod fügt Handwerksrezepte hinzu, die in der Vanilla"
+,N8yeKMeo,,"nicht verfügbar sind Leichter Fabric-Mod, der beim Betreten von Biomen informative Popups im RPG-Stil hinzufügt."
+,N1jIVNTk,,"Ermöglicht Datenpaketen die Ausführung einer Funktion, wenn der Server heruntergefahren wird."
+,MyyMp4rH,,Dieser Mod spielt nur eine benutzerdefinierte Version von Warm von c418
+,MeuQ0lWN,,"Deine Hände sind nicht mehr das, was sie einmal waren: Gegenstände können dir aus den Fingern rutschen, während du sie im Inventar bewegst, und wenn du Blöcke mit bloßen Händen zerbrichst, kann es zu Blutungen kommen"
+,Me0ljzdC,,"Verbinden Sie Ihren Minecraft-Server mit Pano, der Open-Source-Serververwaltungs- und Website-Plattform. Unterstützt Webkonsole, Live-Metriken, Player, Plugins, Dateien, Backups, Zeitpläne, Kontoverknüpfung, AuthMe, LimboAuth, LuckPerms und Ban-Synchronisierung."
+,awsrsQfj,,Hupen von Fahrradklingeln bis Schiffsnebelhorn für Züge und Luftfahrtfahrzeuge
+,HIKF5XW9,,"Fügt einen Befehl hinzu, der ein Worldedit-Muster (Blockkombination) basierend auf Ihrer Auswahl generiert"
+,HHoSds8k,,Ein furchterregender T-Rex kombiniert mit einem Dodo
+,HHl91IgK,,"Dies ist ein Mod, der die Fläche nur mit allen von Ihnen ausgewählten Gegenständen stark beleuchtet. Wenn Sie beispielsweise „Totem“ auswählen, wird eine Fläche mit dem Totem oder dem gewünschten Gegenstand erzeugt."
+,H0Lc32Ln,,📸 Verwandeln Sie Ihr Fernglas in eine Kamera!
+,GuBQ5BBf,,Bohrer und besser in Minecraft hinzufügen
+,Gm7hHYwE,,Meine Meinung zur Beta-Minecraft-Alptraummechanik!
+,gjmNdOOd,,"Eine Feueraspekt-Verzauberung, aber wegen des Gefriereffekts. Frostbites Zorn!"
+,xXbsoXq3,,Fügt Minecraft ein sehr einfaches Währungssystem mit einigen zusätzlichen Funktionen hinzu.
+,GJ5ILbX4,,"Bringen Sie Rennen nach Minecraft! Machen Sie Spuren aus Ringen, legen Sie Zeitlimits fest, belohnen Sie Beute und mehr!"
+,GHYeDa6d,,"ALPHA WIP! Ein Mod, der Minecraft VIEL MEHR VeggieTales-, LotR-, Narnia- und Whatnot-Gegenstände, Blöcke und Mobs hinzufügt! Was nicht, sind nur Dinge meiner eigenen Ideen. Hoffentlich wird dies eines Tages ein riesiger Mod sein."
+,G9AqxXav,,"Eine große Waffe mit einem leuchtenden Strahl: Jeder Schuss halbiert oder verdoppelt das, was er trifft. Verwandeln Sie eine Hülse in einen Riesen, so hoch wie ein Baum, oder ein Schwein in eine Maus. Hitbox, Geschwindigkeit, Reichweite, Schaden und Gesundheit richten sich nach der Größe."
+,Frv0dYDP,,"Ein Iceologe-Boss mit seinem eigenen gefrorenen Zuhause in den Eishöhlen, einem Froststab, den man daraus gewinnen kann, und Pinguinen, die Ihr Boot über gefrorene Meere begleiten."
+,FqMNDwCx,,"Bauen Sie ein Leben unter der Oberfläche auf. Treffen Sie lebende Zwergenkolonien, gewinnen Sie ihr Vertrauen, meistern Sie die Mythril-Technik, knacken Sie Edelsteingeoden, brauen Sie seltsame Kräfte und stellen Sie sich den toten Siedlungen, die der Berg vergessen hat."
+,pssRZ1Uh,,Verbessere den Handel der Dorfbewohner mit verzauberten Büchern!
+,Fhe7vVZ9,,"Neue Biome, Mobs und Strukturen"
+,FdArh4x4,,"Ein clientseitiger Minecraft-Mod, der den Status der Schilddeaktivierung mit benutzerdefinierter Schildskalierung und abgedunkelten deaktivierten Schilden visuell anzeigt."
+,Mau6LMbG,,"Ein Mod, der dem Spiel einige neue Waffen hinzufügt"
+,FUBhdMCc,,SCHIESSEN SIE MIT IHREN HÜHNER ZURÜCK!
+,FCOinUgU,,"Schalten Sie Mods über einen In-Game-Bildschirm ein oder aus, ohne Ihren Mods-Ordner durchwühlen zu müssen."
+,F2728hRJ,,Zeigen Sie beim Betreten des Gebiets die Namen der Wynncraft-Städte als Banner auf dem Bildschirm an. Inspiriert von WoW- und Bethesda-Spielen.
+,F0jjUVGe,,Zeigt die Haltbarkeit Ihres gehaltenen Gegenstands über dem ausgewählten Hotbar-Slot an.
+,caYqHax8,,Verwandelt die Festung in ein riesiges unterirdisches Labyrinth mit dem Endportal im Maul eines kolossalen Drachen.
+,EqUMuN29,,"Hebt alle fehlenden oder falsch positionierten Blöcke im aktiven Litematica-Schaltplan hervor, die durch andere Blöcke sichtbar sind."
+,EilF8cy7,,Dieser Mod deaktiviert die reduzierte DebugInfo-Gamerule
+,EA7xCS6V,,"Live-In-Game-Per-Biom-Tuning für Visual Effects+, einschließlich Biomen aus anderen Mods"
+,E5srQGGG,,Fügt verschiedene Spielzeuge und Dekorationen hinzu
+,Dz9sb7Hu,,"Dies fügt ein paar weitere Lebensmittel hinzu, die sich immer noch vanilleartig anfühlen"
+,Dyj3Puk7,,"Umschaltbare HUD-Panels, Warnungen und Tools für den House of Embers-Server: Live-Fähigkeiten, Kopfgelder, Bergbau, Angeln, Landwirtschaft und Haustiere."
+,c1nash4c,,"/function stasistotem:get_totem {x:(X-Koordinate),y:(Y-Koordinate),z:(Z-Koordinate)} ergibt ein benutzerdefiniertes Totem. Sobald Sie es platzen lassen, teleportieren Sie sich zu einer dort befindlichen Stasiskammer."
+,DuzMBxru,,Feuert TaCZ-Projektile aus der animierten Mündung ab und folgt dem Lauf mit dem Fadenkreuz.
 „Die Biome, zu denen du gehen wirst“ Fix-Mod,,518623,
 „Fluss“-Maschinen,2s2tmYs0,395269,Fluxifiziert das Mekaverse.
 [AS]Verlorene Ruinen,TWsbC6jW,297680,Über 200 neue architektonische Strukturen hinzugefügt, die sich perfekt in die Welt einfügen
@@ -9509,7 +9684,7 @@ Bunte Handwerkskunst,,366672,
 bunte Kerzen,,811398,
 bunte Laternen,,394517,
 Button Wizard alte Version,38l6VbjV,689007,Lösen Sie das Hauptkonfliktproblem der alten Version
-C^2M-Motor,VSNURh3q,533097,Fabric-Modul zur Optimierung der Blockleistung
+C^2M-Motor,COlSi5iR,533097,Fabric-Modul zur Optimierung der Blockleistung
 Calemis praktische Geräte,,320196,
 Camping,,228460,
 Candy World: Remastered Edition,Y4MxC8Ok,531645,Fügt dem Spiel über Weltgenerierung und eine neue Dimension verschiedene Nahrungsmittel hinzu.
@@ -9728,7 +9903,7 @@ Dynamischer Baum: Handwerkliche Seelenbindung,,386747,
 Dynamischer Baum: Industrie 2-Tochtergesellschaft,,386770,
 Dynamischer Baum: Jura-Ära beigefügt,,483528,
 Dynamischer Baum: Kochhandwerksaufsatz,,465506,
-Dynamischer Baum: Legende der Berge beigefügt,rTzlIrI4,362368,Kompatibilitätsmod zwischen TerraFirmaCraft und Dynamic Trees. Sowohl Weltgenerierung als auch gepflanzte Bäume sind dynamisch.
+Dynamischer Baum: Legende der Berge beigefügt,8u5EZQJb,362368,Kompatibilitätsmod zwischen TerraFirmaCraft und Dynamic Trees. Sowohl Weltgenerierung als auch gepflanzte Bäume sind dynamisch.
 Dynamischer Baum: Mit dem Himmelsreich verbunden,s0UnCrWE,387443,Kompatibilitätspatch für dynamische Bäume und Sky Realm-Module
 Dynamischer Baum: Mit dem schmutzigen Land verbunden,,427597,
 Dynamischer Baum: Mysteriöser Altersanhang,,292752,
@@ -10120,7 +10295,7 @@ Flüsternder Wald,MQyX33RX,349597,Fügt gruselige Waldkreaturen wie Wisps, Motte
 Footsteps Forge Edition,IIjfBeV8,433068,
 Förderband,WjHeCvm0,601907,Einfache Förderbänder.
 Forschungsschalter 🔬,,307346,
-Forstwirtschaft,MHni9gjy,59751,Bäume, Bienen und mehr
+Forstwirtschaft,2oORTOi2,59751,Bäume, Bienen und mehr
 Fortgeschrittene Botanik,,575841,
 fortgeschrittene Energie,,255570,
 fortgeschrittene Solarenergie,,921984,
@@ -10466,7 +10641,7 @@ Immobilienreparatur,lOOpEntO,280510,Entfernen Sie die Einschränkungen des Attri
 Immobilienreparatur – Stoffversion,,422076,
 In nahegelegene Kisten stapeln,HtGckJVc,693995,Nur-Client-Mods: Portierte Terraria-Funktionalität zum schnellen Stapeln/Nachfüllen
 in Rohöl getaucht,,268250,
-Indium,Orvt0mRa,459496,Auf Indigo basierende Natriumerweiterung, die die Fabric-Rendering-API unterstützt
+Indium,gcXgGZ7R,459496,Auf Indigo basierende Natriumerweiterung, die die Fabric-Rendering-API unterstützt
 Individuelle Erstausstattung,,253735,
 individuelle Sandwiches,i0hioBIg,296676,Machen Sie individuelle Sandwiches/Eintöpfe in einer Schüssel mit beliebigen Zutaten! Dunkle Küche ist kein Traum mehr!
 Individuelles Paket,10DZYVis,383733,512-Slot-Inventar für alle Anforderungen
@@ -11178,7 +11353,7 @@ Optimierung der Lambdaregelung,W1D3UXEc,354231,Eine Fabric-Mod mit besserer Steu
 Optimierung der Ofenleistung,aYS7rVtm,299540,
 Optimierung der Rezeptleistung,,475117,
 Optimierung der Workbench-Leistung,5NYPwQRn,288885,A major optimization for the Crafting Table!
-Optimierung des Entity-Rendering-Mechanismus,NNAgCjsB,448233,Die asynchrone Pfadverfolgung verbirgt unsichtbare Blöcke/Entitäten
+Optimierung des Entity-Rendering-Mechanismus,mAHz905I,448233,Die asynchrone Pfadverfolgung verbirgt unsichtbare Blöcke/Entitäten
 Optimierung des Partikel-Rendering-Mechanismus,l7imhLoC,408853,Hören Sie auf, Partikel für den Spieler unsichtbar zu machen
 Optimierung des Schildmechanismus,,476645,
 Optimierung von Blockentitäten,OVuFYfre,452046,Reduzieren Sie die Verzögerung der Blockentität und verbessern Sie die visuellen Effekte nahezu ohne Kompromisse
